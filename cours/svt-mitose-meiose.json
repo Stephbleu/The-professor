@@ -1,0 +1,907 @@
+{
+ "id": "svt-3e-mitose-meiose",
+ "matiere": "SVT",
+ "cours": "Mitose et méiose",
+ "questions": [
+  {
+   "id": "q01",
+   "question": "Que permet de maintenir la mitose au cours des divisions cellulaires ?",
+   "reponses": [
+    {
+     "texte": "L'information génétique",
+     "correcte": true
+    },
+    {
+     "texte": "La diversité des gamètes",
+     "correcte": false
+    },
+    {
+     "texte": "La division par deux du nombre de chromosomes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "question": "Combien de cellules filles obtient-on après la mitose d'une cellule mère ?",
+   "reponses": [
+    {
+     "texte": "2",
+     "correcte": true
+    },
+    {
+     "texte": "4",
+     "correcte": false
+    },
+    {
+     "texte": "1",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "question": "Comment sont les cellules filles issues d'une mitose, par rapport à la cellule mère ?",
+   "reponses": [
+    {
+     "texte": "Génétiquement identiques",
+     "correcte": true
+    },
+    {
+     "texte": "Génétiquement différentes",
+     "correcte": false
+    },
+    {
+     "texte": "Porteuses de la moitié de l'information génétique",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "question": "Quelle fonction ont les cellules filles issues d'une mitose, selon le cours ?",
+   "reponses": [
+    {
+     "texte": "La même que la cellule mère",
+     "correcte": true
+    },
+    {
+     "texte": "Toujours une fonction de gamète",
+     "correcte": false
+    },
+    {
+     "texte": "Une fonction opposée à celle de la cellule mère",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "question": "Quel est l'un des rôles des divisions par mitose ?",
+   "reponses": [
+    {
+     "texte": "Assurer le renouvellement des cellules",
+     "correcte": true
+    },
+    {
+     "texte": "Produire des gamètes tous différents",
+     "correcte": false
+    },
+    {
+     "texte": "Réunir un ovule et un spermatozoïde",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "question": "À quoi les mitoses contribuent-elles aussi ?",
+   "reponses": [
+    {
+     "texte": "À la croissance des tissus et des organes",
+     "correcte": true
+    },
+    {
+     "texte": "Au brassage des chromosomes dans les gamètes",
+     "correcte": false
+    },
+    {
+     "texte": "À la réduction du nombre de chromosomes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "question": "Que se passe-t-il avant la mitose ?",
+   "reponses": [
+    {
+     "texte": "Chaque chromosome est copié",
+     "correcte": true
+    },
+    {
+     "texte": "Chaque chromosome est détruit",
+     "correcte": false
+    },
+    {
+     "texte": "Les chromosomes sont répartis dans des gamètes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "question": "Après sa copie, combien de molécules d'ADN contient un chromosome ?",
+   "reponses": [
+    {
+     "texte": "2",
+     "correcte": true
+    },
+    {
+     "texte": "1",
+     "correcte": false
+    },
+    {
+     "texte": "4",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "question": "Comment sont les deux molécules d'ADN d'un chromosome après la copie, avant la mitose ?",
+   "reponses": [
+    {
+     "texte": "Identiques",
+     "correcte": true
+    },
+    {
+     "texte": "Totalement différentes",
+     "correcte": false
+    },
+    {
+     "texte": "Issues de deux chromosomes non homologues",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "question": "Comment appelle-t-on chacune des deux parties identiques d'un chromosome double ?",
+   "reponses": [
+    {
+     "texte": "Une chromatide",
+     "correcte": true
+    },
+    {
+     "texte": "Un gamète",
+     "correcte": false
+    },
+    {
+     "texte": "Un noyau",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "question": "Que sépare-t-on au cours de la mitose ?",
+   "reponses": [
+    {
+     "texte": "Les deux chromatides de chaque chromosome",
+     "correcte": true
+    },
+    {
+     "texte": "Les chromosomes homologues en deux lots",
+     "correcte": false
+    },
+    {
+     "texte": "Les deux brins de chaque molécule d'ADN",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "question": "Une cellule à 4 chromosomes subit une mitose. Combien de chromosomes a chaque cellule fille ?",
+   "reponses": [
+    {
+     "texte": "4",
+     "correcte": true
+    },
+    {
+     "texte": "2",
+     "correcte": false
+    },
+    {
+     "texte": "8",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "question": "Une cellule humaine à 46 chromosomes subit une mitose. Qu'obtient-on ?",
+   "reponses": [
+    {
+     "texte": "2 cellules à 46 chromosomes",
+     "correcte": true
+    },
+    {
+     "texte": "2 cellules à 23 chromosomes",
+     "correcte": false
+    },
+    {
+     "texte": "4 cellules à 23 chromosomes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "question": "Quel est le bon ordre des événements ?",
+   "reponses": [
+    {
+     "texte": "Copie des chromosomes, puis séparation des chromatides",
+     "correcte": true
+    },
+    {
+     "texte": "Séparation des chromatides, puis copie dans la même mitose",
+     "correcte": false
+    },
+    {
+     "texte": "Formation des cellules filles, puis copie pour les former",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "question": "Au début du cycle, avant la copie, un chromosome est formé de combien de molécules d'ADN ?",
+   "reponses": [
+    {
+     "texte": "1",
+     "correcte": true
+    },
+    {
+     "texte": "2",
+     "correcte": false
+    },
+    {
+     "texte": "23",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "question": "Sur la courbe de la quantité d'ADN par cellule, que traduit le passage de 3 à 6 unités ?",
+   "reponses": [
+    {
+     "texte": "La copie de l'ADN",
+     "correcte": true
+    },
+    {
+     "texte": "La séparation en deux cellules filles",
+     "correcte": false
+    },
+    {
+     "texte": "La disparition de chromosomes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "question": "Après la copie, la quantité d'ADN de la cellule est :",
+   "reponses": [
+    {
+     "texte": "Multipliée par 2",
+     "correcte": true
+    },
+    {
+     "texte": "Divisée par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Inchangée",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "question": "Que devient la quantité d'ADN par cellule lorsque la cellule se divise en deux après la copie ?",
+   "reponses": [
+    {
+     "texte": "Elle est divisée par 2",
+     "correcte": true
+    },
+    {
+     "texte": "Elle est multipliée par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est multipliée par 4",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "question": "Une cellule a 3 unités d'ADN avant la copie. Combien en a-t-elle juste après la copie ?",
+   "reponses": [
+    {
+     "texte": "6",
+     "correcte": true
+    },
+    {
+     "texte": "3",
+     "correcte": false
+    },
+    {
+     "texte": "1,5",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "question": "Après la mitose d'une cellule contenant 6 unités d'ADN, combien en contient chaque cellule fille ?",
+   "reponses": [
+    {
+     "texte": "3",
+     "correcte": true
+    },
+    {
+     "texte": "6",
+     "correcte": false
+    },
+    {
+     "texte": "12",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "question": "Sur la courbe, que signifie un palier à 3 unités entre deux divisions, avant la copie ?",
+   "reponses": [
+    {
+     "texte": "La quantité d'ADN reste stable",
+     "correcte": true
+    },
+    {
+     "texte": "La quantité d'ADN double sans arrêt",
+     "correcte": false
+    },
+    {
+     "texte": "La cellule ne contient plus d'ADN",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q22",
+   "question": "Dans quel état est l'ADN des chromosomes bien visibles et compacts pendant la mitose ?",
+   "reponses": [
+    {
+     "texte": "Condensé",
+     "correcte": true
+    },
+    {
+     "texte": "Décondensé",
+     "correcte": false
+    },
+    {
+     "texte": "Détruit",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "question": "Que permet de produire la méiose ?",
+   "reponses": [
+    {
+     "texte": "Les gamètes",
+     "correcte": true
+    },
+    {
+     "texte": "Les cellules identiques assurant la croissance",
+     "correcte": false
+    },
+    {
+     "texte": "Directement la cellule-œuf",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "question": "Que sont les gamètes ?",
+   "reponses": [
+    {
+     "texte": "Les cellules reproductrices",
+     "correcte": true
+    },
+    {
+     "texte": "Les chromosomes homologues",
+     "correcte": false
+    },
+    {
+     "texte": "Les copies d'une molécule d'ADN",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "question": "Chez l'être humain, quels sont les gamètes ?",
+   "reponses": [
+    {
+     "texte": "Les spermatozoïdes et les ovules",
+     "correcte": true
+    },
+    {
+     "texte": "Les ovules et les cellules-œufs",
+     "correcte": false
+    },
+    {
+     "texte": "Les spermatozoïdes et les cellules de la peau",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "question": "Comment sont génétiquement les gamètes produits par méiose, selon le cours ?",
+   "reponses": [
+    {
+     "texte": "Différents",
+     "correcte": true
+    },
+    {
+     "texte": "Toujours tous identiques",
+     "correcte": false
+    },
+    {
+     "texte": "Identiques à la cellule mère",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "question": "Combien de chromosomes contient normalement un spermatozoïde humain ?",
+   "reponses": [
+    {
+     "texte": "23",
+     "correcte": true
+    },
+    {
+     "texte": "46",
+     "correcte": false
+    },
+    {
+     "texte": "92",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q28",
+   "question": "Combien de chromosomes contient normalement un ovule humain ?",
+   "reponses": [
+    {
+     "texte": "23",
+     "correcte": true
+    },
+    {
+     "texte": "46",
+     "correcte": false
+    },
+    {
+     "texte": "22 paires",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "question": "Combien de chromosomes contient normalement la cellule-œuf humaine ?",
+   "reponses": [
+    {
+     "texte": "46",
+     "correcte": true
+    },
+    {
+     "texte": "23",
+     "correcte": false
+    },
+    {
+     "texte": "92",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q30",
+   "question": "Si l'ovule et le spermatozoïde avaient chacun 46 chromosomes, combien en aurait la cellule-œuf ?",
+   "reponses": [
+    {
+     "texte": "92",
+     "correcte": true
+    },
+    {
+     "texte": "46",
+     "correcte": false
+    },
+    {
+     "texte": "23",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q31",
+   "question": "Pourquoi le nombre de chromosomes doit-il être divisé par 2 lors de la formation des gamètes ?",
+   "reponses": [
+    {
+     "texte": "Pour que la cellule-œuf retrouve 46 chromosomes chez l'être humain",
+     "correcte": true
+    },
+    {
+     "texte": "Pour que la cellule-œuf n'ait que 23 chromosomes",
+     "correcte": false
+    },
+    {
+     "texte": "Pour que tous les gamètes soient identiques",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q32",
+   "question": "Combien de divisions successives comprend la méiose ?",
+   "reponses": [
+    {
+     "texte": "2",
+     "correcte": true
+    },
+    {
+     "texte": "1",
+     "correcte": false
+    },
+    {
+     "texte": "4",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q33",
+   "question": "Que sépare la première division de la méiose ?",
+   "reponses": [
+    {
+     "texte": "Les chromosomes homologues de chaque paire",
+     "correcte": true
+    },
+    {
+     "texte": "Les deux chromatides de chaque chromosome",
+     "correcte": false
+    },
+    {
+     "texte": "Les deux brins de chaque molécule d'ADN",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q34",
+   "question": "Quel est l'effet de la première division de méiose sur le nombre de chromosomes par cellule ?",
+   "reponses": [
+    {
+     "texte": "Il est divisé par 2",
+     "correcte": true
+    },
+    {
+     "texte": "Il est multiplié par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Il reste identique",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q35",
+   "question": "Que sépare la seconde division de la méiose ?",
+   "reponses": [
+    {
+     "texte": "Les deux chromatides de chaque chromosome double",
+     "correcte": true
+    },
+    {
+     "texte": "Les chromosomes homologues de chaque paire",
+     "correcte": false
+    },
+    {
+     "texte": "Les ovules des spermatozoïdes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q36",
+   "question": "Quel est l'effet de la seconde division de méiose sur le nombre de cellules ?",
+   "reponses": [
+    {
+     "texte": "Il est multiplié par 2",
+     "correcte": true
+    },
+    {
+     "texte": "Il est divisé par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Il reste identique",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q37",
+   "question": "Sur le schéma du cours, combien de cellules obtient-on à la fin de la méiose d'une cellule ?",
+   "reponses": [
+    {
+     "texte": "4",
+     "correcte": true
+    },
+    {
+     "texte": "2",
+     "correcte": false
+    },
+    {
+     "texte": "8",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q38",
+   "question": "Dans le schéma du cours, que signifie la notation 2n ?",
+   "reponses": [
+    {
+     "texte": "Les chromosomes sont présents par paires",
+     "correcte": true
+    },
+    {
+     "texte": "Chaque cellule contient seulement 2 chromosomes",
+     "correcte": false
+    },
+    {
+     "texte": "La cellule a subi 2 divisions",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q39",
+   "question": "Que signifie la notation n pour les cellules issues de la méiose ?",
+   "reponses": [
+    {
+     "texte": "Un seul chromosome de chaque paire est présent",
+     "correcte": true
+    },
+    {
+     "texte": "Deux chromosomes de chaque paire sont présents",
+     "correcte": false
+    },
+    {
+     "texte": "La cellule n'a pas de chromosomes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q40",
+   "question": "Une cellule à 4 chromosomes subit la méiose. Combien de chromosomes contient chaque cellule finale ?",
+   "reponses": [
+    {
+     "texte": "2",
+     "correcte": true
+    },
+    {
+     "texte": "4",
+     "correcte": false
+    },
+    {
+     "texte": "1",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q41",
+   "question": "Chez l'être humain, quel passage correspond à la méiose normale ?",
+   "reponses": [
+    {
+     "texte": "D'une cellule à 46 chromosomes à des cellules à 23 chromosomes",
+     "correcte": true
+    },
+    {
+     "texte": "D'une cellule à 23 chromosomes à des cellules à 46 chromosomes",
+     "correcte": false
+    },
+    {
+     "texte": "D'une cellule à 46 chromosomes à des cellules à 46 chromosomes",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q42",
+   "question": "Après la première division de méiose, comment est encore chaque chromosome ?",
+   "reponses": [
+    {
+     "texte": "Formé de deux chromatides",
+     "correcte": true
+    },
+    {
+     "texte": "Formé d'une seule chromatide",
+     "correcte": false
+    },
+    {
+     "texte": "Associé à son homologue dans la même cellule",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q43",
+   "question": "Où intervient le hasard étudié dans ce cours ?",
+   "reponses": [
+    {
+     "texte": "Dans la répartition des chromosomes homologues",
+     "correcte": true
+    },
+    {
+     "texte": "Dans le choix du nombre de divisions de la méiose",
+     "correcte": false
+    },
+    {
+     "texte": "Dans la production de deux cellules identiques par mitose",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q44",
+   "question": "Au cours de quelle étape se produit la répartition au hasard étudiée dans le cours ?",
+   "reponses": [
+    {
+     "texte": "La première division de méiose",
+     "correcte": true
+    },
+    {
+     "texte": "La seconde division de méiose",
+     "correcte": false
+    },
+    {
+     "texte": "La mitose",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q45",
+   "question": "Pourquoi parle-t-on de brassage génétique lors de la formation des gamètes ?",
+   "reponses": [
+    {
+     "texte": "Parce qu'une grande diversité de gamètes est possible",
+     "correcte": true
+    },
+    {
+     "texte": "Parce que tous les gamètes reçoivent les mêmes chromosomes",
+     "correcte": false
+    },
+    {
+     "texte": "Parce que le nombre de chromosomes double dans chaque gamète",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q46",
+   "question": "Avec 2 paires de chromosomes, combien de types de gamètes différents la répartition au hasard permet-elle d'obtenir, sur le schéma du cours ?",
+   "reponses": [
+    {
+     "texte": "4",
+     "correcte": true
+    },
+    {
+     "texte": "2",
+     "correcte": false
+    },
+    {
+     "texte": "8",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q47",
+   "question": "Sur le schéma à 2 paires, combien de types de gamètes différents donne une seule des deux répartitions possibles ?",
+   "reponses": [
+    {
+     "texte": "2",
+     "correcte": true
+    },
+    {
+     "texte": "4",
+     "correcte": false
+    },
+    {
+     "texte": "1",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q48",
+   "question": "Sur le schéma à 2 paires, combien de répartitions différentes sont présentées à la première division ?",
+   "reponses": [
+    {
+     "texte": "2",
+     "correcte": true
+    },
+    {
+     "texte": "4",
+     "correcte": false
+    },
+    {
+     "texte": "8",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q49",
+   "question": "Quelle division produit des cellules génétiquement identiques à la cellule mère ?",
+   "reponses": [
+    {
+     "texte": "La mitose",
+     "correcte": true
+    },
+    {
+     "texte": "La méiose",
+     "correcte": false
+    },
+    {
+     "texte": "La première division de la méiose seulement",
+     "correcte": false
+    }
+   ]
+  },
+  {
+   "id": "q50",
+   "question": "Quelle comparaison entre mitose et méiose est correcte, à partir d'une cellule ?",
+   "reponses": [
+    {
+     "texte": "La mitose donne 2 cellules, la méiose en donne 4 sur le schéma",
+     "correcte": true
+    },
+    {
+     "texte": "La mitose donne 4 cellules, la méiose en donne 2 sur le schéma",
+     "correcte": false
+    },
+    {
+     "texte": "Les deux donnent 2 cellules identiques",
+     "correcte": false
+    }
+   ]
+  }
+ ]
+  }
