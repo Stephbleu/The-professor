@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='1.1', KEY='theprofessor:data';
+const VERSION='1.2', KEY='theprofessor:data';
 // Un commentaire par note, de 0 à 10
 const COMMENTS=["Tout reste à découvrir. On reprend le cours ?","C'est un début. Ne lâche rien !","Les premières notions arrivent.","Encore fragile : une relecture t'aidera.","Tu progresses, continue !","La moyenne est là. Vise plus haut !","Pas mal du tout !","Bon travail !","Très bien, le cours rentre !","Excellent, presque parfait !","Parfait ! Le professeur s'incline."];
 const $app=document.getElementById('app');
