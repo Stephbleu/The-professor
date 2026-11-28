@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='1.2', KEY='theprofessor:data';
+const VERSION='1.3', KEY='theprofessor:data';
 // Un commentaire par note, de 0 à 10
 const COMMENTS=["Tout reste à découvrir. On reprend le cours ?","C'est un début. Ne lâche rien !","Les premières notions arrivent.","Encore fragile : une relecture t'aidera.","Tu progresses, continue !","La moyenne est là. Vise plus haut !","Pas mal du tout !","Bon travail !","Très bien, le cours rentre !","Excellent, presque parfait !","Parfait ! Le professeur s'incline."];
 const $app=document.getElementById('app');
@@ -54,8 +54,16 @@ function question(){
   answers.forEach(a=>{a.b.disabled=true;a.b.classList.remove('sel');if(a.r.correcte){a.b.classList.add('good');a.b.textContent='✓ '+a.r.texte}else if(a.r===picked){a.b.classList.add('bad');a.b.textContent='✗ '+a.r.texte}});
   if(picked.correcte){quiz.good++;(data.done[quiz.course.id]||(data.done[quiz.course.id]={}))[q.id]=true;save()}
   verdict.textContent=picked.correcte?'Bonne réponse !':'Mauvaise réponse';
+  const svg=q.schema&&quiz.course.schemas&&quiz.course.schemas[q.schema];
+  if(str(q.explication)||str(svg)){
+   // le schéma est affiché comme une image : aucun script ne peut s'y exécuter
+   const img=str(svg)?el('img',{className:'schema',alt:'Schéma explicatif',src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}):null;
+   if(img)img.onerror=()=>img.remove();
+   verdict.after(el('div',{className:'card'},str(q.explication)?el('p',{textContent:q.explication}):null,img));
+  }
   const next=btn(quiz.i+1<quiz.items.length?'Suivant':'Voir ma note',()=>{quiz.i++;quiz.i<quiz.items.length?question():result()},'primary');
   ok.replaceWith(next);
+  verdict.scrollIntoView({behavior:'smooth',block:'nearest'});
  },'primary');
  ok.disabled=true;
  screen([btn('✕ Quitter',()=>{if(confirm('Quitter ce QCM ? Les points déjà gagnés sont conservés.'))choose()},'link'),el('span',{textContent:`${quiz.i+1} / ${quiz.items.length}`})],
@@ -85,7 +93,7 @@ function check(c){
  if(['__proto__','constructor','prototype'].includes(c.id))throw Error('identifiant interdit');
  const ids=new Set();
  c.questions.forEach((q,k)=>{if(!q||!str(q.id)||ids.has(q.id)||!str(q.question)||!Array.isArray(q.reponses)||q.reponses.length!==3||!q.reponses.every(r=>r&&str(r.texte)&&typeof r.correcte==='boolean')||q.reponses.filter(r=>r.correcte).length!==1)throw Error('question '+(k+1)+' incorrecte');ids.add(q.id)});
- return{id:c.id,matiere:c.matiere.trim(),cours:c.cours.trim(),questions:c.questions};
+ return{id:c.id,matiere:c.matiere.trim(),cours:c.cours.trim(),questions:c.questions,schemas:c.schemas};
 }
 function backup(){const a=el('a',{href:URL.createObjectURL(new Blob([JSON.stringify({app:'theprofessor',data})],{type:'application/json'})),download:'theprofessor-sauvegarde.json'});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 function restore(f){

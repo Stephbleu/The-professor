@@ -1,4 +1,4 @@
-const PREFIX='theprofessor-', CACHE=PREFIX+'1.2';
+const PREFIX='theprofessor-', CACHE=PREFIX+'1.3';
 const FILES=['./','index.html','app.js','manifest.webmanifest','placeholder.svg','prof-192.png','prof-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(async()=>{const c=await caches.open(CACHE);
  // images personnelles : mises en cache si elles existent
