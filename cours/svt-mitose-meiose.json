@@ -2,28 +2,35 @@
  "id": "svt-3e-mitose-meiose",
  "matiere": "SVT",
  "cours": "Mitose et méiose",
+ "schemas": {
+  "mitose": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 384\" width=\"320\" height=\"384\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">Cellule mère : 4 chromosomes</text><circle cx=\"160\" cy=\"62\" r=\"38\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"143.5\" y=\"37.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(0 146 49)\"/><rect x=\"169.5\" y=\"37.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(0 172 49)\"/><rect x=\"143.5\" y=\"69.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(0 146 77)\"/><rect x=\"169.5\" y=\"69.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(0 172 77)\"/><path d=\"M160 104L160 128\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"215\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">copie</text><circle cx=\"160\" cy=\"172\" r=\"38\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"143.5\" y=\"147.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(-22 146 159)\"/><rect x=\"143.5\" y=\"147.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(22 146 159)\"/><circle cx=\"146\" cy=\"159\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"169.5\" y=\"147.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(-22 172 159)\"/><rect x=\"169.5\" y=\"147.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(22 172 159)\"/><circle cx=\"172\" cy=\"159\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"143.5\" y=\"179.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(-22 146 187)\"/><rect x=\"143.5\" y=\"179.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(22 146 187)\"/><circle cx=\"146\" cy=\"187\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"169.5\" y=\"179.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(-22 172 187)\"/><rect x=\"169.5\" y=\"179.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(22 172 187)\"/><circle cx=\"172\" cy=\"187\" r=\"2.5\" fill=\"#1d2433\"/><path d=\"M130 205L95 238\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><path d=\"M190 205L225 238\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"160\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">mitose</text><circle cx=\"82\" cy=\"282\" r=\"38\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"65.5\" y=\"257.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(0 68 269)\"/><rect x=\"91.5\" y=\"257.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(0 94 269)\"/><rect x=\"65.5\" y=\"289.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(0 68 297)\"/><rect x=\"91.5\" y=\"289.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(0 94 297)\"/><circle cx=\"238\" cy=\"282\" r=\"38\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"221.5\" y=\"257.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(0 224 269)\"/><rect x=\"247.5\" y=\"257.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(0 250 269)\"/><rect x=\"221.5\" y=\"289.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(0 224 297)\"/><rect x=\"247.5\" y=\"289.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(0 250 297)\"/><text x=\"160\" y=\"344\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">2 cellules identiques à 4 chromosomes</text><text x=\"160\" y=\"374\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Même taille : chromosomes d’une même paire</text></svg>",
+  "meiose": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 390\" width=\"320\" height=\"390\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">Après la copie : 4 chromosomes doubles</text><circle cx=\"160\" cy=\"64\" r=\"38\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"143.5\" y=\"39.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(-22 146 51)\"/><rect x=\"143.5\" y=\"39.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(22 146 51)\"/><circle cx=\"146\" cy=\"51\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"169.5\" y=\"39.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(-22 172 51)\"/><rect x=\"169.5\" y=\"39.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(22 172 51)\"/><circle cx=\"172\" cy=\"51\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"143.5\" y=\"71.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(-22 146 79)\"/><rect x=\"143.5\" y=\"71.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(22 146 79)\"/><circle cx=\"146\" cy=\"79\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"169.5\" y=\"71.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(-22 172 79)\"/><rect x=\"169.5\" y=\"71.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(22 172 79)\"/><circle cx=\"172\" cy=\"79\" r=\"2.5\" fill=\"#1d2433\"/><path d=\"M128 94L95 126\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><path d=\"M192 94L225 126\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"160\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">1re division</text><circle cx=\"82\" cy=\"164\" r=\"34\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"69.5\" y=\"152.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(-22 72 164)\"/><rect x=\"69.5\" y=\"152.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(22 72 164)\"/><circle cx=\"72\" cy=\"164\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"90.5\" y=\"156.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(-22 93 164)\"/><rect x=\"90.5\" y=\"156.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(22 93 164)\"/><circle cx=\"93\" cy=\"164\" r=\"2.5\" fill=\"#1d2433\"/><circle cx=\"238\" cy=\"164\" r=\"34\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"225.5\" y=\"152.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(-22 228 164)\"/><rect x=\"225.5\" y=\"152.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(22 228 164)\"/><circle cx=\"228\" cy=\"164\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"246.5\" y=\"156.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(-22 249 164)\"/><rect x=\"246.5\" y=\"156.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(22 249 164)\"/><circle cx=\"249\" cy=\"164\" r=\"2.5\" fill=\"#1d2433\"/><text x=\"160\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">2e division</text><path d=\"M70 198L45 262\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><path d=\"M94 198L119 262\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><path d=\"M226 198L201 262\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><path d=\"M250 198L275 262\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><circle cx=\"43\" cy=\"296\" r=\"32\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"30.5\" y=\"284.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(0 33 296)\"/><rect x=\"51.5\" y=\"288.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(0 54 296)\"/><circle cx=\"121\" cy=\"296\" r=\"32\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"108.5\" y=\"284.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(0 111 296)\"/><rect x=\"129.5\" y=\"288.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(0 132 296)\"/><circle cx=\"199\" cy=\"296\" r=\"32\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"186.5\" y=\"284.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(0 189 296)\"/><rect x=\"207.5\" y=\"288.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(0 210 296)\"/><circle cx=\"277\" cy=\"296\" r=\"32\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"264.5\" y=\"284.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(0 267 296)\"/><rect x=\"285.5\" y=\"288.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(0 288 296)\"/><text x=\"160\" y=\"352\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">4 cellules à 2 chromosomes</text><text x=\"160\" y=\"380\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Même taille : chromosomes d’une même paire</text></svg>",
+  "hasard": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 324\" width=\"320\" height=\"324\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">1re division de la méiose</text><text x=\"82\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">Possibilité 1</text><text x=\"238\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">Possibilité 2</text><path d=\"M160 32V262\" stroke=\"#c9cddb\" stroke-dasharray=\"4 4\"/><text x=\"160\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">4 types de gamètes possibles au total</text><circle cx=\"82\" cy=\"95\" r=\"34\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"65.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(-22 68 82)\"/><rect x=\"65.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(22 68 82)\"/><circle cx=\"68\" cy=\"82\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"91.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(-22 94 82)\"/><rect x=\"91.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(22 94 82)\"/><circle cx=\"94\" cy=\"82\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"65.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(-22 68 110)\"/><rect x=\"65.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(22 68 110)\"/><circle cx=\"68\" cy=\"110\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"91.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(-22 94 110)\"/><rect x=\"91.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(22 94 110)\"/><circle cx=\"94\" cy=\"110\" r=\"2.5\" fill=\"#1d2433\"/><circle cx=\"238\" cy=\"95\" r=\"34\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"221.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(-22 224 82)\"/><rect x=\"221.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(22 224 82)\"/><circle cx=\"224\" cy=\"82\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"247.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(-22 250 82)\"/><rect x=\"247.5\" y=\"70.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(22 250 82)\"/><circle cx=\"250\" cy=\"82\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"221.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(-22 224 110)\"/><rect x=\"221.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(22 224 110)\"/><circle cx=\"224\" cy=\"110\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"247.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(-22 250 110)\"/><rect x=\"247.5\" y=\"102.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(22 250 110)\"/><circle cx=\"250\" cy=\"110\" r=\"2.5\" fill=\"#1d2433\"/><path d=\"M82 132L82 150\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><path d=\"M238 132L238 150\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><circle cx=\"45\" cy=\"186\" r=\"30\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"32.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(-22 35 186)\"/><rect x=\"32.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(22 35 186)\"/><circle cx=\"35\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"53.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(-22 56 186)\"/><rect x=\"53.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(22 56 186)\"/><circle cx=\"56\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><circle cx=\"119\" cy=\"186\" r=\"30\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"106.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(-22 109 186)\"/><rect x=\"106.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(22 109 186)\"/><circle cx=\"109\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"127.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(-22 130 186)\"/><rect x=\"127.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(22 130 186)\"/><circle cx=\"130\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><circle cx=\"201\" cy=\"186\" r=\"30\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"188.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(-22 191 186)\"/><rect x=\"188.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#c0392b\" transform=\"rotate(22 191 186)\"/><circle cx=\"191\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"209.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(-22 212 186)\"/><rect x=\"209.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#9fd3ae\" transform=\"rotate(22 212 186)\"/><circle cx=\"212\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><circle cx=\"275\" cy=\"186\" r=\"30\" fill=\"#f6f7fb\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"262.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(-22 265 186)\"/><rect x=\"262.5\" y=\"174.0\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#e8a19a\" transform=\"rotate(22 265 186)\"/><circle cx=\"265\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><rect x=\"283.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(-22 286 186)\"/><rect x=\"283.5\" y=\"178.0\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#1e7a46\" transform=\"rotate(22 286 186)\"/><circle cx=\"286\" cy=\"186\" r=\"2.5\" fill=\"#1d2433\"/><text x=\"82\" y=\"240\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">donne 2 types</text><text x=\"238\" y=\"240\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">donne 2 autres</text><text x=\"160\" y=\"314\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Même taille : chromosomes d’une même paire</text></svg>"
+ },
  "questions": [
   {
-   "id": "q01",
-   "question": "Que permet de maintenir la mitose au cours des divisions cellulaires ?",
+   "id": "m01",
+   "question": "Mitose : à quoi sert-elle ?",
    "reponses": [
     {
-     "texte": "L'information génétique",
+     "texte": "À fabriquer de nouvelles cellules identiques",
      "correcte": true
     },
     {
-     "texte": "La diversité des gamètes",
+     "texte": "À fabriquer des cellules reproductrices",
      "correcte": false
     },
     {
-     "texte": "La division par deux du nombre de chromosomes",
+     "texte": "À mélanger l'information génétique",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La mitose donne des cellules identiques à la cellule de départ.",
+   "schema": "mitose"
   },
   {
-   "id": "q02",
-   "question": "Combien de cellules filles obtient-on après la mitose d'une cellule mère ?",
+   "id": "m02",
+   "question": "Mitose : combien de cellules obtient-on à partir d'une cellule ?",
    "reponses": [
     {
      "texte": "2",
@@ -34,104 +41,133 @@
      "correcte": false
     },
     {
+     "texte": "8",
+     "correcte": false
+    }
+   ],
+   "explication": "Une cellule mère se divise une fois et donne 2 cellules filles.",
+   "schema": "mitose"
+  },
+  {
+   "id": "m03",
+   "question": "Mitose : comment sont les 2 cellules obtenues ?",
+   "reponses": [
+    {
+     "texte": "Identiques à la cellule de départ",
+     "correcte": true
+    },
+    {
+     "texte": "Différentes l'une de l'autre",
+     "correcte": false
+    },
+    {
+     "texte": "Avec deux fois moins de chromosomes",
+     "correcte": false
+    }
+   ],
+   "explication": "Chaque cellule fille reçoit la même information génétique que la cellule mère.",
+   "schema": "mitose"
+  },
+  {
+   "id": "m04",
+   "question": "Mitose : pendant la croissance, à quoi sert-elle ?",
+   "reponses": [
+    {
+     "texte": "À augmenter le nombre de cellules",
+     "correcte": true
+    },
+    {
+     "texte": "À produire des gamètes",
+     "correcte": false
+    },
+    {
+     "texte": "À diminuer le nombre de chromosomes",
+     "correcte": false
+    }
+   ],
+   "explication": "Les nouvelles cellules permettent aux tissus et aux organes de grandir."
+  },
+  {
+   "id": "m05",
+   "question": "Mitose : des cellules de la peau sont remplacées. Qu'apporte la mitose ?",
+   "reponses": [
+    {
+     "texte": "De nouvelles cellules identiques",
+     "correcte": true
+    },
+    {
+     "texte": "Des cellules reproductrices",
+     "correcte": false
+    },
+    {
+     "texte": "Des cellules à 23 chromosomes chez l'être humain",
+     "correcte": false
+    }
+   ],
+   "explication": "La mitose assure le renouvellement des cellules."
+  },
+  {
+   "id": "m06",
+   "question": "Mitose : que doit faire la cellule avant de se diviser ?",
+   "reponses": [
+    {
+     "texte": "Copier ses chromosomes",
+     "correcte": true
+    },
+    {
+     "texte": "Perdre la moitié de ses chromosomes",
+     "correcte": false
+    },
+    {
+     "texte": "Mélanger ses chromosomes avec ceux d'une autre cellule",
+     "correcte": false
+    }
+   ],
+   "explication": "La copie permet ensuite de donner un jeu complet à chaque cellule fille.",
+   "schema": "mitose"
+  },
+  {
+   "id": "m07",
+   "question": "Mitose : après la copie, de quoi est formé un chromosome ?",
+   "reponses": [
+    {
+     "texte": "De 2 chromatides identiques",
+     "correcte": true
+    },
+    {
+     "texte": "D'une seule chromatide",
+     "correcte": false
+    },
+    {
+     "texte": "De 2 chromosomes différents",
+     "correcte": false
+    }
+   ],
+   "explication": "Un chromosome copié est double : il a 2 chromatides identiques, reliées entre elles.",
+   "schema": "mitose"
+  },
+  {
+   "id": "m08",
+   "question": "Mitose : avant la copie, combien de molécules d'ADN contient un chromosome ?",
+   "reponses": [
+    {
      "texte": "1",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q03",
-   "question": "Comment sont les cellules filles issues d'une mitose, par rapport à la cellule mère ?",
-   "reponses": [
-    {
-     "texte": "Génétiquement identiques",
      "correcte": true
     },
     {
-     "texte": "Génétiquement différentes",
+     "texte": "2",
      "correcte": false
     },
     {
-     "texte": "Porteuses de la moitié de l'information génétique",
+     "texte": "4",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Avant la copie, un chromosome contient une seule molécule d'ADN."
   },
   {
-   "id": "q04",
-   "question": "Quelle fonction ont les cellules filles issues d'une mitose, selon le cours ?",
-   "reponses": [
-    {
-     "texte": "La même que la cellule mère",
-     "correcte": true
-    },
-    {
-     "texte": "Toujours une fonction de gamète",
-     "correcte": false
-    },
-    {
-     "texte": "Une fonction opposée à celle de la cellule mère",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q05",
-   "question": "Quel est l'un des rôles des divisions par mitose ?",
-   "reponses": [
-    {
-     "texte": "Assurer le renouvellement des cellules",
-     "correcte": true
-    },
-    {
-     "texte": "Produire des gamètes tous différents",
-     "correcte": false
-    },
-    {
-     "texte": "Réunir un ovule et un spermatozoïde",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q06",
-   "question": "À quoi les mitoses contribuent-elles aussi ?",
-   "reponses": [
-    {
-     "texte": "À la croissance des tissus et des organes",
-     "correcte": true
-    },
-    {
-     "texte": "Au brassage des chromosomes dans les gamètes",
-     "correcte": false
-    },
-    {
-     "texte": "À la réduction du nombre de chromosomes",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q07",
-   "question": "Que se passe-t-il avant la mitose ?",
-   "reponses": [
-    {
-     "texte": "Chaque chromosome est copié",
-     "correcte": true
-    },
-    {
-     "texte": "Chaque chromosome est détruit",
-     "correcte": false
-    },
-    {
-     "texte": "Les chromosomes sont répartis dans des gamètes",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q08",
-   "question": "Après sa copie, combien de molécules d'ADN contient un chromosome ?",
+   "id": "m09",
+   "question": "Mitose : après la copie, combien de molécules d'ADN contient un chromosome ?",
    "reponses": [
     {
      "texte": "2",
@@ -142,68 +178,55 @@
      "correcte": false
     },
     {
-     "texte": "4",
+     "texte": "23",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La molécule d'ADN a été copiée : chaque chromatide en contient une."
   },
   {
-   "id": "q09",
-   "question": "Comment sont les deux molécules d'ADN d'un chromosome après la copie, avant la mitose ?",
+   "id": "m10",
+   "question": "Mitose : pendant la division, qu'est-ce qui se sépare ?",
    "reponses": [
     {
-     "texte": "Identiques",
+     "texte": "Les 2 chromatides de chaque chromosome",
      "correcte": true
     },
     {
-     "texte": "Totalement différentes",
+     "texte": "Les 2 chromosomes de chaque paire",
      "correcte": false
     },
     {
-     "texte": "Issues de deux chromosomes non homologues",
+     "texte": "Les 2 brins de chaque molécule d'ADN",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Chaque cellule fille reçoit une chromatide de chaque chromosome.",
+   "schema": "mitose"
   },
   {
-   "id": "q10",
-   "question": "Comment appelle-t-on chacune des deux parties identiques d'un chromosome double ?",
+   "id": "m11",
+   "question": "Mitose : quel est le bon ordre ?",
    "reponses": [
     {
-     "texte": "Une chromatide",
+     "texte": "Copie, puis séparation des chromatides",
      "correcte": true
     },
     {
-     "texte": "Un gamète",
+     "texte": "Séparation des chromatides, puis copie",
      "correcte": false
     },
     {
-     "texte": "Un noyau",
+     "texte": "Formation de 2 cellules, puis copie",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La cellule copie d'abord ses chromosomes, puis les partage également.",
+   "schema": "mitose"
   },
   {
-   "id": "q11",
-   "question": "Que sépare-t-on au cours de la mitose ?",
-   "reponses": [
-    {
-     "texte": "Les deux chromatides de chaque chromosome",
-     "correcte": true
-    },
-    {
-     "texte": "Les chromosomes homologues en deux lots",
-     "correcte": false
-    },
-    {
-     "texte": "Les deux brins de chaque molécule d'ADN",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q12",
-   "question": "Une cellule à 4 chromosomes subit une mitose. Combien de chromosomes a chaque cellule fille ?",
+   "id": "m12",
+   "question": "Mitose : une cellule a 4 chromosomes. Combien en a chaque cellule fille ?",
    "reponses": [
     {
      "texte": "4",
@@ -217,11 +240,13 @@
      "texte": "8",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La mitose conserve le nombre de chromosomes.",
+   "schema": "mitose"
   },
   {
-   "id": "q13",
-   "question": "Une cellule humaine à 46 chromosomes subit une mitose. Qu'obtient-on ?",
+   "id": "m13",
+   "question": "Mitose : une cellule humaine a 46 chromosomes. Qu'obtient-on ?",
    "reponses": [
     {
      "texte": "2 cellules à 46 chromosomes",
@@ -235,101 +260,51 @@
      "texte": "4 cellules à 23 chromosomes",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La mitose donne 2 cellules qui gardent chacune 46 chromosomes."
   },
   {
-   "id": "q14",
-   "question": "Quel est le bon ordre des événements ?",
+   "id": "m14",
+   "question": "Mitose : que devient l'information génétique d'une cellule à l'autre ?",
    "reponses": [
     {
-     "texte": "Copie des chromosomes, puis séparation des chromatides",
+     "texte": "Elle est conservée",
      "correcte": true
     },
     {
-     "texte": "Séparation des chromatides, puis copie dans la même mitose",
+     "texte": "Elle est divisée en deux",
      "correcte": false
     },
     {
-     "texte": "Formation des cellules filles, puis copie pour les former",
+     "texte": "Elle est mélangée au hasard",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Grâce à la copie puis au partage, chaque cellule garde la même information.",
+   "schema": "mitose"
   },
   {
-   "id": "q15",
-   "question": "Au début du cycle, avant la copie, un chromosome est formé de combien de molécules d'ADN ?",
+   "id": "m15",
+   "question": "Mitose : au moment de la copie, comment évolue la quantité d'ADN ?",
    "reponses": [
     {
-     "texte": "1",
+     "texte": "Elle double",
      "correcte": true
     },
-    {
-     "texte": "2",
-     "correcte": false
-    },
-    {
-     "texte": "23",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q16",
-   "question": "Sur la courbe de la quantité d'ADN par cellule, que traduit le passage de 3 à 6 unités ?",
-   "reponses": [
-    {
-     "texte": "La copie de l'ADN",
-     "correcte": true
-    },
-    {
-     "texte": "La séparation en deux cellules filles",
-     "correcte": false
-    },
-    {
-     "texte": "La disparition de chromosomes",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q17",
-   "question": "Après la copie, la quantité d'ADN de la cellule est :",
-   "reponses": [
-    {
-     "texte": "Multipliée par 2",
-     "correcte": true
-    },
-    {
-     "texte": "Divisée par 2",
-     "correcte": false
-    },
-    {
-     "texte": "Inchangée",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q18",
-   "question": "Que devient la quantité d'ADN par cellule lorsque la cellule se divise en deux après la copie ?",
-   "reponses": [
     {
      "texte": "Elle est divisée par 2",
-     "correcte": true
-    },
-    {
-     "texte": "Elle est multipliée par 2",
      "correcte": false
     },
     {
-     "texte": "Elle est multipliée par 4",
+     "texte": "Elle ne change pas",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Chaque molécule d'ADN est copiée, donc la quantité d'ADN double."
   },
   {
-   "id": "q19",
-   "question": "Une cellule a 3 unités d'ADN avant la copie. Combien en a-t-elle juste après la copie ?",
+   "id": "m16",
+   "question": "Mitose : une cellule contient une quantité 3 d'ADN. Quelle quantité a-t-elle après la copie ?",
    "reponses": [
     {
      "texte": "6",
@@ -340,14 +315,15 @@
      "correcte": false
     },
     {
-     "texte": "1,5",
+     "texte": "9",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La copie double la quantité d'ADN : 3 × 2 = 6."
   },
   {
-   "id": "q20",
-   "question": "Après la mitose d'une cellule contenant 6 unités d'ADN, combien en contient chaque cellule fille ?",
+   "id": "m17",
+   "question": "Mitose : après la copie, une cellule contient une quantité 6 d'ADN. Combien en reçoit chaque cellule fille ?",
    "reponses": [
     {
      "texte": "3",
@@ -361,209 +337,110 @@
      "texte": "12",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "L'ADN est partagé également entre les 2 cellules : 6 ÷ 2 = 3."
   },
   {
-   "id": "q21",
-   "question": "Sur la courbe, que signifie un palier à 3 unités entre deux divisions, avant la copie ?",
+   "id": "m18",
+   "question": "Mitose : pourquoi la copie des chromosomes est-elle nécessaire ?",
    "reponses": [
     {
-     "texte": "La quantité d'ADN reste stable",
+     "texte": "Pour que chaque cellule reçoive toute l'information",
      "correcte": true
     },
     {
-     "texte": "La quantité d'ADN double sans arrêt",
+     "texte": "Pour que chaque cellule reçoive la moitié de l'information",
      "correcte": false
     },
     {
-     "texte": "La cellule ne contient plus d'ADN",
+     "texte": "Pour que les 2 cellules soient différentes",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Sans copie, la cellule ne pourrait pas donner une information complète à chacune.",
+   "schema": "mitose"
   },
   {
-   "id": "q22",
-   "question": "Dans quel état est l'ADN des chromosomes bien visibles et compacts pendant la mitose ?",
+   "id": "m19",
+   "question": "Méiose : à quoi sert-elle ?",
    "reponses": [
     {
-     "texte": "Condensé",
+     "texte": "À fabriquer les gamètes",
      "correcte": true
     },
     {
-     "texte": "Décondensé",
+     "texte": "À faire grandir les os",
      "correcte": false
     },
     {
-     "texte": "Détruit",
+     "texte": "À remplacer les cellules de la peau",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La méiose produit les cellules reproductrices, appelées gamètes.",
+   "schema": "meiose"
   },
   {
-   "id": "q23",
-   "question": "Que permet de produire la méiose ?",
+   "id": "m20",
+   "question": "Méiose : que sont les gamètes qu'elle produit ?",
    "reponses": [
     {
-     "texte": "Les gamètes",
+     "texte": "Des cellules reproductrices",
      "correcte": true
     },
     {
-     "texte": "Les cellules identiques assurant la croissance",
+     "texte": "Des cellules de la peau",
      "correcte": false
     },
     {
-     "texte": "Directement la cellule-œuf",
+     "texte": "Des molécules d'ADN",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Les gamètes sont les cellules qui servent à la reproduction."
   },
   {
-   "id": "q24",
-   "question": "Que sont les gamètes ?",
-   "reponses": [
-    {
-     "texte": "Les cellules reproductrices",
-     "correcte": true
-    },
-    {
-     "texte": "Les chromosomes homologues",
-     "correcte": false
-    },
-    {
-     "texte": "Les copies d'une molécule d'ADN",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q25",
-   "question": "Chez l'être humain, quels sont les gamètes ?",
+   "id": "m21",
+   "question": "Méiose : chez l'être humain, quelles cellules sont produites grâce à elle ?",
    "reponses": [
     {
      "texte": "Les spermatozoïdes et les ovules",
      "correcte": true
     },
     {
-     "texte": "Les ovules et les cellules-œufs",
+     "texte": "Les cellules de la peau et du sang",
      "correcte": false
     },
     {
-     "texte": "Les spermatozoïdes et les cellules de la peau",
+     "texte": "Les cellules-œufs et les cellules des os",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Les gamètes humains sont les spermatozoïdes et les ovules."
   },
   {
-   "id": "q26",
-   "question": "Comment sont génétiquement les gamètes produits par méiose, selon le cours ?",
+   "id": "m22",
+   "question": "Méiose : comment sont les gamètes sur le plan génétique ?",
    "reponses": [
     {
-     "texte": "Différents",
+     "texte": "Ils peuvent être très variés",
      "correcte": true
     },
     {
-     "texte": "Toujours tous identiques",
+     "texte": "Ils sont tous identiques",
      "correcte": false
     },
     {
-     "texte": "Identiques à la cellule mère",
+     "texte": "Ils ont tous la même information que la cellule de départ",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La méiose permet une grande diversité génétique des gamètes.",
+   "schema": "hasard"
   },
   {
-   "id": "q27",
-   "question": "Combien de chromosomes contient normalement un spermatozoïde humain ?",
-   "reponses": [
-    {
-     "texte": "23",
-     "correcte": true
-    },
-    {
-     "texte": "46",
-     "correcte": false
-    },
-    {
-     "texte": "92",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q28",
-   "question": "Combien de chromosomes contient normalement un ovule humain ?",
-   "reponses": [
-    {
-     "texte": "23",
-     "correcte": true
-    },
-    {
-     "texte": "46",
-     "correcte": false
-    },
-    {
-     "texte": "22 paires",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q29",
-   "question": "Combien de chromosomes contient normalement la cellule-œuf humaine ?",
-   "reponses": [
-    {
-     "texte": "46",
-     "correcte": true
-    },
-    {
-     "texte": "23",
-     "correcte": false
-    },
-    {
-     "texte": "92",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q30",
-   "question": "Si l'ovule et le spermatozoïde avaient chacun 46 chromosomes, combien en aurait la cellule-œuf ?",
-   "reponses": [
-    {
-     "texte": "92",
-     "correcte": true
-    },
-    {
-     "texte": "46",
-     "correcte": false
-    },
-    {
-     "texte": "23",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q31",
-   "question": "Pourquoi le nombre de chromosomes doit-il être divisé par 2 lors de la formation des gamètes ?",
-   "reponses": [
-    {
-     "texte": "Pour que la cellule-œuf retrouve 46 chromosomes chez l'être humain",
-     "correcte": true
-    },
-    {
-     "texte": "Pour que la cellule-œuf n'ait que 23 chromosomes",
-     "correcte": false
-    },
-    {
-     "texte": "Pour que tous les gamètes soient identiques",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q32",
-   "question": "Combien de divisions successives comprend la méiose ?",
+   "id": "m23",
+   "question": "Méiose : combien de divisions successives comporte-t-elle ?",
    "reponses": [
     {
      "texte": "2",
@@ -574,86 +451,16 @@
      "correcte": false
     },
     {
-     "texte": "4",
+     "texte": "3",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La méiose comprend une première puis une seconde division.",
+   "schema": "meiose"
   },
   {
-   "id": "q33",
-   "question": "Que sépare la première division de la méiose ?",
-   "reponses": [
-    {
-     "texte": "Les chromosomes homologues de chaque paire",
-     "correcte": true
-    },
-    {
-     "texte": "Les deux chromatides de chaque chromosome",
-     "correcte": false
-    },
-    {
-     "texte": "Les deux brins de chaque molécule d'ADN",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q34",
-   "question": "Quel est l'effet de la première division de méiose sur le nombre de chromosomes par cellule ?",
-   "reponses": [
-    {
-     "texte": "Il est divisé par 2",
-     "correcte": true
-    },
-    {
-     "texte": "Il est multiplié par 2",
-     "correcte": false
-    },
-    {
-     "texte": "Il reste identique",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q35",
-   "question": "Que sépare la seconde division de la méiose ?",
-   "reponses": [
-    {
-     "texte": "Les deux chromatides de chaque chromosome double",
-     "correcte": true
-    },
-    {
-     "texte": "Les chromosomes homologues de chaque paire",
-     "correcte": false
-    },
-    {
-     "texte": "Les ovules des spermatozoïdes",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q36",
-   "question": "Quel est l'effet de la seconde division de méiose sur le nombre de cellules ?",
-   "reponses": [
-    {
-     "texte": "Il est multiplié par 2",
-     "correcte": true
-    },
-    {
-     "texte": "Il est divisé par 2",
-     "correcte": false
-    },
-    {
-     "texte": "Il reste identique",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q37",
-   "question": "Sur le schéma du cours, combien de cellules obtient-on à la fin de la méiose d'une cellule ?",
+   "id": "m24",
+   "question": "Méiose : lorsqu'elle est complète, combien de cellules obtient-on à partir d'une cellule ?",
    "reponses": [
     {
      "texte": "4",
@@ -667,47 +474,133 @@
      "texte": "8",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La 1re division donne 2 cellules, qui se divisent ensuite pour en donner 4.",
+   "schema": "meiose"
   },
   {
-   "id": "q38",
-   "question": "Dans le schéma du cours, que signifie la notation 2n ?",
+   "id": "m25",
+   "question": "Méiose : que se passe-t-il pour les chromosomes avant la 1re division ?",
    "reponses": [
     {
-     "texte": "Les chromosomes sont présents par paires",
+     "texte": "Ils sont copiés",
      "correcte": true
     },
     {
-     "texte": "Chaque cellule contient seulement 2 chromosomes",
+     "texte": "Ils sont détruits",
      "correcte": false
     },
     {
-     "texte": "La cellule a subi 2 divisions",
+     "texte": "Ils sont déjà partagés dans 4 cellules",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Au début de la méiose, chaque chromosome est double, avec 2 chromatides.",
+   "schema": "meiose"
   },
   {
-   "id": "q39",
-   "question": "Que signifie la notation n pour les cellules issues de la méiose ?",
+   "id": "m26",
+   "question": "Méiose : qu'est-ce qui se sépare pendant la 1re division ?",
    "reponses": [
     {
-     "texte": "Un seul chromosome de chaque paire est présent",
+     "texte": "Les 2 chromosomes de chaque paire",
      "correcte": true
     },
     {
-     "texte": "Deux chromosomes de chaque paire sont présents",
+     "texte": "Les 2 chromatides de chaque chromosome",
      "correcte": false
     },
     {
-     "texte": "La cellule n'a pas de chromosomes",
+     "texte": "Les 2 brins de chaque molécule d'ADN",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La 1re division sépare les chromosomes homologues, c'est-à-dire ceux d'une même paire.",
+   "schema": "meiose"
   },
   {
-   "id": "q40",
-   "question": "Une cellule à 4 chromosomes subit la méiose. Combien de chromosomes contient chaque cellule finale ?",
+   "id": "m27",
+   "question": "Méiose : que devient le nombre de chromosomes par cellule à la 1re division ?",
+   "reponses": [
+    {
+     "texte": "Il est divisé par 2",
+     "correcte": true
+    },
+    {
+     "texte": "Il est multiplié par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Il reste le même",
+     "correcte": false
+    }
+   ],
+   "explication": "Chaque nouvelle cellule reçoit un seul chromosome de chaque paire.",
+   "schema": "meiose"
+  },
+  {
+   "id": "m28",
+   "question": "Méiose : après la 1re division, de quoi est encore formé chaque chromosome ?",
+   "reponses": [
+    {
+     "texte": "De 2 chromatides",
+     "correcte": true
+    },
+    {
+     "texte": "D'une seule chromatide",
+     "correcte": false
+    },
+    {
+     "texte": "De 4 chromatides",
+     "correcte": false
+    }
+   ],
+   "explication": "La 1re division sépare les paires, mais les chromosomes restent doubles.",
+   "schema": "meiose"
+  },
+  {
+   "id": "m29",
+   "question": "Méiose : qu'est-ce qui se sépare pendant la 2e division ?",
+   "reponses": [
+    {
+     "texte": "Les 2 chromatides de chaque chromosome",
+     "correcte": true
+    },
+    {
+     "texte": "Les 2 chromosomes de chaque paire",
+     "correcte": false
+    },
+    {
+     "texte": "Les 2 brins de chaque molécule d'ADN",
+     "correcte": false
+    }
+   ],
+   "explication": "La 2e division sépare les chromatides de chaque chromosome double.",
+   "schema": "meiose"
+  },
+  {
+   "id": "m30",
+   "question": "Méiose : la 2e division commence avec 2 cellules. Combien y en a-t-il à la fin ?",
+   "reponses": [
+    {
+     "texte": "4",
+     "correcte": true
+    },
+    {
+     "texte": "2",
+     "correcte": false
+    },
+    {
+     "texte": "8",
+     "correcte": false
+    }
+   ],
+   "explication": "Chacune des 2 cellules se divise : on obtient 4 cellules.",
+   "schema": "meiose"
+  },
+  {
+   "id": "m31",
+   "question": "Méiose : une cellule a 4 chromosomes. Combien en a chaque cellule à la fin ?",
    "reponses": [
     {
      "texte": "2",
@@ -718,89 +611,174 @@
      "correcte": false
     },
     {
+     "texte": "8",
+     "correcte": false
+    }
+   ],
+   "explication": "La méiose divise par 2 le nombre de chromosomes : 4 ÷ 2 = 2.",
+   "schema": "meiose"
+  },
+  {
+   "id": "m32",
+   "question": "Méiose : chez l'être humain, elle part d'une cellule à 46 chromosomes. Combien en a un gamète ?",
+   "reponses": [
+    {
+     "texte": "23",
+     "correcte": true
+    },
+    {
+     "texte": "46",
+     "correcte": false
+    },
+    {
+     "texte": "92",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gamète reçoit un chromosome de chacune des 23 paires."
+  },
+  {
+   "id": "m33",
+   "question": "Méiose : un gamète reçoit combien de chromosomes de chaque paire ?",
+   "reponses": [
+    {
      "texte": "1",
-     "correcte": false
-    }
-   ]
-  },
-  {
-   "id": "q41",
-   "question": "Chez l'être humain, quel passage correspond à la méiose normale ?",
-   "reponses": [
-    {
-     "texte": "D'une cellule à 46 chromosomes à des cellules à 23 chromosomes",
      "correcte": true
     },
     {
-     "texte": "D'une cellule à 23 chromosomes à des cellules à 46 chromosomes",
+     "texte": "2",
      "correcte": false
     },
     {
-     "texte": "D'une cellule à 46 chromosomes à des cellules à 46 chromosomes",
+     "texte": "4",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Les 2 chromosomes d'une paire se séparent à la 1re division.",
+   "schema": "meiose"
   },
   {
-   "id": "q42",
-   "question": "Après la première division de méiose, comment est encore chaque chromosome ?",
+   "id": "m34",
+   "question": "Méiose : dans un ovule humain normal, comment sont les chromosomes ?",
    "reponses": [
     {
-     "texte": "Formé de deux chromatides",
+     "texte": "23 chromosomes, un de chaque paire",
      "correcte": true
     },
     {
-     "texte": "Formé d'une seule chromatide",
+     "texte": "23 paires de chromosomes",
      "correcte": false
     },
     {
-     "texte": "Associé à son homologue dans la même cellule",
+     "texte": "46 chromosomes, deux de chaque sorte",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Un ovule contient 23 chromosomes et non 23 paires."
   },
   {
-   "id": "q43",
-   "question": "Où intervient le hasard étudié dans ce cours ?",
+   "id": "m35",
+   "question": "Méiose : pourquoi est-il important de diviser par 2 le nombre de chromosomes ?",
    "reponses": [
     {
-     "texte": "Dans la répartition des chromosomes homologues",
+     "texte": "Pour retrouver le bon nombre après la fécondation",
      "correcte": true
     },
     {
-     "texte": "Dans le choix du nombre de divisions de la méiose",
+     "texte": "Pour obtenir des gamètes tous identiques",
      "correcte": false
     },
     {
-     "texte": "Dans la production de deux cellules identiques par mitose",
+     "texte": "Pour que la cellule-œuf ait moitié moins de chromosomes",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Les chromosomes des 2 gamètes se réunissent lors de la fécondation."
   },
   {
-   "id": "q44",
-   "question": "Au cours de quelle étape se produit la répartition au hasard étudiée dans le cours ?",
+   "id": "m36",
+   "question": "Méiose et fécondation : chez l'être humain, un ovule à 23 chromosomes et un spermatozoïde à 23 chromosomes s'unissent. Combien en a la cellule-œuf ?",
    "reponses": [
     {
-     "texte": "La première division de méiose",
+     "texte": "46",
      "correcte": true
     },
     {
-     "texte": "La seconde division de méiose",
+     "texte": "23",
      "correcte": false
     },
     {
-     "texte": "La mitose",
+     "texte": "92",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "23 + 23 = 46 : la cellule-œuf retrouve des paires de chromosomes."
   },
   {
-   "id": "q45",
-   "question": "Pourquoi parle-t-on de brassage génétique lors de la formation des gamètes ?",
+   "id": "m37",
+   "question": "Méiose et fécondation : imaginons que les gamètes humains gardent 46 chromosomes. Combien en aurait la cellule-œuf ?",
    "reponses": [
     {
-     "texte": "Parce qu'une grande diversité de gamètes est possible",
+     "texte": "92",
+     "correcte": true
+    },
+    {
+     "texte": "46",
+     "correcte": false
+    },
+    {
+     "texte": "23",
+     "correcte": false
+    }
+   ],
+   "explication": "46 + 46 = 92. La méiose évite ce doublement."
+  },
+  {
+   "id": "m38",
+   "question": "Méiose : à quel moment se fait la répartition au hasard des chromosomes de chaque paire ?",
+   "reponses": [
+    {
+     "texte": "Pendant la 1re division",
+     "correcte": true
+    },
+    {
+     "texte": "Après la formation des gamètes",
+     "correcte": false
+    },
+    {
+     "texte": "Pendant la copie des chromosomes",
+     "correcte": false
+    }
+   ],
+   "explication": "Lors de la 1re division, les chromosomes de chaque paire se répartissent au hasard.",
+   "schema": "hasard"
+  },
+  {
+   "id": "m39",
+   "question": "Méiose : qu'est-ce qui est réparti au hasard entre les 2 cellules à la 1re division ?",
+   "reponses": [
+    {
+     "texte": "Les chromosomes de chaque paire",
+     "correcte": true
+    },
+    {
+     "texte": "Les 2 brins de l'ADN",
+     "correcte": false
+    },
+    {
+     "texte": "Les noyaux de deux gamètes",
+     "correcte": false
+    }
+   ],
+   "explication": "Pour chaque paire, un chromosome va d'un côté et l'autre de l'autre côté.",
+   "schema": "hasard"
+  },
+  {
+   "id": "m40",
+   "question": "Méiose : pourquoi parle-t-on de brassage génétique ?",
+   "reponses": [
+    {
+     "texte": "Parce que de nombreux gamètes différents sont possibles",
      "correcte": true
     },
     {
@@ -808,14 +786,16 @@
      "correcte": false
     },
     {
-     "texte": "Parce que le nombre de chromosomes double dans chaque gamète",
+     "texte": "Parce que le nombre de chromosomes double",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La répartition au hasard crée de nombreuses combinaisons de chromosomes.",
+   "schema": "hasard"
   },
   {
-   "id": "q46",
-   "question": "Avec 2 paires de chromosomes, combien de types de gamètes différents la répartition au hasard permet-elle d'obtenir, sur le schéma du cours ?",
+   "id": "m41",
+   "question": "Méiose : avec 2 paires de chromosomes, combien de types de gamètes la répartition au hasard peut-elle donner au total ?",
    "reponses": [
     {
      "texte": "4",
@@ -829,47 +809,52 @@
      "texte": "8",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Il existe 2 répartitions possibles, donnant chacune 2 types : 4 au total.",
+   "schema": "hasard"
   },
   {
-   "id": "q47",
-   "question": "Sur le schéma à 2 paires, combien de types de gamètes différents donne une seule des deux répartitions possibles ?",
+   "id": "m42",
+   "question": "Méiose : le hasard agit sur chaque paire. Quel effet cela a-t-il sur les gamètes ?",
    "reponses": [
     {
-     "texte": "2",
+     "texte": "Cela augmente leur diversité",
      "correcte": true
     },
     {
-     "texte": "4",
+     "texte": "Cela les rend tous identiques",
      "correcte": false
     },
     {
-     "texte": "1",
+     "texte": "Cela double leur nombre de chromosomes",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "Les chromosomes peuvent être associés de différentes façons dans les gamètes.",
+   "schema": "hasard"
   },
   {
-   "id": "q48",
-   "question": "Sur le schéma à 2 paires, combien de répartitions différentes sont présentées à la première division ?",
+   "id": "m43",
+   "question": "Mitose ou méiose : quelle division sert à fabriquer les gamètes ?",
    "reponses": [
     {
-     "texte": "2",
+     "texte": "La méiose",
      "correcte": true
     },
     {
-     "texte": "4",
+     "texte": "La mitose",
      "correcte": false
     },
     {
-     "texte": "8",
+     "texte": "Les deux",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La méiose produit les gamètes ; la mitose sert notamment à la croissance."
   },
   {
-   "id": "q49",
-   "question": "Quelle division produit des cellules génétiquement identiques à la cellule mère ?",
+   "id": "m44",
+   "question": "Mitose ou méiose : quelle division permet de remplacer les cellules abîmées ?",
    "reponses": [
     {
      "texte": "La mitose",
@@ -880,28 +865,129 @@
      "correcte": false
     },
     {
-     "texte": "La première division de la méiose seulement",
+     "texte": "Aucune des deux",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La mitose renouvelle les cellules en produisant des cellules identiques."
   },
   {
-   "id": "q50",
-   "question": "Quelle comparaison entre mitose et méiose est correcte, à partir d'une cellule ?",
+   "id": "m45",
+   "question": "Mitose ou méiose : laquelle comporte deux divisions successives ?",
    "reponses": [
     {
-     "texte": "La mitose donne 2 cellules, la méiose en donne 4 sur le schéma",
+     "texte": "La méiose",
      "correcte": true
     },
     {
-     "texte": "La mitose donne 4 cellules, la méiose en donne 2 sur le schéma",
+     "texte": "La mitose",
      "correcte": false
     },
     {
-     "texte": "Les deux donnent 2 cellules identiques",
+     "texte": "Les deux",
      "correcte": false
     }
-   ]
+   ],
+   "explication": "La méiose enchaîne 2 divisions ; la mitose n'en comporte qu'une.",
+   "schema": "meiose"
+  },
+  {
+   "id": "m46",
+   "question": "Mitose ou méiose : laquelle conserve le nombre de chromosomes ?",
+   "reponses": [
+    {
+     "texte": "La mitose",
+     "correcte": true
+    },
+    {
+     "texte": "La méiose",
+     "correcte": false
+    },
+    {
+     "texte": "Aucune des deux",
+     "correcte": false
+    }
+   ],
+   "explication": "Après une mitose, chaque cellule a autant de chromosomes que la cellule mère.",
+   "schema": "mitose"
+  },
+  {
+   "id": "m47",
+   "question": "Mitose ou méiose : une cellule donne 4 cellules avec moitié moins de chromosomes. Qu'est-ce que c'est ?",
+   "reponses": [
+    {
+     "texte": "Une méiose",
+     "correcte": true
+    },
+    {
+     "texte": "Une mitose",
+     "correcte": false
+    },
+    {
+     "texte": "Une fécondation",
+     "correcte": false
+    }
+   ],
+   "explication": "4 cellules et deux fois moins de chromosomes : c'est le résultat de la méiose.",
+   "schema": "meiose"
+  },
+  {
+   "id": "m48",
+   "question": "Mitose ou méiose : une cellule donne 2 cellules identiques à elle. Qu'est-ce que c'est ?",
+   "reponses": [
+    {
+     "texte": "Une mitose",
+     "correcte": true
+    },
+    {
+     "texte": "Une méiose",
+     "correcte": false
+    },
+    {
+     "texte": "Une fécondation",
+     "correcte": false
+    }
+   ],
+   "explication": "2 cellules identiques à la cellule de départ : c'est une mitose.",
+   "schema": "mitose"
+  },
+  {
+   "id": "m49",
+   "question": "Mitose et méiose : qu'ont-elles en commun avant la première séparation ?",
+   "reponses": [
+    {
+     "texte": "Les chromosomes ont été copiés",
+     "correcte": true
+    },
+    {
+     "texte": "Le nombre de cellules a été multiplié par 4",
+     "correcte": false
+    },
+    {
+     "texte": "Les gamètes sont déjà formés",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans les deux cas, les chromosomes sont copiés avant d'être séparés."
+  },
+  {
+   "id": "m50",
+   "question": "Mitose et méiose : à partir d'une cellule, combien de cellules donnent-elles ?",
+   "reponses": [
+    {
+     "texte": "Mitose : 2 ; méiose : 4",
+     "correcte": true
+    },
+    {
+     "texte": "Mitose : 4 ; méiose : 2",
+     "correcte": false
+    },
+    {
+     "texte": "Mitose : 2 ; méiose : 2",
+     "correcte": false
+    }
+   ],
+   "explication": "La mitose comporte 1 division, la méiose en comporte 2."
   }
  ]
-  }
+}
