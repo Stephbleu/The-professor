@@ -1,0 +1,994 @@
+{
+ "id": "pc-modele-moleculaire",
+ "matiere": "Physique-Chimie",
+ "cours": "Le modèle moléculaire",
+ "schemas": {
+  "etats": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 318\" width=\"320\" height=\"318\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><path d=\"M20 25v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M180 35v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M20 190v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M180 190v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M20 25h120\" stroke=\"#8a91a6\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"40\" r=\"6\" fill=\"#263b80\"/><circle cx=\"92\" cy=\"52\" r=\"6\" fill=\"#263b80\"/><circle cx=\"60\" cy=\"78\" r=\"6\" fill=\"#263b80\"/><circle cx=\"112\" cy=\"96\" r=\"6\" fill=\"#263b80\"/><circle cx=\"34\" cy=\"108\" r=\"6\" fill=\"#263b80\"/><circle cx=\"75\" cy=\"36\" r=\"6\" fill=\"#263b80\"/><circle cx=\"118\" cy=\"66\" r=\"6\" fill=\"#263b80\"/><circle cx=\"226.6\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"254.1\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"266.9\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"240.4\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"211.7\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"218.7\" cy=\"119.3\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"247.6\" cy=\"119.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"233.2\" cy=\"119.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"260.6\" cy=\"118.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"268.6\" cy=\"109.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"211.9\" cy=\"109.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"225.9\" cy=\"109.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"253.3\" cy=\"108.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"240.5\" cy=\"109.2\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"233.1\" cy=\"99.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"261.4\" cy=\"99.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"218.6\" cy=\"99.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"246.3\" cy=\"98.7\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"269.3\" cy=\"90.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"211.5\" cy=\"89.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"226.3\" cy=\"89.9\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"254.5\" cy=\"89.7\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"95.1\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"75.5\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"109.4\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"28.0\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"122.8\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"57.2\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"45.0\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"133.5\" cy=\"278.6\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"85.3\" cy=\"277.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"66.4\" cy=\"276.2\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"36.5\" cy=\"275.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"101.9\" cy=\"274.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"116.0\" cy=\"274.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"51.0\" cy=\"273.6\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"76.4\" cy=\"269.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"26.8\" cy=\"268.3\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"127.8\" cy=\"268.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"92.2\" cy=\"267.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"60.9\" cy=\"265.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"42.6\" cy=\"265.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"108.9\" cy=\"264.2\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"119.9\" cy=\"259.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"82.6\" cy=\"258.7\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"70.6\" cy=\"258.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"32.6\" cy=\"257.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"133.7\" cy=\"257.6\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"52.1\" cy=\"257.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><text x=\"80\" y=\"17\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Gaz</text><text x=\"80\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">dispersé, désordonné</text><text x=\"240\" y=\"17\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Solide non cristallin</text><text x=\"240\" y=\"153\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">compact, désordonné</text><text x=\"80\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Liquide</text><text x=\"80\" y=\"308\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">compact, désordonné</text><text x=\"240\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Solide cristallin</text><text x=\"240\" y=\"308\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">compact, ordonné</text></svg>",
+  "pression": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><path d=\"M20 30v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M180 30v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M20 30h120M180 30h120\" stroke=\"#8a91a6\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"55\" r=\"6\" fill=\"#263b80\"/><circle cx=\"105\" cy=\"70\" r=\"6\" fill=\"#263b80\"/><circle cx=\"60\" cy=\"105\" r=\"6\" fill=\"#263b80\"/><circle cx=\"118\" cy=\"112\" r=\"6\" fill=\"#263b80\"/><circle cx=\"195\" cy=\"47\" r=\"6\" fill=\"#263b80\"/><circle cx=\"202\" cy=\"69\" r=\"6\" fill=\"#263b80\"/><circle cx=\"195\" cy=\"91\" r=\"6\" fill=\"#263b80\"/><circle cx=\"202\" cy=\"113\" r=\"6\" fill=\"#263b80\"/><circle cx=\"218\" cy=\"52\" r=\"6\" fill=\"#263b80\"/><circle cx=\"225\" cy=\"74\" r=\"6\" fill=\"#263b80\"/><circle cx=\"218\" cy=\"96\" r=\"6\" fill=\"#263b80\"/><circle cx=\"225\" cy=\"118\" r=\"6\" fill=\"#263b80\"/><circle cx=\"241\" cy=\"47\" r=\"6\" fill=\"#263b80\"/><circle cx=\"248\" cy=\"69\" r=\"6\" fill=\"#263b80\"/><circle cx=\"241\" cy=\"91\" r=\"6\" fill=\"#263b80\"/><circle cx=\"248\" cy=\"113\" r=\"6\" fill=\"#263b80\"/><circle cx=\"264\" cy=\"52\" r=\"6\" fill=\"#263b80\"/><circle cx=\"271\" cy=\"74\" r=\"6\" fill=\"#263b80\"/><circle cx=\"264\" cy=\"96\" r=\"6\" fill=\"#263b80\"/><circle cx=\"271\" cy=\"118\" r=\"6\" fill=\"#263b80\"/><circle cx=\"287\" cy=\"47\" r=\"6\" fill=\"#263b80\"/><circle cx=\"294\" cy=\"69\" r=\"6\" fill=\"#263b80\"/><circle cx=\"287\" cy=\"91\" r=\"6\" fill=\"#263b80\"/><circle cx=\"294\" cy=\"113\" r=\"6\" fill=\"#263b80\"/><text x=\"80\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Particules écartées</text><text x=\"240\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Particules serrées</text><text x=\"80\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">moins de chocs</text><text x=\"240\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">plus de chocs</text><text x=\"160\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">Même température et même type de particules</text></svg>",
+  "changements": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 212\" width=\"320\" height=\"212\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><rect x=\"8\" y=\"75\" width=\"74\" height=\"40\" rx=\"10\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"45\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Solide</text><rect x=\"123\" y=\"75\" width=\"74\" height=\"40\" rx=\"10\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Liquide</text><rect x=\"238\" y=\"75\" width=\"74\" height=\"40\" rx=\"10\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"275\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Gaz</text><path d=\"M45 72Q102 25 156 72\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"101\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">fusion</text><path d=\"M166 72Q220 25 275 72\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"221\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">vaporisation</text><path d=\"M275 118Q220 165 166 118\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"221\" y=\"160\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">liquéfaction</text><path d=\"M156 118Q102 165 45 118\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"101\" y=\"160\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">solidification</text><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">La matière reçoit de l’énergie thermique</text><text x=\"160\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">La matière cède de l’énergie thermique</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "p01",
+   "question": "Modèle moléculaire : pour expliquer une observation, de quoi doit-on parler ?",
+   "reponses": [
+    {
+     "texte": "Des molécules",
+     "correcte": true
+    },
+    {
+     "texte": "Seulement de la couleur de la matière",
+     "correcte": false
+    },
+    {
+     "texte": "Seulement de la forme du récipient",
+     "correcte": false
+    }
+   ],
+   "explication": "Raisonner avec le modèle moléculaire, c'est argumenter avec les molécules."
+  },
+  {
+   "id": "p02",
+   "question": "État gazeux : comment sont les particules les unes par rapport aux autres ?",
+   "reponses": [
+    {
+     "texte": "Dispersées : elles ne se touchent pas",
+     "correcte": true
+    },
+    {
+     "texte": "Compactes : elles sont en contact",
+     "correcte": false
+    },
+    {
+     "texte": "Rangées en lignes et en colonnes",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans un gaz, les particules sont dispersées.",
+   "schema": "etats"
+  },
+  {
+   "id": "p03",
+   "question": "État gazeux : comment les particules sont-elles disposées ?",
+   "reponses": [
+    {
+     "texte": "De façon désordonnée",
+     "correcte": true
+    },
+    {
+     "texte": "En lignes régulières",
+     "correcte": false
+    },
+    {
+     "texte": "En colonnes régulières",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans un gaz, les particules ne sont pas rangées.",
+   "schema": "etats"
+  },
+  {
+   "id": "p04",
+   "question": "État liquide : quels mots décrivent la disposition des particules ?",
+   "reponses": [
+    {
+     "texte": "Compacte et désordonnée",
+     "correcte": true
+    },
+    {
+     "texte": "Dispersée et désordonnée",
+     "correcte": false
+    },
+    {
+     "texte": "Compacte et ordonnée",
+     "correcte": false
+    }
+   ],
+   "explication": "Les particules d'un liquide sont en contact, sans être rangées.",
+   "schema": "etats"
+  },
+  {
+   "id": "p05",
+   "question": "Solide cristallin : quels mots décrivent la disposition des particules ?",
+   "reponses": [
+    {
+     "texte": "Compacte et ordonnée",
+     "correcte": true
+    },
+    {
+     "texte": "Compacte et désordonnée",
+     "correcte": false
+    },
+    {
+     "texte": "Dispersée et ordonnée",
+     "correcte": false
+    }
+   ],
+   "explication": "Les particules se touchent et sont bien rangées.",
+   "schema": "etats"
+  },
+  {
+   "id": "p06",
+   "question": "Solides : lequel de ces arrangements est aussi possible pour un solide ?",
+   "reponses": [
+    {
+     "texte": "Compact et désordonné",
+     "correcte": true
+    },
+    {
+     "texte": "Dispersé et désordonné",
+     "correcte": false
+    },
+    {
+     "texte": "Dispersé et ordonné",
+     "correcte": false
+    }
+   ],
+   "explication": "Un solide est compact. Il peut être désordonné, ou ordonné s'il est cristallin.",
+   "schema": "etats"
+  },
+  {
+   "id": "p07",
+   "question": "Représentation d'un état : des particules se touchent et sont bien rangées. Que représente-t-on ?",
+   "reponses": [
+    {
+     "texte": "Un solide cristallin",
+     "correcte": true
+    },
+    {
+     "texte": "Un liquide",
+     "correcte": false
+    },
+    {
+     "texte": "Un gaz",
+     "correcte": false
+    }
+   ],
+   "explication": "Un arrangement compact et ordonné représente un solide cristallin.",
+   "schema": "etats"
+  },
+  {
+   "id": "p08",
+   "question": "Représentation d'un état : des particules sont éloignées et désordonnées. Que représente-t-on ?",
+   "reponses": [
+    {
+     "texte": "Un gaz",
+     "correcte": true
+    },
+    {
+     "texte": "Un liquide",
+     "correcte": false
+    },
+    {
+     "texte": "Un solide",
+     "correcte": false
+    }
+   ],
+   "explication": "Des particules qui ne se touchent pas représentent un gaz.",
+   "schema": "etats"
+  },
+  {
+   "id": "p09",
+   "question": "Dessin d'un liquide : jusqu'où les particules doivent-elles aller dans la largeur du récipient ?",
+   "reponses": [
+    {
+     "texte": "Elles touchent les deux bords",
+     "correcte": true
+    },
+    {
+     "texte": "Elles restent loin des deux bords",
+     "correcte": false
+    },
+    {
+     "texte": "Elles touchent un seul bord",
+     "correcte": false
+    }
+   ],
+   "explication": "Un liquide prend la forme de son récipient.",
+   "schema": "etats"
+  },
+  {
+   "id": "p10",
+   "question": "Dessin d'un liquide au repos : comment représente-t-on sa surface libre ?",
+   "reponses": [
+    {
+     "texte": "Plane et horizontale",
+     "correcte": true
+    },
+    {
+     "texte": "En forme de tas pointu",
+     "correcte": false
+    },
+    {
+     "texte": "Inclinée",
+     "correcte": false
+    }
+   ],
+   "explication": "Les particules du dessus sont à peu près à la même hauteur.",
+   "schema": "etats"
+  },
+  {
+   "id": "p11",
+   "question": "Liquide : quelle propriété explique qu'on le dessine contre les deux bords du récipient ?",
+   "reponses": [
+    {
+     "texte": "Il prend la forme du récipient",
+     "correcte": true
+    },
+    {
+     "texte": "Il possède une forme propre",
+     "correcte": false
+    },
+    {
+     "texte": "Ses particules sont très éloignées",
+     "correcte": false
+    }
+   ],
+   "explication": "Le liquide n'a pas de forme propre.",
+   "schema": "etats"
+  },
+  {
+   "id": "p12",
+   "question": "Dessin d'un solide : pour le distinguer d'un liquide, comment le représente-t-on dans un récipient large ?",
+   "reponses": [
+    {
+     "texte": "Sans qu'il touche les deux bords",
+     "correcte": true
+    },
+    {
+     "texte": "En remplissant toute la largeur",
+     "correcte": false
+    },
+    {
+     "texte": "Avec des particules très éloignées",
+     "correcte": false
+    }
+   ],
+   "explication": "On montre ainsi que le solide garde sa forme propre.",
+   "schema": "etats"
+  },
+  {
+   "id": "p13",
+   "question": "Solide : que signifie « il possède une forme propre » ?",
+   "reponses": [
+    {
+     "texte": "Il ne prend pas la forme du récipient",
+     "correcte": true
+    },
+    {
+     "texte": "Il prend toujours la forme du récipient",
+     "correcte": false
+    },
+    {
+     "texte": "Il occupe tout l'espace disponible",
+     "correcte": false
+    }
+   ],
+   "explication": "Un solide garde sa forme quand on le place dans un récipient."
+  },
+  {
+   "id": "p14",
+   "question": "Liquide et gaz : dans lequel les particules sont-elles en contact ?",
+   "reponses": [
+    {
+     "texte": "Dans le liquide",
+     "correcte": true
+    },
+    {
+     "texte": "Dans le gaz",
+     "correcte": false
+    },
+    {
+     "texte": "Dans aucun des deux",
+     "correcte": false
+    }
+   ],
+   "explication": "Un liquide est compact, alors qu'un gaz est dispersé.",
+   "schema": "etats"
+  },
+  {
+   "id": "p15",
+   "question": "Masse : à quoi est-elle liée ?",
+   "reponses": [
+    {
+     "texte": "À la quantité de matière",
+     "correcte": true
+    },
+    {
+     "texte": "À la forme du récipient",
+     "correcte": false
+    },
+    {
+     "texte": "Au rangement des particules seulement",
+     "correcte": false
+    }
+   ],
+   "explication": "La masse est liée à la quantité de matière, donc au nombre de particules."
+  },
+  {
+   "id": "p16",
+   "question": "Masse : on ajoute des particules identiques. Comment évolue la masse ?",
+   "reponses": [
+    {
+     "texte": "Elle augmente",
+     "correcte": true
+    },
+    {
+     "texte": "Elle diminue",
+     "correcte": false
+    },
+    {
+     "texte": "Elle reste la même",
+     "correcte": false
+    }
+   ],
+   "explication": "Plus il y a de particules, plus la masse est grande."
+  },
+  {
+   "id": "p17",
+   "question": "Masse : deux échantillons ont des particules identiques. Lequel a la plus grande masse ?",
+   "reponses": [
+    {
+     "texte": "Celui qui a le plus de particules",
+     "correcte": true
+    },
+    {
+     "texte": "Celui qui a le moins de particules",
+     "correcte": false
+    },
+    {
+     "texte": "Celui dont le récipient est le plus haut",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec des particules identiques, il suffit de comparer leur nombre."
+  },
+  {
+   "id": "p18",
+   "question": "Volume d'un solide ou d'un liquide : à quoi correspond-il ?",
+   "reponses": [
+    {
+     "texte": "À l'espace occupé par ses particules",
+     "correcte": true
+    },
+    {
+     "texte": "Au nombre de chocs contre une paroi",
+     "correcte": false
+    },
+    {
+     "texte": "À l'agitation de ses molécules",
+     "correcte": false
+    }
+   ],
+   "explication": "Pour un solide ou un liquide, on regarde l'espace occupé par les particules."
+  },
+  {
+   "id": "p19",
+   "question": "Volume d'un gaz : à quoi correspond-il ?",
+   "reponses": [
+    {
+     "texte": "À l'espace où ses particules se déplacent librement",
+     "correcte": true
+    },
+    {
+     "texte": "À la taille d'une seule particule",
+     "correcte": false
+    },
+    {
+     "texte": "Au nombre total de particules",
+     "correcte": false
+    }
+   ],
+   "explication": "Les particules d'un gaz peuvent se déplacer dans tout l'espace disponible."
+  },
+  {
+   "id": "p20",
+   "question": "Gaz : il est enfermé dans une bouteille de 1 litre. Quel volume occupe-t-il ?",
+   "reponses": [
+    {
+     "texte": "1 litre",
+     "correcte": true
+    },
+    {
+     "texte": "La moitié d'un litre",
+     "correcte": false
+    },
+    {
+     "texte": "Seulement le volume de ses particules",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gaz occupe le volume du récipient fermé."
+  },
+  {
+   "id": "p21",
+   "question": "Température : à quoi est-elle liée dans le modèle moléculaire ?",
+   "reponses": [
+    {
+     "texte": "À l'agitation des molécules",
+     "correcte": true
+    },
+    {
+     "texte": "Au nombre de récipients",
+     "correcte": false
+    },
+    {
+     "texte": "À la couleur des molécules",
+     "correcte": false
+    }
+   ],
+   "explication": "La température est liée à l'agitation des molécules."
+  },
+  {
+   "id": "p22",
+   "question": "Agitation : dans quel ordre augmente-t-elle, selon les états de la matière ?",
+   "reponses": [
+    {
+     "texte": "Solide, liquide, gaz",
+     "correcte": true
+    },
+    {
+     "texte": "Gaz, liquide, solide",
+     "correcte": false
+    },
+    {
+     "texte": "Liquide, solide, gaz",
+     "correcte": false
+    }
+   ],
+   "explication": "Pour un même corps à la même pression, l'agitation augmente du solide vers le gaz."
+  },
+  {
+   "id": "p23",
+   "question": "Solide : quel est le mouvement de ses particules ?",
+   "reponses": [
+    {
+     "texte": "Elles vibrent sans changer de voisines",
+     "correcte": true
+    },
+    {
+     "texte": "Elles changent sans cesse de voisines",
+     "correcte": false
+    },
+    {
+     "texte": "Elles se déplacent indépendamment les unes des autres",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans un solide, les particules vibrent sur elles-mêmes."
+  },
+  {
+   "id": "p24",
+   "question": "Liquide : comment ses particules se déplacent-elles ?",
+   "reponses": [
+    {
+     "texte": "Elles restent groupées et changent de voisines",
+     "correcte": true
+    },
+    {
+     "texte": "Elles gardent toujours les mêmes voisines",
+     "correcte": false
+    },
+    {
+     "texte": "Elles se déplacent loin les unes des autres",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans un liquide, les particules se déplacent les unes par rapport aux autres."
+  },
+  {
+   "id": "p25",
+   "question": "Gaz : comment ses particules se déplacent-elles ?",
+   "reponses": [
+    {
+     "texte": "Indépendamment les unes des autres",
+     "correcte": true
+    },
+    {
+     "texte": "En restant toujours groupées",
+     "correcte": false
+    },
+    {
+     "texte": "En vibrant sans quitter leur place",
+     "correcte": false
+    }
+   ],
+   "explication": "Les particules d'un gaz se déplacent de manière indépendante."
+  },
+  {
+   "id": "p26",
+   "question": "Mouvement des particules : elles restent groupées mais changent de voisines. Quel est l'état ?",
+   "reponses": [
+    {
+     "texte": "Liquide",
+     "correcte": true
+    },
+    {
+     "texte": "Solide",
+     "correcte": false
+    },
+    {
+     "texte": "Gazeux",
+     "correcte": false
+    }
+   ],
+   "explication": "Ce mouvement est celui des particules d'un liquide."
+  },
+  {
+   "id": "p27",
+   "question": "Pression : à quoi correspond-elle ?",
+   "reponses": [
+    {
+     "texte": "Aux chocs des particules contre la paroi",
+     "correcte": true
+    },
+    {
+     "texte": "À la masse d'une seule particule",
+     "correcte": false
+    },
+    {
+     "texte": "À la forme du récipient",
+     "correcte": false
+    }
+   ],
+   "explication": "La pression est liée au nombre de chocs contre la paroi par unité de temps.",
+   "schema": "pression"
+  },
+  {
+   "id": "p28",
+   "question": "Pression : à même température, que se passe-t-il s'il y a davantage de chocs sur la même paroi chaque seconde ?",
+   "reponses": [
+    {
+     "texte": "La pression est plus grande",
+     "correcte": true
+    },
+    {
+     "texte": "La pression est plus petite",
+     "correcte": false
+    },
+    {
+     "texte": "La pression devient nulle",
+     "correcte": false
+    }
+   ],
+   "explication": "À température égale, plus de chocs par seconde signifie une pression plus grande.",
+   "schema": "pression"
+  },
+  {
+   "id": "p29",
+   "question": "Pression d'un gaz : à même température, on rapproche ses particules. Comment évolue la pression ?",
+   "reponses": [
+    {
+     "texte": "Elle augmente",
+     "correcte": true
+    },
+    {
+     "texte": "Elle diminue",
+     "correcte": false
+    },
+    {
+     "texte": "Elle devient nulle",
+     "correcte": false
+    }
+   ],
+   "explication": "Des particules plus serrées frappent plus souvent la paroi.",
+   "schema": "pression"
+  },
+  {
+   "id": "p30",
+   "question": "Pression d'un gaz : à même température, ses particules sont plus écartées. Que peut-on dire de la pression ?",
+   "reponses": [
+    {
+     "texte": "Elle est plus faible",
+     "correcte": true
+    },
+    {
+     "texte": "Elle est plus forte",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est forcément inchangée",
+     "correcte": false
+    }
+   ],
+   "explication": "Des particules plus écartées frappent moins souvent la paroi.",
+   "schema": "pression"
+  },
+  {
+   "id": "p31",
+   "question": "Changements d'état : de quoi sont-ils la conséquence ?",
+   "reponses": [
+    {
+     "texte": "D'un transfert d'énergie thermique",
+     "correcte": true
+    },
+    {
+     "texte": "D'un changement de couleur du récipient",
+     "correcte": false
+    },
+    {
+     "texte": "De la disparition des particules",
+     "correcte": false
+    }
+   ],
+   "explication": "La matière reçoit de l'énergie de son environnement ou lui en cède.",
+   "schema": "changements"
+  },
+  {
+   "id": "p32",
+   "question": "Transfert thermique : lors d'une fusion, dans quel sens se fait-il ?",
+   "reponses": [
+    {
+     "texte": "De l'environnement vers la matière",
+     "correcte": true
+    },
+    {
+     "texte": "De la matière vers l'environnement",
+     "correcte": false
+    },
+    {
+     "texte": "Il n'y a aucun transfert",
+     "correcte": false
+    }
+   ],
+   "explication": "Pour fondre, la matière reçoit de l'énergie thermique.",
+   "schema": "changements"
+  },
+  {
+   "id": "p33",
+   "question": "Transfert thermique : lors d'une solidification, dans quel sens se fait-il ?",
+   "reponses": [
+    {
+     "texte": "De la matière vers l'environnement",
+     "correcte": true
+    },
+    {
+     "texte": "De l'environnement vers la matière",
+     "correcte": false
+    },
+    {
+     "texte": "Il n'y a aucun transfert",
+     "correcte": false
+    }
+   ],
+   "explication": "Pour se solidifier, la matière cède de l'énergie thermique.",
+   "schema": "changements"
+  },
+  {
+   "id": "p34",
+   "question": "Fusion : de quel état vers quel état passe-t-on ?",
+   "reponses": [
+    {
+     "texte": "Du solide au liquide",
+     "correcte": true
+    },
+    {
+     "texte": "Du liquide au solide",
+     "correcte": false
+    },
+    {
+     "texte": "Du liquide au gaz",
+     "correcte": false
+    }
+   ],
+   "explication": "La fusion est le passage de l'état solide à l'état liquide.",
+   "schema": "changements"
+  },
+  {
+   "id": "p35",
+   "question": "Vaporisation : de quel état vers quel état passe-t-on ?",
+   "reponses": [
+    {
+     "texte": "Du liquide au gaz",
+     "correcte": true
+    },
+    {
+     "texte": "Du gaz au liquide",
+     "correcte": false
+    },
+    {
+     "texte": "Du solide au liquide",
+     "correcte": false
+    }
+   ],
+   "explication": "La vaporisation est le passage de l'état liquide à l'état gazeux.",
+   "schema": "changements"
+  },
+  {
+   "id": "p36",
+   "question": "Liquéfaction : de quel état vers quel état passe-t-on ?",
+   "reponses": [
+    {
+     "texte": "Du gaz au liquide",
+     "correcte": true
+    },
+    {
+     "texte": "Du liquide au gaz",
+     "correcte": false
+    },
+    {
+     "texte": "Du solide au liquide",
+     "correcte": false
+    }
+   ],
+   "explication": "La liquéfaction transforme un gaz en liquide.",
+   "schema": "changements"
+  },
+  {
+   "id": "p37",
+   "question": "Solidification : de quel état vers quel état passe-t-on ?",
+   "reponses": [
+    {
+     "texte": "Du liquide au solide",
+     "correcte": true
+    },
+    {
+     "texte": "Du solide au liquide",
+     "correcte": false
+    },
+    {
+     "texte": "Du gaz au liquide",
+     "correcte": false
+    }
+   ],
+   "explication": "La solidification transforme un liquide en solide.",
+   "schema": "changements"
+  },
+  {
+   "id": "p38",
+   "question": "Changement d'état : un glaçon devient de l'eau liquide. Comment s'appelle cette transformation ?",
+   "reponses": [
+    {
+     "texte": "La fusion",
+     "correcte": true
+    },
+    {
+     "texte": "La solidification",
+     "correcte": false
+    },
+    {
+     "texte": "La vaporisation",
+     "correcte": false
+    }
+   ],
+   "explication": "La glace, solide, devient liquide : elle fond.",
+   "schema": "changements"
+  },
+  {
+   "id": "p39",
+   "question": "Changement d'état : de l'eau liquide devient de la glace. Comment s'appelle cette transformation ?",
+   "reponses": [
+    {
+     "texte": "La solidification",
+     "correcte": true
+    },
+    {
+     "texte": "La fusion",
+     "correcte": false
+    },
+    {
+     "texte": "La liquéfaction",
+     "correcte": false
+    }
+   ],
+   "explication": "L'eau passe de l'état liquide à l'état solide.",
+   "schema": "changements"
+  },
+  {
+   "id": "p40",
+   "question": "Changement d'état : de l'eau liquide devient de la vapeur d'eau. Comment s'appelle cette transformation ?",
+   "reponses": [
+    {
+     "texte": "La vaporisation",
+     "correcte": true
+    },
+    {
+     "texte": "La liquéfaction",
+     "correcte": false
+    },
+    {
+     "texte": "La fusion",
+     "correcte": false
+    }
+   ],
+   "explication": "L'eau passe de l'état liquide à l'état gazeux.",
+   "schema": "changements"
+  },
+  {
+   "id": "p41",
+   "question": "Changement d'état : de la vapeur d'eau forme des gouttes d'eau. Comment s'appelle cette transformation ?",
+   "reponses": [
+    {
+     "texte": "La liquéfaction",
+     "correcte": true
+    },
+    {
+     "texte": "La vaporisation",
+     "correcte": false
+    },
+    {
+     "texte": "La solidification",
+     "correcte": false
+    }
+   ],
+   "explication": "La vapeur d'eau, un gaz, redevient liquide.",
+   "schema": "changements"
+  },
+  {
+   "id": "p42",
+   "question": "Énergie reçue : quels sont les deux changements d'état étudiés où la matière en reçoit ?",
+   "reponses": [
+    {
+     "texte": "Fusion et vaporisation",
+     "correcte": true
+    },
+    {
+     "texte": "Solidification et liquéfaction",
+     "correcte": false
+    },
+    {
+     "texte": "Fusion et solidification",
+     "correcte": false
+    }
+   ],
+   "explication": "La fusion et la vaporisation nécessitent un apport d'énergie thermique.",
+   "schema": "changements"
+  },
+  {
+   "id": "p43",
+   "question": "Énergie cédée : quels sont les deux changements d'état étudiés où la matière en cède ?",
+   "reponses": [
+    {
+     "texte": "Liquéfaction et solidification",
+     "correcte": true
+    },
+    {
+     "texte": "Fusion et vaporisation",
+     "correcte": false
+    },
+    {
+     "texte": "Vaporisation et solidification",
+     "correcte": false
+    }
+   ],
+   "explication": "La matière cède de l'énergie à son environnement lors de ces deux changements.",
+   "schema": "changements"
+  },
+  {
+   "id": "p44",
+   "question": "Chauffage sans changement d'état : la matière reçoit de l'énergie thermique. Comment évolue sa température ?",
+   "reponses": [
+    {
+     "texte": "Elle augmente",
+     "correcte": true
+    },
+    {
+     "texte": "Elle diminue",
+     "correcte": false
+    },
+    {
+     "texte": "Elle devient toujours égale à 0 °C",
+     "correcte": false
+    }
+   ],
+   "explication": "En dehors d'un changement d'état, cet apport d'énergie augmente la température."
+  },
+  {
+   "id": "p45",
+   "question": "Refroidissement sans changement d'état : la matière cède de l'énergie thermique. Comment évolue sa température ?",
+   "reponses": [
+    {
+     "texte": "Elle diminue",
+     "correcte": true
+    },
+    {
+     "texte": "Elle augmente",
+     "correcte": false
+    },
+    {
+     "texte": "Elle devient toujours égale à 100 °C",
+     "correcte": false
+    }
+   ],
+   "explication": "En dehors d'un changement d'état, cette perte d'énergie fait baisser la température."
+  },
+  {
+   "id": "p46",
+   "question": "Températures d'un même corps : à même pression, quel état correspond aux températures les plus basses ?",
+   "reponses": [
+    {
+     "texte": "L'état solide",
+     "correcte": true
+    },
+    {
+     "texte": "L'état liquide",
+     "correcte": false
+    },
+    {
+     "texte": "L'état gazeux",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans les mêmes conditions de pression, l'ordre est solide, liquide, puis gaz."
+  },
+  {
+   "id": "p47",
+   "question": "Du liquide au gaz : que devient la disposition des particules ?",
+   "reponses": [
+    {
+     "texte": "Elles passent de proches à dispersées",
+     "correcte": true
+    },
+    {
+     "texte": "Elles se rangent en lignes et colonnes",
+     "correcte": false
+    },
+    {
+     "texte": "Elles restent toutes en contact",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans un gaz, les particules ne se touchent plus.",
+   "schema": "etats"
+  },
+  {
+   "id": "p48",
+   "question": "Du gaz au liquide : que devient la disposition des particules ?",
+   "reponses": [
+    {
+     "texte": "Elles se regroupent et sont en contact",
+     "correcte": true
+    },
+    {
+     "texte": "Elles s'éloignent davantage",
+     "correcte": false
+    },
+    {
+     "texte": "Elles se rangent forcément en cristal",
+     "correcte": false
+    }
+   ],
+   "explication": "Un liquide est compact et désordonné.",
+   "schema": "etats"
+  },
+  {
+   "id": "p49",
+   "question": "Solide et liquide : qu'ont en commun leurs particules ?",
+   "reponses": [
+    {
+     "texte": "Elles sont en contact",
+     "correcte": true
+    },
+    {
+     "texte": "Elles se déplacent indépendamment les unes des autres",
+     "correcte": false
+    },
+    {
+     "texte": "Elles sont toujours rangées",
+     "correcte": false
+    }
+   ],
+   "explication": "Les états solide et liquide sont tous les deux compacts.",
+   "schema": "etats"
+  },
+  {
+   "id": "p50",
+   "question": "Gaz et solide : lequel a les particules les plus agitées, pour un même corps à même pression ?",
+   "reponses": [
+    {
+     "texte": "Le gaz",
+     "correcte": true
+    },
+    {
+     "texte": "Le solide",
+     "correcte": false
+    },
+    {
+     "texte": "Leur agitation est toujours égale",
+     "correcte": false
+    }
+   ],
+   "explication": "L'agitation des molécules augmente de l'état solide à l'état gazeux."
+  }
+ ]
+}
