@@ -3,6 +3,9 @@
  "matiere": "Physique-Chimie",
  "cours": "Le modèle moléculaire",
  "schemas": {
+  "compression": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\" width=\"320\" height=\"170\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"170\" height=\"100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"215\" y=\"30\" width=\"90\" height=\"100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"55\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"78\" cy=\"47\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"112\" cy=\"58\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"162\" cy=\"53\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"28\" cy=\"82\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"79\" cy=\"89\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"116\" cy=\"85\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"164\" cy=\"77\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"26\" cy=\"118\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"76\" cy=\"113\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"114\" cy=\"112\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"165\" cy=\"119\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"230\" cy=\"49\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"263\" cy=\"41\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"282\" cy=\"52\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"233\" cy=\"69\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"256\" cy=\"68\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"292\" cy=\"75\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"230\" cy=\"93\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"263\" cy=\"85\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"282\" cy=\"96\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"233\" cy=\"113\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"256\" cy=\"112\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"292\" cy=\"119\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><text x=\"95\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Avant</text><text x=\"260\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Gaz comprimé</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">12 particules avant, 12 après</text><text x=\"160\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Même taille, mais plus serrées</text></svg>",
+  "melange": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"320\" height=\"165\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"120\" height=\"100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"180\" y=\"30\" width=\"120\" height=\"100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"53\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"83\" cy=\"45\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"107\" cy=\"56\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"48\" cy=\"80\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"76\" cy=\"79\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"117\" cy=\"86\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"45\" cy=\"111\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"83\" cy=\"103\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"107\" cy=\"114\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"205\" cy=\"53\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"243\" cy=\"45\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"261\" y=\"50\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"208\" cy=\"80\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"230\" y=\"73\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"277\" cy=\"86\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"205\" cy=\"111\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"237\" y=\"97\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"267\" cy=\"114\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><text x=\"80\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Gaz pur</text><text x=\"240\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Mélange de gaz</text><text x=\"80\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">un seul symbole</text><text x=\"240\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">plusieurs symboles</text></svg>",
+  "flacons": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"320\" height=\"250\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><text x=\"80\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Avant : séparés</text><text x=\"240\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Après : mélangés</text><rect x=\"35\" y=\"30\" width=\"90\" height=\"80\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"35\" y=\"135\" width=\"90\" height=\"80\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M25 122h110\" stroke=\"#1d2433\" stroke-width=\"6\"/><rect x=\"195\" y=\"30\" width=\"90\" height=\"80\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"195\" y=\"135\" width=\"90\" height=\"80\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M232 110v25M248 110v25\" stroke=\"#8a91a6\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"55\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"85\" cy=\"47\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"58\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"58\" cy=\"85\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"78\" cy=\"84\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"111\" cy=\"91\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"49\" y=\"154\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"79\" y=\"146\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"95\" y=\"157\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"52\" y=\"184\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"72\" y=\"183\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"105\" y=\"190\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"215\" cy=\"55\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"239\" y=\"41\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"261\" cy=\"58\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"212\" y=\"79\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"238\" cy=\"84\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"265\" y=\"85\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"209\" y=\"154\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"245\" cy=\"152\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"255\" y=\"157\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"218\" cy=\"190\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><rect x=\"232\" y=\"183\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"271\" cy=\"196\" r=\"6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><text x=\"160\" y=\"242\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Les particules se déplacent et se mélangent</text></svg>",
   "etats": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 318\" width=\"320\" height=\"318\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><path d=\"M20 25v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M180 35v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M20 190v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M180 190v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M20 25h120\" stroke=\"#8a91a6\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"40\" r=\"6\" fill=\"#263b80\"/><circle cx=\"92\" cy=\"52\" r=\"6\" fill=\"#263b80\"/><circle cx=\"60\" cy=\"78\" r=\"6\" fill=\"#263b80\"/><circle cx=\"112\" cy=\"96\" r=\"6\" fill=\"#263b80\"/><circle cx=\"34\" cy=\"108\" r=\"6\" fill=\"#263b80\"/><circle cx=\"75\" cy=\"36\" r=\"6\" fill=\"#263b80\"/><circle cx=\"118\" cy=\"66\" r=\"6\" fill=\"#263b80\"/><circle cx=\"226.6\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"254.1\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"266.9\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"240.4\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"211.7\" cy=\"129\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"218.7\" cy=\"119.3\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"247.6\" cy=\"119.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"233.2\" cy=\"119.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"260.6\" cy=\"118.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"268.6\" cy=\"109.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"211.9\" cy=\"109.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"225.9\" cy=\"109.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"253.3\" cy=\"108.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"240.5\" cy=\"109.2\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"233.1\" cy=\"99.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"261.4\" cy=\"99.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"218.6\" cy=\"99.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"246.3\" cy=\"98.7\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"269.3\" cy=\"90.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"211.5\" cy=\"89.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"226.3\" cy=\"89.9\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"254.5\" cy=\"89.7\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"95.1\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"75.5\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"109.4\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"28.0\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"122.8\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"57.2\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"45.0\" cy=\"284\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"133.5\" cy=\"278.6\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"85.3\" cy=\"277.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"66.4\" cy=\"276.2\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"36.5\" cy=\"275.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"101.9\" cy=\"274.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"116.0\" cy=\"274.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"51.0\" cy=\"273.6\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"76.4\" cy=\"269.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"26.8\" cy=\"268.3\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"127.8\" cy=\"268.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"92.2\" cy=\"267.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"60.9\" cy=\"265.5\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"42.6\" cy=\"265.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"108.9\" cy=\"264.2\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"119.9\" cy=\"259.1\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"82.6\" cy=\"258.7\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"70.6\" cy=\"258.0\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"32.6\" cy=\"257.8\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"133.7\" cy=\"257.6\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"52.1\" cy=\"257.4\" r=\"6.8\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"283\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"271\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"259\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"247\" r=\"6\" fill=\"#263b80\"/><circle cx=\"209\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"221\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"233\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"245\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"257\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"269\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><circle cx=\"281\" cy=\"235\" r=\"6\" fill=\"#263b80\"/><text x=\"80\" y=\"17\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Gaz</text><text x=\"80\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">dispersé, désordonné</text><text x=\"240\" y=\"17\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Solide non cristallin</text><text x=\"240\" y=\"153\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">compact, désordonné</text><text x=\"80\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Liquide</text><text x=\"80\" y=\"308\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">compact, désordonné</text><text x=\"240\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Solide cristallin</text><text x=\"240\" y=\"308\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">compact, ordonné</text></svg>",
   "pression": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><path d=\"M20 30v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M180 30v100h120v-100\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><path d=\"M20 30h120M180 30h120\" stroke=\"#8a91a6\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"55\" r=\"6\" fill=\"#263b80\"/><circle cx=\"105\" cy=\"70\" r=\"6\" fill=\"#263b80\"/><circle cx=\"60\" cy=\"105\" r=\"6\" fill=\"#263b80\"/><circle cx=\"118\" cy=\"112\" r=\"6\" fill=\"#263b80\"/><circle cx=\"195\" cy=\"47\" r=\"6\" fill=\"#263b80\"/><circle cx=\"202\" cy=\"69\" r=\"6\" fill=\"#263b80\"/><circle cx=\"195\" cy=\"91\" r=\"6\" fill=\"#263b80\"/><circle cx=\"202\" cy=\"113\" r=\"6\" fill=\"#263b80\"/><circle cx=\"218\" cy=\"52\" r=\"6\" fill=\"#263b80\"/><circle cx=\"225\" cy=\"74\" r=\"6\" fill=\"#263b80\"/><circle cx=\"218\" cy=\"96\" r=\"6\" fill=\"#263b80\"/><circle cx=\"225\" cy=\"118\" r=\"6\" fill=\"#263b80\"/><circle cx=\"241\" cy=\"47\" r=\"6\" fill=\"#263b80\"/><circle cx=\"248\" cy=\"69\" r=\"6\" fill=\"#263b80\"/><circle cx=\"241\" cy=\"91\" r=\"6\" fill=\"#263b80\"/><circle cx=\"248\" cy=\"113\" r=\"6\" fill=\"#263b80\"/><circle cx=\"264\" cy=\"52\" r=\"6\" fill=\"#263b80\"/><circle cx=\"271\" cy=\"74\" r=\"6\" fill=\"#263b80\"/><circle cx=\"264\" cy=\"96\" r=\"6\" fill=\"#263b80\"/><circle cx=\"271\" cy=\"118\" r=\"6\" fill=\"#263b80\"/><circle cx=\"287\" cy=\"47\" r=\"6\" fill=\"#263b80\"/><circle cx=\"294\" cy=\"69\" r=\"6\" fill=\"#263b80\"/><circle cx=\"287\" cy=\"91\" r=\"6\" fill=\"#263b80\"/><circle cx=\"294\" cy=\"113\" r=\"6\" fill=\"#263b80\"/><text x=\"80\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Particules écartées</text><text x=\"240\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Particules serrées</text><text x=\"80\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">moins de chocs</text><text x=\"240\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">plus de chocs</text><text x=\"160\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">Même température et même type de particules</text></svg>",
   "changements": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 212\" width=\"320\" height=\"212\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker></defs><rect x=\"8\" y=\"75\" width=\"74\" height=\"40\" rx=\"10\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"45\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Solide</text><rect x=\"123\" y=\"75\" width=\"74\" height=\"40\" rx=\"10\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Liquide</text><rect x=\"238\" y=\"75\" width=\"74\" height=\"40\" rx=\"10\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"275\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">Gaz</text><path d=\"M45 72Q102 25 156 72\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"101\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">fusion</text><path d=\"M166 72Q220 25 275 72\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"221\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">vaporisation</text><path d=\"M275 118Q220 165 166 118\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"221\" y=\"160\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">liquéfaction</text><path d=\"M156 118Q102 165 45 118\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"101\" y=\"160\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">solidification</text><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">La matière reçoit de l’énergie thermique</text><text x=\"160\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">La matière cède de l’énergie thermique</text></svg>"
@@ -148,26 +151,6 @@
    "schema": "etats"
   },
   {
-   "id": "p08",
-   "question": "Représentation d'un état : des particules sont éloignées et désordonnées. Que représente-t-on ?",
-   "reponses": [
-    {
-     "texte": "Un gaz",
-     "correcte": true
-    },
-    {
-     "texte": "Un liquide",
-     "correcte": false
-    },
-    {
-     "texte": "Un solide",
-     "correcte": false
-    }
-   ],
-   "explication": "Des particules qui ne se touchent pas représentent un gaz.",
-   "schema": "etats"
-  },
-  {
    "id": "p09",
    "question": "Dessin d'un liquide : jusqu'où les particules doivent-elles aller dans la largeur du récipient ?",
    "reponses": [
@@ -248,45 +231,6 @@
    "schema": "etats"
   },
   {
-   "id": "p13",
-   "question": "Solide : que signifie « il possède une forme propre » ?",
-   "reponses": [
-    {
-     "texte": "Il ne prend pas la forme du récipient",
-     "correcte": true
-    },
-    {
-     "texte": "Il prend toujours la forme du récipient",
-     "correcte": false
-    },
-    {
-     "texte": "Il occupe tout l'espace disponible",
-     "correcte": false
-    }
-   ],
-   "explication": "Un solide garde sa forme quand on le place dans un récipient."
-  },
-  {
-   "id": "p14",
-   "question": "Liquide et gaz : dans lequel les particules sont-elles en contact ?",
-   "reponses": [
-    {
-     "texte": "Dans le liquide",
-     "correcte": true
-    },
-    {
-     "texte": "Dans le gaz",
-     "correcte": false
-    },
-    {
-     "texte": "Dans aucun des deux",
-     "correcte": false
-    }
-   ],
-   "explication": "Un liquide est compact, alors qu'un gaz est dispersé.",
-   "schema": "etats"
-  },
-  {
    "id": "p15",
    "question": "Masse : à quoi est-elle liée ?",
    "reponses": [
@@ -323,25 +267,6 @@
     }
    ],
    "explication": "Plus il y a de particules, plus la masse est grande."
-  },
-  {
-   "id": "p17",
-   "question": "Masse : deux échantillons ont des particules identiques. Lequel a la plus grande masse ?",
-   "reponses": [
-    {
-     "texte": "Celui qui a le plus de particules",
-     "correcte": true
-    },
-    {
-     "texte": "Celui qui a le moins de particules",
-     "correcte": false
-    },
-    {
-     "texte": "Celui dont le récipient est le plus haut",
-     "correcte": false
-    }
-   ],
-   "explication": "Avec des particules identiques, il suffit de comparer leur nombre."
   },
   {
    "id": "p18",
@@ -575,26 +500,6 @@
    "schema": "pression"
   },
   {
-   "id": "p30",
-   "question": "Pression d'un gaz : à même température, ses particules sont plus écartées. Que peut-on dire de la pression ?",
-   "reponses": [
-    {
-     "texte": "Elle est plus faible",
-     "correcte": true
-    },
-    {
-     "texte": "Elle est plus forte",
-     "correcte": false
-    },
-    {
-     "texte": "Elle est forcément inchangée",
-     "correcte": false
-    }
-   ],
-   "explication": "Des particules plus écartées frappent moins souvent la paroi.",
-   "schema": "pression"
-  },
-  {
    "id": "p31",
    "question": "Changements d'état : de quoi sont-ils la conséquence ?",
    "reponses": [
@@ -632,106 +537,6 @@
     }
    ],
    "explication": "Pour fondre, la matière reçoit de l'énergie thermique.",
-   "schema": "changements"
-  },
-  {
-   "id": "p33",
-   "question": "Transfert thermique : lors d'une solidification, dans quel sens se fait-il ?",
-   "reponses": [
-    {
-     "texte": "De la matière vers l'environnement",
-     "correcte": true
-    },
-    {
-     "texte": "De l'environnement vers la matière",
-     "correcte": false
-    },
-    {
-     "texte": "Il n'y a aucun transfert",
-     "correcte": false
-    }
-   ],
-   "explication": "Pour se solidifier, la matière cède de l'énergie thermique.",
-   "schema": "changements"
-  },
-  {
-   "id": "p34",
-   "question": "Fusion : de quel état vers quel état passe-t-on ?",
-   "reponses": [
-    {
-     "texte": "Du solide au liquide",
-     "correcte": true
-    },
-    {
-     "texte": "Du liquide au solide",
-     "correcte": false
-    },
-    {
-     "texte": "Du liquide au gaz",
-     "correcte": false
-    }
-   ],
-   "explication": "La fusion est le passage de l'état solide à l'état liquide.",
-   "schema": "changements"
-  },
-  {
-   "id": "p35",
-   "question": "Vaporisation : de quel état vers quel état passe-t-on ?",
-   "reponses": [
-    {
-     "texte": "Du liquide au gaz",
-     "correcte": true
-    },
-    {
-     "texte": "Du gaz au liquide",
-     "correcte": false
-    },
-    {
-     "texte": "Du solide au liquide",
-     "correcte": false
-    }
-   ],
-   "explication": "La vaporisation est le passage de l'état liquide à l'état gazeux.",
-   "schema": "changements"
-  },
-  {
-   "id": "p36",
-   "question": "Liquéfaction : de quel état vers quel état passe-t-on ?",
-   "reponses": [
-    {
-     "texte": "Du gaz au liquide",
-     "correcte": true
-    },
-    {
-     "texte": "Du liquide au gaz",
-     "correcte": false
-    },
-    {
-     "texte": "Du solide au liquide",
-     "correcte": false
-    }
-   ],
-   "explication": "La liquéfaction transforme un gaz en liquide.",
-   "schema": "changements"
-  },
-  {
-   "id": "p37",
-   "question": "Solidification : de quel état vers quel état passe-t-on ?",
-   "reponses": [
-    {
-     "texte": "Du liquide au solide",
-     "correcte": true
-    },
-    {
-     "texte": "Du solide au liquide",
-     "correcte": false
-    },
-    {
-     "texte": "Du gaz au liquide",
-     "correcte": false
-    }
-   ],
-   "explication": "La solidification transforme un liquide en solide.",
    "schema": "changements"
   },
   {
@@ -912,83 +717,281 @@
    "explication": "Dans les mêmes conditions de pression, l'ordre est solide, liquide, puis gaz."
   },
   {
-   "id": "p47",
-   "question": "Du liquide au gaz : que devient la disposition des particules ?",
+   "id": "g01",
+   "question": "Modèle d'un gaz : peut-on voir ses particules à l'œil nu ?",
    "reponses": [
     {
-     "texte": "Elles passent de proches à dispersées",
+     "texte": "Non, elles sont invisibles à l'œil nu",
      "correcte": true
     },
     {
-     "texte": "Elles se rangent en lignes et colonnes",
+     "texte": "Oui, dans tous les gaz",
      "correcte": false
     },
     {
-     "texte": "Elles restent toutes en contact",
+     "texte": "Oui, mais seulement quand le gaz est tassé",
      "correcte": false
     }
    ],
-   "explication": "Dans un gaz, les particules ne se touchent plus.",
-   "schema": "etats"
+   "explication": "Dans le modèle, un gaz est un ensemble de particules invisibles à l'œil nu."
   },
   {
-   "id": "p48",
-   "question": "Du gaz au liquide : que devient la disposition des particules ?",
+   "id": "g02",
+   "question": "Modèle d'un gaz : on le comprime. Que devient la taille de chaque particule ?",
    "reponses": [
     {
-     "texte": "Elles se regroupent et sont en contact",
+     "texte": "Elle ne change pas",
      "correcte": true
     },
     {
-     "texte": "Elles s'éloignent davantage",
+     "texte": "Elle diminue",
      "correcte": false
     },
     {
-     "texte": "Elles se rangent forcément en cristal",
+     "texte": "Elle augmente",
      "correcte": false
     }
    ],
-   "explication": "Un liquide est compact et désordonné.",
-   "schema": "etats"
+   "explication": "Une particule garde les mêmes dimensions et ne se déforme pas.",
+   "schema": "compression"
   },
   {
-   "id": "p49",
-   "question": "Solide et liquide : qu'ont en commun leurs particules ?",
+   "id": "g03",
+   "question": "Modèle d'un gaz : on le comprime. Que devient la forme de chaque particule ?",
    "reponses": [
     {
-     "texte": "Elles sont en contact",
+     "texte": "Elle ne change pas",
      "correcte": true
     },
     {
-     "texte": "Elles se déplacent indépendamment les unes des autres",
+     "texte": "Elle s'aplatit",
      "correcte": false
     },
     {
-     "texte": "Elles sont toujours rangées",
+     "texte": "Elle se coupe en deux",
      "correcte": false
     }
    ],
-   "explication": "Les états solide et liquide sont tous les deux compacts.",
-   "schema": "etats"
+   "explication": "Une particule ne se déforme pas et ne se coupe pas.",
+   "schema": "compression"
   },
   {
-   "id": "p50",
-   "question": "Gaz et solide : lequel a les particules les plus agitées, pour un même corps à même pression ?",
+   "id": "g04",
+   "question": "Modèle d'un gaz : que devient la masse d'une particule quand le gaz est comprimé ?",
    "reponses": [
     {
-     "texte": "Le gaz",
+     "texte": "Elle reste la même",
      "correcte": true
     },
     {
-     "texte": "Le solide",
+     "texte": "Elle augmente",
      "correcte": false
     },
     {
-     "texte": "Leur agitation est toujours égale",
+     "texte": "Elle diminue",
      "correcte": false
     }
    ],
-   "explication": "L'agitation des molécules augmente de l'état solide à l'état gazeux."
+   "explication": "Une particule garde toujours la même masse."
+  },
+  {
+   "id": "g05",
+   "question": "Gaz comprimé : on n'ajoute et on n'enlève pas de gaz. Que devient le nombre de particules ?",
+   "reponses": [
+    {
+     "texte": "Il reste le même",
+     "correcte": true
+    },
+    {
+     "texte": "Il augmente",
+     "correcte": false
+    },
+    {
+     "texte": "Il diminue",
+     "correcte": false
+    }
+   ],
+   "explication": "La quantité de gaz est la même : le nombre de particules ne change pas.",
+   "schema": "compression"
+  },
+  {
+   "id": "g06",
+   "question": "Gaz comprimé : qu'est-ce qui change entre les particules ?",
+   "reponses": [
+    {
+     "texte": "La distance qui les sépare diminue",
+     "correcte": true
+    },
+    {
+     "texte": "La distance qui les sépare augmente",
+     "correcte": false
+    },
+    {
+     "texte": "Elles grossissent pour remplir le vide",
+     "correcte": false
+    }
+   ],
+   "explication": "Quand le gaz est plus tassé, ses particules sont plus serrées.",
+   "schema": "compression"
+  },
+  {
+   "id": "g07",
+   "question": "Modèle d'un gaz : qu'y a-t-il entre ses particules ?",
+   "reponses": [
+    {
+     "texte": "Du vide",
+     "correcte": true
+    },
+    {
+     "texte": "De l'air",
+     "correcte": false
+    },
+    {
+     "texte": "De l'eau",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans ce modèle, il y a un espace vide entre les particules."
+  },
+  {
+   "id": "g08",
+   "question": "Gaz comprimé : pourquoi peut-on rapprocher ses particules ?",
+   "reponses": [
+    {
+     "texte": "Il y a du vide entre elles",
+     "correcte": true
+    },
+    {
+     "texte": "Chaque particule peut rétrécir",
+     "correcte": false
+    },
+    {
+     "texte": "Certaines particules disparaissent",
+     "correcte": false
+    }
+   ],
+   "explication": "L'espace vide permet de rapprocher les particules sans les modifier.",
+   "schema": "compression"
+  },
+  {
+   "id": "g09",
+   "question": "Représentation d'un gaz pur : combien de symboles différents utilise-t-on pour ses particules ?",
+   "reponses": [
+    {
+     "texte": "Un seul",
+     "correcte": true
+    },
+    {
+     "texte": "Deux",
+     "correcte": false
+    },
+    {
+     "texte": "Un différent pour chaque particule",
+     "correcte": false
+    }
+   ],
+   "explication": "Toutes les particules d'un gaz pur sont représentées par le même symbole.",
+   "schema": "melange"
+  },
+  {
+   "id": "g10",
+   "question": "Représentation de particules : on voit des ronds et des carrés mélangés, un symbole par gaz. Qu'est-ce ?",
+   "reponses": [
+    {
+     "texte": "Un mélange de gaz",
+     "correcte": true
+    },
+    {
+     "texte": "Un gaz pur",
+     "correcte": false
+    },
+    {
+     "texte": "Un seul gaz comprimé",
+     "correcte": false
+    }
+   ],
+   "explication": "Plusieurs symboles différents représentent plusieurs gaz.",
+   "schema": "melange"
+  },
+  {
+   "id": "g11",
+   "question": "Air : est-ce un gaz pur ou un mélange ?",
+   "reponses": [
+    {
+     "texte": "Un mélange de gaz",
+     "correcte": true
+    },
+    {
+     "texte": "Un gaz pur",
+     "correcte": false
+    },
+    {
+     "texte": "Un liquide pur",
+     "correcte": false
+    }
+   ],
+   "explication": "L'air est un mélange de gaz : on le représente avec plusieurs symboles.",
+   "schema": "melange"
+  },
+  {
+   "id": "g12",
+   "question": "Représentation d'un mélange : un gaz est présent en plus grande proportion. Comment le montrer ?",
+   "reponses": [
+    {
+     "texte": "Dessiner plus de particules de ce gaz",
+     "correcte": true
+    },
+    {
+     "texte": "Dessiner ses particules de plus en plus grosses",
+     "correcte": false
+    },
+    {
+     "texte": "Ranger ses particules en ligne",
+     "correcte": false
+    }
+   ],
+   "explication": "Les proportions se traduisent par les nombres de particules de chaque symbole.",
+   "schema": "melange"
+  },
+  {
+   "id": "g13",
+   "question": "Mélange de deux gaz : on ouvre la séparation entre leurs flacons. Pourquoi peuvent-ils se mélanger ?",
+   "reponses": [
+    {
+     "texte": "Leurs particules se déplacent",
+     "correcte": true
+    },
+    {
+     "texte": "Leurs particules se coupent",
+     "correcte": false
+    },
+    {
+     "texte": "Leurs particules restent à la même place",
+     "correcte": false
+    }
+   ],
+   "explication": "Les particules peuvent se déplacer d'un flacon à l'autre.",
+   "schema": "flacons"
+  },
+  {
+   "id": "g14",
+   "question": "Mouvement des particules d'un gaz : comment le décrit-on ?",
+   "reponses": [
+    {
+     "texte": "Il est désordonné",
+     "correcte": true
+    },
+    {
+     "texte": "Elles avancent en rangs",
+     "correcte": false
+    },
+    {
+     "texte": "Elles tournent toutes ensemble",
+     "correcte": false
+    }
+   ],
+   "explication": "Les particules d'un gaz ont un mouvement désordonné.",
+   "schema": "flacons"
   }
  ]
 }
