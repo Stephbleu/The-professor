@@ -1,0 +1,957 @@
+{
+ "id": "espagnol-las-profesiones",
+ "matiere": "Espagnol",
+ "cours": "Las profesiones",
+ "questions": [
+  {
+   "id": "m01",
+   "question": "Les métiers en espagnol : que signifie « bombero » ?",
+   "reponses": [
+    {
+     "texte": "Un plombier",
+     "correcte": false
+    },
+    {
+     "texte": "Un pompier",
+     "correcte": true
+    },
+    {
+     "texte": "Un boulanger",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « bombero » signifie « un pompier »."
+  },
+  {
+   "id": "m02",
+   "question": "Les métiers en espagnol : que signifie « abogado » ?",
+   "reponses": [
+    {
+     "texte": "Un député",
+     "correcte": false
+    },
+    {
+     "texte": "Un banquier",
+     "correcte": false
+    },
+    {
+     "texte": "Un avocat",
+     "correcte": true
+    }
+   ],
+   "explication": "En espagnol, « abogado » signifie « un avocat »."
+  },
+  {
+   "id": "m03",
+   "question": "Les métiers en espagnol : que signifie « peluquera » ?",
+   "reponses": [
+    {
+     "texte": "Une coiffeuse",
+     "correcte": true
+    },
+    {
+     "texte": "Une couturière",
+     "correcte": false
+    },
+    {
+     "texte": "Une vendeuse",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « peluquera » signifie « une coiffeuse »."
+  },
+  {
+   "id": "m04",
+   "question": "Les métiers en espagnol : que signifie « carpintero » ?",
+   "reponses": [
+    {
+     "texte": "Un peintre",
+     "correcte": false
+    },
+    {
+     "texte": "Un menuisier",
+     "correcte": true
+    },
+    {
+     "texte": "Un maçon",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « carpintero » signifie « un menuisier »."
+  },
+  {
+   "id": "m05",
+   "question": "Les métiers en espagnol : que signifie « cirujano » ?",
+   "reponses": [
+    {
+     "texte": "Un chirurgien",
+     "correcte": true
+    },
+    {
+     "texte": "Un dentiste",
+     "correcte": false
+    },
+    {
+     "texte": "Un pharmacien",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « cirujano » signifie « un chirurgien »."
+  },
+  {
+   "id": "m06",
+   "question": "Les métiers en espagnol : que signifie « albañil » ?",
+   "reponses": [
+    {
+     "texte": "Un électricien",
+     "correcte": false
+    },
+    {
+     "texte": "Un jardinier",
+     "correcte": false
+    },
+    {
+     "texte": "Un maçon",
+     "correcte": true
+    }
+   ],
+   "explication": "En espagnol, « albañil » signifie « un maçon »."
+  },
+  {
+   "id": "m07",
+   "question": "Les métiers en espagnol : que signifie « cura » ?",
+   "reponses": [
+    {
+     "texte": "Un prêtre",
+     "correcte": true
+    },
+    {
+     "texte": "Un infirmier",
+     "correcte": false
+    },
+    {
+     "texte": "Un médecin",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « cura » signifie « un prêtre »."
+  },
+  {
+   "id": "m08",
+   "question": "Les métiers en espagnol : que signifie « cartero » ?",
+   "reponses": [
+    {
+     "texte": "Un facteur",
+     "correcte": true
+    },
+    {
+     "texte": "Un charretier",
+     "correcte": false
+    },
+    {
+     "texte": "Un caissier",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « cartero » signifie « un facteur »."
+  },
+  {
+   "id": "m09",
+   "question": "Les métiers en espagnol : que signifie « azafata » ?",
+   "reponses": [
+    {
+     "texte": "Une femme pilote",
+     "correcte": false
+    },
+    {
+     "texte": "Une hôtesse de l'air",
+     "correcte": true
+    },
+    {
+     "texte": "Une serveuse",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « azafata » signifie « une hôtesse de l'air »."
+  },
+  {
+   "id": "m10",
+   "question": "Les métiers en espagnol : que signifie « camarero » ?",
+   "reponses": [
+    {
+     "texte": "Un caméraman",
+     "correcte": false
+    },
+    {
+     "texte": "Un serveur",
+     "correcte": true
+    },
+    {
+     "texte": "Un cuisinier",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « camarero » signifie « un serveur »."
+  },
+  {
+   "id": "m11",
+   "question": "Les métiers en espagnol : que signifie « fontanero » ?",
+   "reponses": [
+    {
+     "texte": "Un fontainier",
+     "correcte": false
+    },
+    {
+     "texte": "Un pompier",
+     "correcte": false
+    },
+    {
+     "texte": "Un plombier",
+     "correcte": true
+    }
+   ],
+   "explication": "En espagnol, « fontanero » signifie « un plombier »."
+  },
+  {
+   "id": "m12",
+   "question": "Les métiers en espagnol : que signifie « periodista » ?",
+   "reponses": [
+    {
+     "texte": "Un ou une libraire",
+     "correcte": false
+    },
+    {
+     "texte": "Un ou une secrétaire",
+     "correcte": false
+    },
+    {
+     "texte": "Un ou une journaliste",
+     "correcte": true
+    }
+   ],
+   "explication": "En espagnol, « periodista » signifie « un ou une journaliste »."
+  },
+  {
+   "id": "m13",
+   "question": "Les métiers en espagnol : que signifie « soldado » ?",
+   "reponses": [
+    {
+     "texte": "Un soudeur",
+     "correcte": false
+    },
+    {
+     "texte": "Un soldat",
+     "correcte": true
+    },
+    {
+     "texte": "Un policier",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « soldado » signifie « un soldat »."
+  },
+  {
+   "id": "m14",
+   "question": "Les métiers en espagnol : que signifie « científico » ?",
+   "reponses": [
+    {
+     "texte": "Un scientifique",
+     "correcte": true
+    },
+    {
+     "texte": "Un professeur",
+     "correcte": false
+    },
+    {
+     "texte": "Un médecin",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « científico » signifie « un scientifique »."
+  },
+  {
+   "id": "m15",
+   "question": "Les métiers en espagnol : que signifie « cantante » ?",
+   "reponses": [
+    {
+     "texte": "Un chanteur ou une chanteuse",
+     "correcte": true
+    },
+    {
+     "texte": "Un musicien ou une musicienne",
+     "correcte": false
+    },
+    {
+     "texte": "Un danseur ou une danseuse",
+     "correcte": false
+    }
+   ],
+   "explication": "En espagnol, « cantante » signifie « un chanteur ou une chanteuse »."
+  },
+  {
+   "id": "m16",
+   "question": "Les métiers en espagnol : que signifie « actriz » ?",
+   "reponses": [
+    {
+     "texte": "Une chanteuse",
+     "correcte": false
+    },
+    {
+     "texte": "Une autrice",
+     "correcte": false
+    },
+    {
+     "texte": "Une actrice",
+     "correcte": true
+    }
+   ],
+   "explication": "En espagnol, « actriz » signifie « une actrice »."
+  },
+  {
+   "id": "m17",
+   "question": "Les métiers en espagnol : comment dit-on « un étudiant ou une étudiante » ?",
+   "reponses": [
+    {
+     "texte": "profesor",
+     "correcte": false
+    },
+    {
+     "texte": "estudiante",
+     "correcte": true
+    },
+    {
+     "texte": "científico",
+     "correcte": false
+    }
+   ],
+   "explication": "« Un étudiant ou une étudiante » se dit « estudiante » en espagnol."
+  },
+  {
+   "id": "m18",
+   "question": "Les métiers en espagnol : comment dit-on « un musicien » ?",
+   "reponses": [
+    {
+     "texte": "músico",
+     "correcte": true
+    },
+    {
+     "texte": "cantante",
+     "correcte": false
+    },
+    {
+     "texte": "actor",
+     "correcte": false
+    }
+   ],
+   "explication": "« Un musicien » se dit « músico » en espagnol."
+  },
+  {
+   "id": "m19",
+   "question": "Les métiers en espagnol : comment dit-on « une boulangère » ?",
+   "reponses": [
+    {
+     "texte": "peluquera",
+     "correcte": false
+    },
+    {
+     "texte": "panadera",
+     "correcte": true
+    },
+    {
+     "texte": "azafata",
+     "correcte": false
+    }
+   ],
+   "explication": "« Une boulangère » se dit « panadera » en espagnol."
+  },
+  {
+   "id": "m20",
+   "question": "Les métiers en espagnol : comment dit-on « un ou une pilote » ?",
+   "reponses": [
+    {
+     "texte": "taxista",
+     "correcte": false
+    },
+    {
+     "texte": "astronauta",
+     "correcte": false
+    },
+    {
+     "texte": "piloto",
+     "correcte": true
+    }
+   ],
+   "explication": "« Un ou une pilote » se dit « piloto » en espagnol."
+  },
+  {
+   "id": "m21",
+   "question": "Les métiers en espagnol : comment dit-on « un mécanicien » ?",
+   "reponses": [
+    {
+     "texte": "fontanero",
+     "correcte": false
+    },
+    {
+     "texte": "carpintero",
+     "correcte": false
+    },
+    {
+     "texte": "mecánico",
+     "correcte": true
+    }
+   ],
+   "explication": "« Un mécanicien » se dit « mecánico » en espagnol."
+  },
+  {
+   "id": "m22",
+   "question": "Les métiers en espagnol : comment dit-on « une infirmière » ?",
+   "reponses": [
+    {
+     "texte": "veterinaria",
+     "correcte": false
+    },
+    {
+     "texte": "enfermera",
+     "correcte": true
+    },
+    {
+     "texte": "azafata",
+     "correcte": false
+    }
+   ],
+   "explication": "« Une infirmière » se dit « enfermera » en espagnol."
+  },
+  {
+   "id": "m23",
+   "question": "Les métiers en espagnol : comment dit-on « un professeur » ?",
+   "reponses": [
+    {
+     "texte": "estudiante",
+     "correcte": false
+    },
+    {
+     "texte": "periodista",
+     "correcte": false
+    },
+    {
+     "texte": "profesor",
+     "correcte": true
+    }
+   ],
+   "explication": "« Un professeur » se dit « profesor » en espagnol."
+  },
+  {
+   "id": "m24",
+   "question": "Les métiers en espagnol : comment dit-on « un docteur » ?",
+   "reponses": [
+    {
+     "texte": "doctor",
+     "correcte": true
+    },
+    {
+     "texte": "soldado",
+     "correcte": false
+    },
+    {
+     "texte": "profesor",
+     "correcte": false
+    }
+   ],
+   "explication": "« Un docteur » se dit « doctor » en espagnol."
+  },
+  {
+   "id": "m25",
+   "question": "Les métiers en espagnol : comment dit-on « un joueur ou une joueuse de tennis » ?",
+   "reponses": [
+    {
+     "texte": "taxista",
+     "correcte": false
+    },
+    {
+     "texte": "periodista",
+     "correcte": false
+    },
+    {
+     "texte": "tenista",
+     "correcte": true
+    }
+   ],
+   "explication": "« Un joueur ou une joueuse de tennis » se dit « tenista » en espagnol."
+  },
+  {
+   "id": "m26",
+   "question": "Les métiers en espagnol : comment dit-on « un policier ou une policière » ?",
+   "reponses": [
+    {
+     "texte": "soldado",
+     "correcte": false
+    },
+    {
+     "texte": "policía",
+     "correcte": true
+    },
+    {
+     "texte": "bombero",
+     "correcte": false
+    }
+   ],
+   "explication": "« Un policier ou une policière » se dit « policía » en espagnol."
+  },
+  {
+   "id": "m27",
+   "question": "Les métiers en espagnol : comment dit-on « un acteur » ?",
+   "reponses": [
+    {
+     "texte": "cantante",
+     "correcte": false
+    },
+    {
+     "texte": "actor",
+     "correcte": true
+    },
+    {
+     "texte": "fotógrafo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Un acteur » se dit « actor » en espagnol."
+  },
+  {
+   "id": "m28",
+   "question": "Les métiers en espagnol : comment dit-on « un photographe » ?",
+   "reponses": [
+    {
+     "texte": "fotógrafo",
+     "correcte": true
+    },
+    {
+     "texte": "periodista",
+     "correcte": false
+    },
+    {
+     "texte": "actor",
+     "correcte": false
+    }
+   ],
+   "explication": "« Un photographe » se dit « fotógrafo » en espagnol."
+  },
+  {
+   "id": "m29",
+   "question": "Les métiers en espagnol : comment dit-on « un ou une astronaute » ?",
+   "reponses": [
+    {
+     "texte": "piloto",
+     "correcte": false
+    },
+    {
+     "texte": "científico",
+     "correcte": false
+    },
+    {
+     "texte": "astronauta",
+     "correcte": true
+    }
+   ],
+   "explication": "« Un ou une astronaute » se dit « astronauta » en espagnol."
+  },
+  {
+   "id": "m30",
+   "question": "Les métiers en espagnol : comment dit-on « une vétérinaire » ?",
+   "reponses": [
+    {
+     "texte": "enfermera",
+     "correcte": false
+    },
+    {
+     "texte": "veterinaria",
+     "correcte": true
+    },
+    {
+     "texte": "panadera",
+     "correcte": false
+    }
+   ],
+   "explication": "« Une vétérinaire » se dit « veterinaria » en espagnol."
+  },
+  {
+   "id": "m31",
+   "question": "Les métiers en espagnol : comment dit-on « un architecte » ?",
+   "reponses": [
+    {
+     "texte": "albañil",
+     "correcte": false
+    },
+    {
+     "texte": "carpintero",
+     "correcte": false
+    },
+    {
+     "texte": "arquitecto",
+     "correcte": true
+    }
+   ],
+   "explication": "« Un architecte » se dit « arquitecto » en espagnol."
+  },
+  {
+   "id": "m32",
+   "question": "Les métiers en espagnol : comment dit-on « un chauffeur ou une chauffeuse de taxi » ?",
+   "reponses": [
+    {
+     "texte": "taxista",
+     "correcte": true
+    },
+    {
+     "texte": "tenista",
+     "correcte": false
+    },
+    {
+     "texte": "piloto",
+     "correcte": false
+    }
+   ],
+   "explication": "« Un chauffeur ou une chauffeuse de taxi » se dit « taxista » en espagnol."
+  },
+  {
+   "id": "m33",
+   "question": "Trouve le métier en espagnol : cette personne éteint les incendies.",
+   "reponses": [
+    {
+     "texte": "fontanero",
+     "correcte": false
+    },
+    {
+     "texte": "soldado",
+     "correcte": false
+    },
+    {
+     "texte": "bombero",
+     "correcte": true
+    }
+   ],
+   "explication": "Il s'agit de « bombero » : un pompier."
+  },
+  {
+   "id": "m34",
+   "question": "Trouve le métier en espagnol : cet homme défend ses clients devant un tribunal.",
+   "reponses": [
+    {
+     "texte": "policía",
+     "correcte": false
+    },
+    {
+     "texte": "abogado",
+     "correcte": true
+    },
+    {
+     "texte": "periodista",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « abogado » : un avocat."
+  },
+  {
+   "id": "m35",
+   "question": "Trouve le métier en espagnol : cette femme coupe les cheveux.",
+   "reponses": [
+    {
+     "texte": "enfermera",
+     "correcte": false
+    },
+    {
+     "texte": "peluquera",
+     "correcte": true
+    },
+    {
+     "texte": "panadera",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « peluquera » : une coiffeuse."
+  },
+  {
+   "id": "m36",
+   "question": "Trouve le métier en espagnol : cette femme fait du pain.",
+   "reponses": [
+    {
+     "texte": "panadera",
+     "correcte": true
+    },
+    {
+     "texte": "peluquera",
+     "correcte": false
+    },
+    {
+     "texte": "veterinaria",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « panadera » : une boulangère."
+  },
+  {
+   "id": "m37",
+   "question": "Trouve le métier en espagnol : cet homme fabrique des meubles en bois.",
+   "reponses": [
+    {
+     "texte": "carpintero",
+     "correcte": true
+    },
+    {
+     "texte": "albañil",
+     "correcte": false
+    },
+    {
+     "texte": "mecánico",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « carpintero » : un menuisier."
+  },
+  {
+   "id": "m38",
+   "question": "Trouve le métier en espagnol : ce médecin opère les patients.",
+   "reponses": [
+    {
+     "texte": "cirujano",
+     "correcte": true
+    },
+    {
+     "texte": "científico",
+     "correcte": false
+    },
+    {
+     "texte": "fotógrafo",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « cirujano » : un chirurgien."
+  },
+  {
+   "id": "m39",
+   "question": "Trouve le métier en espagnol : cet homme répare les moteurs des voitures.",
+   "reponses": [
+    {
+     "texte": "taxista",
+     "correcte": false
+    },
+    {
+     "texte": "mecánico",
+     "correcte": true
+    },
+    {
+     "texte": "arquitecto",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « mecánico » : un mécanicien."
+  },
+  {
+   "id": "m40",
+   "question": "Trouve le métier en espagnol : cet homme construit des murs avec des briques.",
+   "reponses": [
+    {
+     "texte": "arquitecto",
+     "correcte": false
+    },
+    {
+     "texte": "carpintero",
+     "correcte": false
+    },
+    {
+     "texte": "albañil",
+     "correcte": true
+    }
+   ],
+   "explication": "Il s'agit de « albañil » : un maçon."
+  },
+  {
+   "id": "m41",
+   "question": "Trouve le métier en espagnol : cet homme distribue le courrier.",
+   "reponses": [
+    {
+     "texte": "camarero",
+     "correcte": false
+    },
+    {
+     "texte": "taxista",
+     "correcte": false
+    },
+    {
+     "texte": "cartero",
+     "correcte": true
+    }
+   ],
+   "explication": "Il s'agit de « cartero » : un facteur."
+  },
+  {
+   "id": "m42",
+   "question": "Trouve le métier en espagnol : cette femme s'occupe des passagers dans un avion.",
+   "reponses": [
+    {
+     "texte": "enfermera",
+     "correcte": false
+    },
+    {
+     "texte": "azafata",
+     "correcte": true
+    },
+    {
+     "texte": "veterinaria",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « azafata » : une hôtesse de l'air."
+  },
+  {
+   "id": "m43",
+   "question": "Trouve le métier en espagnol : cet homme apporte les plats et les boissons aux clients d'un restaurant.",
+   "reponses": [
+    {
+     "texte": "camarero",
+     "correcte": true
+    },
+    {
+     "texte": "cartero",
+     "correcte": false
+    },
+    {
+     "texte": "panadera",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « camarero » : un serveur."
+  },
+  {
+   "id": "m44",
+   "question": "Trouve le métier en espagnol : cet homme répare les fuites d'eau dans les tuyaux.",
+   "reponses": [
+    {
+     "texte": "bombero",
+     "correcte": false
+    },
+    {
+     "texte": "mecánico",
+     "correcte": false
+    },
+    {
+     "texte": "fontanero",
+     "correcte": true
+    }
+   ],
+   "explication": "Il s'agit de « fontanero » : un plombier."
+  },
+  {
+   "id": "m45",
+   "question": "Trouve le métier en espagnol : cette femme soigne les animaux.",
+   "reponses": [
+    {
+     "texte": "veterinaria",
+     "correcte": true
+    },
+    {
+     "texte": "enfermera",
+     "correcte": false
+    },
+    {
+     "texte": "azafata",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « veterinaria » : une vétérinaire."
+  },
+  {
+   "id": "m46",
+   "question": "Trouve le métier en espagnol : cet homme dessine les plans des bâtiments.",
+   "reponses": [
+    {
+     "texte": "arquitecto",
+     "correcte": true
+    },
+    {
+     "texte": "albañil",
+     "correcte": false
+    },
+    {
+     "texte": "fotógrafo",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « arquitecto » : un architecte."
+  },
+  {
+   "id": "m47",
+   "question": "Trouve le métier en espagnol : cet homme enseigne à des élèves.",
+   "reponses": [
+    {
+     "texte": "estudiante",
+     "correcte": false
+    },
+    {
+     "texte": "abogado",
+     "correcte": false
+    },
+    {
+     "texte": "profesor",
+     "correcte": true
+    }
+   ],
+   "explication": "Il s'agit de « profesor » : un professeur."
+  },
+  {
+   "id": "m48",
+   "question": "Trouve le métier en espagnol : cette personne voyage dans l'espace.",
+   "reponses": [
+    {
+     "texte": "taxista",
+     "correcte": false
+    },
+    {
+     "texte": "astronauta",
+     "correcte": true
+    },
+    {
+     "texte": "soldado",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « astronauta » : un ou une astronaute."
+  },
+  {
+   "id": "m49",
+   "question": "Trouve le métier en espagnol : cette personne chante devant un public.",
+   "reponses": [
+    {
+     "texte": "cantante",
+     "correcte": true
+    },
+    {
+     "texte": "tenista",
+     "correcte": false
+    },
+    {
+     "texte": "periodista",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « cantante » : un chanteur ou une chanteuse."
+  },
+  {
+   "id": "m50",
+   "question": "Trouve le métier en espagnol : cette personne recherche des informations et les présente dans les médias.",
+   "reponses": [
+    {
+     "texte": "científico",
+     "correcte": false
+    },
+    {
+     "texte": "periodista",
+     "correcte": true
+    },
+    {
+     "texte": "abogado",
+     "correcte": false
+    }
+   ],
+   "explication": "Il s'agit de « periodista » : un ou une journaliste."
+  }
+ ]
+}

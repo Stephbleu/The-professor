@@ -1,0 +1,997 @@
+{
+ "id": "espagnol-perifrasis-de-gerundio",
+ "matiere": "Espagnol",
+ "cours": "Perífrasis de gerundio",
+ "schemas": {
+  "formation": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 154\" width=\"320\" height=\"154\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1d2433\">Gérondif régulier</text><rect x=\"10\" y=\"32\" width=\"100\" height=\"112\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><rect x=\"125\" y=\"32\" width=\"185\" height=\"112\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"60\" y=\"56\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#1d2433\">-AR</text><text x=\"60\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#263b80\">-ando</text><text x=\"60\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">comprando</text><text x=\"217\" y=\"56\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#1d2433\">-ER  et  -IR</text><text x=\"217\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#263b80\">-iendo</text><text x=\"217\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">comiendo</text><text x=\"217\" y=\"135\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">escribiendo</text></svg>",
+  "estar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 222\" width=\"320\" height=\"222\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1d2433\">Estar au présent + gérondif</text><rect x=\"20\" y=\"32\" width=\"280\" height=\"27\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"90\" y=\"51\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">yo</text><text x=\"225\" y=\"51\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#263b80\">estoy</text><rect x=\"20\" y=\"63\" width=\"280\" height=\"27\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"90\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">tú</text><text x=\"225\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#263b80\">estás</text><rect x=\"20\" y=\"94\" width=\"280\" height=\"27\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"90\" y=\"113\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">él, ella</text><text x=\"225\" y=\"113\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#263b80\">está</text><rect x=\"20\" y=\"125\" width=\"280\" height=\"27\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"90\" y=\"144\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">nosotros</text><text x=\"225\" y=\"144\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#263b80\">estamos</text><rect x=\"20\" y=\"156\" width=\"280\" height=\"27\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"90\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">vosotros</text><text x=\"225\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#263b80\">estáis</text><rect x=\"20\" y=\"187\" width=\"280\" height=\"27\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"90\" y=\"206\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"normal\" fill=\"#1d2433\">ellos, ellas</text><text x=\"225\" y=\"206\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#263b80\">están</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "e01",
+   "question": "Espagnol, « estar + gérondif » : qu'exprime cette construction ?",
+   "reponses": [
+    {
+     "texte": "Une action complètement terminée",
+     "correcte": false
+    },
+    {
+     "texte": "Une action prévue pour plus tard",
+     "correcte": false
+    },
+    {
+     "texte": "Une action en train de se dérouler",
+     "correcte": true
+    }
+   ],
+   "explication": "« Estar + gérondif » exprime une action en cours."
+  },
+  {
+   "id": "e02",
+   "question": "Espagnol : comment construit-on la tournure qui signifie « être en train de » faire quelque chose ?",
+   "reponses": [
+    {
+     "texte": "estar + infinitif",
+     "correcte": false
+    },
+    {
+     "texte": "estar + gérondif",
+     "correcte": true
+    },
+    {
+     "texte": "ser + gérondif",
+     "correcte": false
+    }
+   ],
+   "explication": "On utilise le verbe estar, suivi du gérondif."
+  },
+  {
+   "id": "e03",
+   "question": "Espagnol, action en cours : quelle phrase utilise « estar + gérondif » ?",
+   "reponses": [
+    {
+     "texte": "Mi hermano va a tocar la guitarra.",
+     "correcte": false
+    },
+    {
+     "texte": "Mi hermano está tocando la guitarra.",
+     "correcte": true
+    },
+    {
+     "texte": "Mi hermano quiere tocar la guitarra.",
+     "correcte": false
+    }
+   ],
+   "explication": "« Está tocando » associe estar et un gérondif."
+  },
+  {
+   "id": "e04",
+   "question": "Estar + gérondif : que signifie « Mi hermano está tocando la guitarra » ?",
+   "reponses": [
+    {
+     "texte": "Mon frère est en train de jouer de la guitare.",
+     "correcte": true
+    },
+    {
+     "texte": "Mon frère vient juste de jouer de la guitare.",
+     "correcte": false
+    },
+    {
+     "texte": "Mon frère va bientôt jouer de la guitare.",
+     "correcte": false
+    }
+   ],
+   "explication": "« Está tocando » signifie qu'il est en train de jouer."
+  },
+  {
+   "id": "e05",
+   "question": "Gérondif régulier : quelle terminaison prend un verbe en -AR ?",
+   "reponses": [
+    {
+     "texte": "-iendo",
+     "correcte": false
+    },
+    {
+     "texte": "-endo",
+     "correcte": false
+    },
+    {
+     "texte": "-ando",
+     "correcte": true
+    }
+   ],
+   "explication": "Les verbes réguliers en -AR forment leur gérondif avec -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e06",
+   "question": "Gérondif régulier : quelle terminaison prend un verbe en -ER ?",
+   "reponses": [
+    {
+     "texte": "-ando",
+     "correcte": false
+    },
+    {
+     "texte": "-endo",
+     "correcte": false
+    },
+    {
+     "texte": "-iendo",
+     "correcte": true
+    }
+   ],
+   "explication": "Les verbes réguliers en -ER forment leur gérondif avec -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e07",
+   "question": "Gérondif régulier : quelle terminaison prend un verbe en -IR ?",
+   "reponses": [
+    {
+     "texte": "-indo",
+     "correcte": false
+    },
+    {
+     "texte": "-iendo",
+     "correcte": true
+    },
+    {
+     "texte": "-ando",
+     "correcte": false
+    }
+   ],
+   "explication": "Les verbes réguliers en -IR forment leur gérondif avec -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e08",
+   "question": "Gérondif régulier : quels groupes de verbes ont la même terminaison ?",
+   "reponses": [
+    {
+     "texte": "Les verbes en -ER et en -IR",
+     "correcte": true
+    },
+    {
+     "texte": "Les verbes en -AR et en -ER",
+     "correcte": false
+    },
+    {
+     "texte": "Les verbes en -AR et en -IR",
+     "correcte": false
+    }
+   ],
+   "explication": "Les verbes en -ER et en -IR prennent tous deux -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e09",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « comprar » ?",
+   "reponses": [
+    {
+     "texte": "comprando",
+     "correcte": true
+    },
+    {
+     "texte": "compriendo",
+     "correcte": false
+    },
+    {
+     "texte": "comprarando",
+     "correcte": false
+    }
+   ],
+   "explication": "« Comprar » est un verbe en -AR : on remplace -ar par -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e10",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « comer » ?",
+   "reponses": [
+    {
+     "texte": "comando",
+     "correcte": false
+    },
+    {
+     "texte": "comeiendo",
+     "correcte": false
+    },
+    {
+     "texte": "comiendo",
+     "correcte": true
+    }
+   ],
+   "explication": "« Comer » est un verbe en -ER : on remplace -er par -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e11",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « escribir » ?",
+   "reponses": [
+    {
+     "texte": "escribindo",
+     "correcte": false
+    },
+    {
+     "texte": "escribiendo",
+     "correcte": true
+    },
+    {
+     "texte": "escribando",
+     "correcte": false
+    }
+   ],
+   "explication": "« Escribir » est un verbe en -IR : on remplace -ir par -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e12",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « hablar » ?",
+   "reponses": [
+    {
+     "texte": "habliendo",
+     "correcte": false
+    },
+    {
+     "texte": "hablando",
+     "correcte": true
+    },
+    {
+     "texte": "hablarando",
+     "correcte": false
+    }
+   ],
+   "explication": "« Hablar » est un verbe en -AR : on remplace -ar par -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e13",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « cantar » ?",
+   "reponses": [
+    {
+     "texte": "cantando",
+     "correcte": true
+    },
+    {
+     "texte": "cantiendo",
+     "correcte": false
+    },
+    {
+     "texte": "cantendo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Cantar » est un verbe en -AR : on remplace -ar par -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e14",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « bailar » ?",
+   "reponses": [
+    {
+     "texte": "bailiendo",
+     "correcte": false
+    },
+    {
+     "texte": "bailarando",
+     "correcte": false
+    },
+    {
+     "texte": "bailando",
+     "correcte": true
+    }
+   ],
+   "explication": "« Bailar » est un verbe en -AR : on remplace -ar par -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e15",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « estudiar » ?",
+   "reponses": [
+    {
+     "texte": "estudiendo",
+     "correcte": false
+    },
+    {
+     "texte": "estudiarando",
+     "correcte": false
+    },
+    {
+     "texte": "estudiando",
+     "correcte": true
+    }
+   ],
+   "explication": "« Estudiar » est un verbe en -AR : on remplace -ar par -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e16",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « trabajar » ?",
+   "reponses": [
+    {
+     "texte": "trabajiendo",
+     "correcte": false
+    },
+    {
+     "texte": "trabajando",
+     "correcte": true
+    },
+    {
+     "texte": "trabajendo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Trabajar » est un verbe en -AR : on remplace -ar par -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e17",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « nadar » ?",
+   "reponses": [
+    {
+     "texte": "nadando",
+     "correcte": true
+    },
+    {
+     "texte": "nadiendo",
+     "correcte": false
+    },
+    {
+     "texte": "nadarando",
+     "correcte": false
+    }
+   ],
+   "explication": "« Nadar » est un verbe en -AR : on remplace -ar par -ando.",
+   "schema": "formation"
+  },
+  {
+   "id": "e18",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « beber » ?",
+   "reponses": [
+    {
+     "texte": "bebiendo",
+     "correcte": true
+    },
+    {
+     "texte": "bebando",
+     "correcte": false
+    },
+    {
+     "texte": "bebendo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Beber » est un verbe en -ER : on remplace -er par -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e19",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « correr » ?",
+   "reponses": [
+    {
+     "texte": "corrando",
+     "correcte": false
+    },
+    {
+     "texte": "correndo",
+     "correcte": false
+    },
+    {
+     "texte": "corriendo",
+     "correcte": true
+    }
+   ],
+   "explication": "« Correr » est un verbe en -ER : on remplace -er par -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e20",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « aprender » ?",
+   "reponses": [
+    {
+     "texte": "aprendando",
+     "correcte": false
+    },
+    {
+     "texte": "aprendiendo",
+     "correcte": true
+    },
+    {
+     "texte": "aprenderiendo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Aprender » est un verbe en -ER : on remplace -er par -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e21",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « vivir » ?",
+   "reponses": [
+    {
+     "texte": "vivando",
+     "correcte": false
+    },
+    {
+     "texte": "viviendo",
+     "correcte": true
+    },
+    {
+     "texte": "vivindo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Vivir » est un verbe en -IR : on remplace -ir par -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e22",
+   "question": "Gérondif : quelle est la bonne forme du verbe régulier « abrir » ?",
+   "reponses": [
+    {
+     "texte": "abriendo",
+     "correcte": true
+    },
+    {
+     "texte": "abrando",
+     "correcte": false
+    },
+    {
+     "texte": "abririendo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Abrir » est un verbe en -IR : on remplace -ir par -iendo.",
+   "schema": "formation"
+  },
+  {
+   "id": "e23",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « decir » ?",
+   "reponses": [
+    {
+     "texte": "deciendo",
+     "correcte": false
+    },
+    {
+     "texte": "dicando",
+     "correcte": false
+    },
+    {
+     "texte": "diciendo",
+     "correcte": true
+    }
+   ],
+   "explication": "Le gérondif de « decir » est « diciendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e24",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « sentir » ?",
+   "reponses": [
+    {
+     "texte": "sentiendo",
+     "correcte": false
+    },
+    {
+     "texte": "sintindo",
+     "correcte": false
+    },
+    {
+     "texte": "sintiendo",
+     "correcte": true
+    }
+   ],
+   "explication": "Le gérondif de « sentir » est « sintiendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e25",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « pedir » ?",
+   "reponses": [
+    {
+     "texte": "pediendo",
+     "correcte": false
+    },
+    {
+     "texte": "pidiendo",
+     "correcte": true
+    },
+    {
+     "texte": "pidindo",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gérondif de « pedir » est « pidiendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e26",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « mentir » ?",
+   "reponses": [
+    {
+     "texte": "mintiendo",
+     "correcte": true
+    },
+    {
+     "texte": "mentiendo",
+     "correcte": false
+    },
+    {
+     "texte": "mintando",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gérondif de « mentir » est « mintiendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e27",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « venir » ?",
+   "reponses": [
+    {
+     "texte": "viniendo",
+     "correcte": true
+    },
+    {
+     "texte": "veniendo",
+     "correcte": false
+    },
+    {
+     "texte": "vinindo",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gérondif de « venir » est « viniendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e28",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « morir » ?",
+   "reponses": [
+    {
+     "texte": "moriendo",
+     "correcte": false
+    },
+    {
+     "texte": "murindo",
+     "correcte": false
+    },
+    {
+     "texte": "muriendo",
+     "correcte": true
+    }
+   ],
+   "explication": "Le gérondif de « morir » est « muriendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e29",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « dormir » ?",
+   "reponses": [
+    {
+     "texte": "dormiendo",
+     "correcte": false
+    },
+    {
+     "texte": "durmiendo",
+     "correcte": true
+    },
+    {
+     "texte": "durmindo",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gérondif de « dormir » est « durmiendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e30",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « ir » ?",
+   "reponses": [
+    {
+     "texte": "iendo",
+     "correcte": false
+    },
+    {
+     "texte": "yendo",
+     "correcte": true
+    },
+    {
+     "texte": "iyendo",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gérondif de « ir » est « yendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e31",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « oír » ?",
+   "reponses": [
+    {
+     "texte": "oyendo",
+     "correcte": true
+    },
+    {
+     "texte": "oiendo",
+     "correcte": false
+    },
+    {
+     "texte": "oíendo",
+     "correcte": false
+    }
+   ],
+   "explication": "Le gérondif de « oír » est « oyendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e32",
+   "question": "Gérondif irrégulier : quelle est la bonne forme du verbe « leer » ?",
+   "reponses": [
+    {
+     "texte": "leiendo",
+     "correcte": false
+    },
+    {
+     "texte": "leeiendo",
+     "correcte": false
+    },
+    {
+     "texte": "leyendo",
+     "correcte": true
+    }
+   ],
+   "explication": "Le gérondif de « leer » est « leyendo ». Cette forme irrégulière est à retenir."
+  },
+  {
+   "id": "e33",
+   "question": "Estar au présent : complète « Yo ___ cantando. »",
+   "reponses": [
+    {
+     "texte": "estás",
+     "correcte": false
+    },
+    {
+     "texte": "está",
+     "correcte": false
+    },
+    {
+     "texte": "estoy",
+     "correcte": true
+    }
+   ],
+   "explication": "Au présent, avec « yo », on emploie « estoy ».",
+   "schema": "estar"
+  },
+  {
+   "id": "e34",
+   "question": "Estar au présent : complète « Tú ___ comiendo. »",
+   "reponses": [
+    {
+     "texte": "estáis",
+     "correcte": false
+    },
+    {
+     "texte": "estás",
+     "correcte": true
+    },
+    {
+     "texte": "está",
+     "correcte": false
+    }
+   ],
+   "explication": "Au présent, avec « tú », on emploie « estás ».",
+   "schema": "estar"
+  },
+  {
+   "id": "e35",
+   "question": "Estar au présent : complète « Él ___ durmiendo. »",
+   "reponses": [
+    {
+     "texte": "está",
+     "correcte": true
+    },
+    {
+     "texte": "están",
+     "correcte": false
+    },
+    {
+     "texte": "estás",
+     "correcte": false
+    }
+   ],
+   "explication": "Au présent, avec « él », on emploie « está ».",
+   "schema": "estar"
+  },
+  {
+   "id": "e36",
+   "question": "Estar au présent : complète « Nosotros ___ leyendo. »",
+   "reponses": [
+    {
+     "texte": "estamos",
+     "correcte": true
+    },
+    {
+     "texte": "estáis",
+     "correcte": false
+    },
+    {
+     "texte": "están",
+     "correcte": false
+    }
+   ],
+   "explication": "Au présent, avec « nosotros », on emploie « estamos ».",
+   "schema": "estar"
+  },
+  {
+   "id": "e37",
+   "question": "Estar au présent : complète « Vosotros ___ escribiendo. »",
+   "reponses": [
+    {
+     "texte": "estamos",
+     "correcte": false
+    },
+    {
+     "texte": "están",
+     "correcte": false
+    },
+    {
+     "texte": "estáis",
+     "correcte": true
+    }
+   ],
+   "explication": "Au présent, avec « vosotros », on emploie « estáis ».",
+   "schema": "estar"
+  },
+  {
+   "id": "e38",
+   "question": "Estar au présent : complète « Ellos ___ bailando. »",
+   "reponses": [
+    {
+     "texte": "está",
+     "correcte": false
+    },
+    {
+     "texte": "están",
+     "correcte": true
+    },
+    {
+     "texte": "estamos",
+     "correcte": false
+    }
+   ],
+   "explication": "Au présent, avec « ellos », on emploie « están ».",
+   "schema": "estar"
+  },
+  {
+   "id": "e39",
+   "question": "Estar + gérondif : complète « Yo ___. » (Je suis en train de parler.)",
+   "reponses": [
+    {
+     "texte": "estoy hablar",
+     "correcte": false
+    },
+    {
+     "texte": "estoy hablando",
+     "correcte": true
+    },
+    {
+     "texte": "está hablando",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec « yo » : estoy. Le gérondif de hablar est hablando.",
+   "schema": "estar"
+  },
+  {
+   "id": "e40",
+   "question": "Estar + gérondif : complète « Tú ___ agua. » (Tu es en train de boire de l'eau.)",
+   "reponses": [
+    {
+     "texte": "estás bebiendo",
+     "correcte": true
+    },
+    {
+     "texte": "estás bebando",
+     "correcte": false
+    },
+    {
+     "texte": "está bebiendo",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec « tú » : estás. Le gérondif de beber est bebiendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e41",
+   "question": "Estar + gérondif : complète « Ella ___ la verdad. » (Elle est en train de dire la vérité.)",
+   "reponses": [
+    {
+     "texte": "está deciendo",
+     "correcte": false
+    },
+    {
+     "texte": "estás diciendo",
+     "correcte": false
+    },
+    {
+     "texte": "está diciendo",
+     "correcte": true
+    }
+   ],
+   "explication": "Avec « ella » : está. Decir a un gérondif irrégulier : diciendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e42",
+   "question": "Estar + gérondif : complète « Nosotros ___. » (Nous sommes en train de courir.)",
+   "reponses": [
+    {
+     "texte": "estamos corrando",
+     "correcte": false
+    },
+    {
+     "texte": "estáis corriendo",
+     "correcte": false
+    },
+    {
+     "texte": "estamos corriendo",
+     "correcte": true
+    }
+   ],
+   "explication": "Avec « nosotros » : estamos. Le gérondif de correr est corriendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e43",
+   "question": "Estar + gérondif : complète « Vosotros ___ la puerta. » (Vous êtes en train d'ouvrir la porte, les amis.)",
+   "reponses": [
+    {
+     "texte": "estáis abrir",
+     "correcte": false
+    },
+    {
+     "texte": "estáis abriendo",
+     "correcte": true
+    },
+    {
+     "texte": "están abriendo",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec « vosotros » : estáis. Le gérondif d'abrir est abriendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e44",
+   "question": "Estar + gérondif : complète « Ellos ___ ayuda. » (Ils sont en train de demander de l'aide.)",
+   "reponses": [
+    {
+     "texte": "están pidiendo",
+     "correcte": true
+    },
+    {
+     "texte": "están pediendo",
+     "correcte": false
+    },
+    {
+     "texte": "está pidiendo",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec « ellos » : están. Pedir a un gérondif irrégulier : pidiendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e45",
+   "question": "Estar + gérondif : complète « Mi hermano ___. » (Mon frère est en train de dormir.)",
+   "reponses": [
+    {
+     "texte": "está durmiendo",
+     "correcte": true
+    },
+    {
+     "texte": "está dormiendo",
+     "correcte": false
+    },
+    {
+     "texte": "están durmiendo",
+     "correcte": false
+    }
+   ],
+   "explication": "« Mi hermano » équivaut à « él » : está. Dormir donne durmiendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e46",
+   "question": "Estar + gérondif : complète « Mis amigos ___. » (Mes amis sont en train d'étudier.)",
+   "reponses": [
+    {
+     "texte": "están estudiar",
+     "correcte": false
+    },
+    {
+     "texte": "estamos estudiando",
+     "correcte": false
+    },
+    {
+     "texte": "están estudiando",
+     "correcte": true
+    }
+   ],
+   "explication": "« Mis amigos » équivaut à « ellos » : están, suivi de estudiando.",
+   "schema": "estar"
+  },
+  {
+   "id": "e47",
+   "question": "Estar + gérondif : complète « Yo ___ un libro. » (Je suis en train de lire un livre.)",
+   "reponses": [
+    {
+     "texte": "estoy leiendo",
+     "correcte": false
+    },
+    {
+     "texte": "estoy leyendo",
+     "correcte": true
+    },
+    {
+     "texte": "estás leyendo",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec « yo » : estoy. Leer a un gérondif irrégulier : leyendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e48",
+   "question": "Estar + gérondif : complète « Tú ___. » (Tu es en train de mentir.)",
+   "reponses": [
+    {
+     "texte": "estás mentiendo",
+     "correcte": false
+    },
+    {
+     "texte": "estás mintiendo",
+     "correcte": true
+    },
+    {
+     "texte": "estáis mintiendo",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec « tú » : estás. Mentir a un gérondif irrégulier : mintiendo.",
+   "schema": "estar"
+  },
+  {
+   "id": "e49",
+   "question": "Estar + gérondif : complète « Lucía y yo ___. » (Lucía et moi sommes en train de travailler.)",
+   "reponses": [
+    {
+     "texte": "estamos trabajando",
+     "correcte": true
+    },
+    {
+     "texte": "estamos trabajar",
+     "correcte": false
+    },
+    {
+     "texte": "están trabajando",
+     "correcte": false
+    }
+   ],
+   "explication": "« Lucía y yo » équivaut à « nosotros » : estamos, suivi de trabajando.",
+   "schema": "estar"
+  },
+  {
+   "id": "e50",
+   "question": "Estar + gérondif : complète « Mi madre ___ la radio. » (Ma mère est en train d'écouter la radio.)",
+   "reponses": [
+    {
+     "texte": "está escuchar",
+     "correcte": false
+    },
+    {
+     "texte": "estoy escuchando",
+     "correcte": false
+    },
+    {
+     "texte": "está escuchando",
+     "correcte": true
+    }
+   ],
+   "explication": "« Mi madre » équivaut à « ella » : está. Escuchar donne escuchando.",
+   "schema": "estar"
+  }
+ ]
+}
