@@ -1,0 +1,976 @@
+{
+ "id": "geographie-les-aires-urbaines-en-france",
+ "matiere": "Géographie",
+ "cours": "Les aires urbaines en France",
+ "schemas": {
+  "aire": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 262\" width=\"320\" height=\"262\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Organisation simplifiée d'une aire urbaine</text><circle cx=\"160\" cy=\"130\" r=\"100\" fill=\"#fef08a\" stroke=\"#263b80\"/><circle cx=\"160\" cy=\"130\" r=\"68\" fill=\"#fdba74\" stroke=\"#263b80\"/><circle cx=\"160\" cy=\"130\" r=\"34\" fill=\"#fca5a5\" stroke=\"#263b80\"/><text x=\"160\" y=\"127\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">Ville-</text><text x=\"160\" y=\"141\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">centre</text><text x=\"160\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">Banlieues</text><text x=\"160\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">Couronne périurbaine</text><text x=\"160\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1d2433\">Pôle urbain = ville-centre + banlieues</text></svg>",
+  "pouvoirs": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 228\" width=\"320\" height=\"228\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d2433\">Lieux du pouvoir à Paris</text><rect x=\"12\" y=\"30\" width=\"296\" height=\"43\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Président de la République</text><text x=\"160\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Palais de l'Élysée</text><rect x=\"12\" y=\"79\" width=\"296\" height=\"43\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Premier ministre</text><text x=\"160\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Hôtel de Matignon</text><rect x=\"12\" y=\"128\" width=\"296\" height=\"43\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Assemblée nationale</text><text x=\"160\" y=\"163\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Palais Bourbon</text><rect x=\"12\" y=\"177\" width=\"296\" height=\"43\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Sénat</text><text x=\"160\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Palais du Luxembourg</text></svg>",
+  "etoile": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"320\" height=\"260\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Un réseau en étoile (schéma simplifié)</text><path d=\"M160 128L160 48\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"48\" r=\"11\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><path d=\"M160 128L275 85\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"275\" cy=\"85\" r=\"11\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><path d=\"M160 128L260 195\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"260\" cy=\"195\" r=\"11\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><path d=\"M160 128L150 215\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"215\" r=\"11\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><path d=\"M160 128L45 185\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"45\" cy=\"185\" r=\"11\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><path d=\"M160 128L45 80\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"45\" cy=\"80\" r=\"11\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"128\" r=\"32\" fill=\"#fecaca\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"160\" y=\"133\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d2433\">Paris</text><text x=\"160\" y=\"248\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">Petits ronds : autres aires urbaines</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "f01",
+   "question": "Population française : environ quelle part vit en ville, au sens de l'unité urbaine ?",
+   "reponses": [
+    {
+     "texte": "8 habitants sur 10",
+     "correcte": true
+    },
+    {
+     "texte": "5 habitants sur 10",
+     "correcte": false
+    },
+    {
+     "texte": "3 habitants sur 10",
+     "correcte": false
+    }
+   ],
+   "explication": "Environ 8 habitants sur 10 vivent dans une unité urbaine, selon l'Insee."
+  },
+  {
+   "id": "f02",
+   "question": "Citadin : qui désigne-t-on par ce mot ?",
+   "reponses": [
+    {
+     "texte": "Une personne qui habite en ville",
+     "correcte": true
+    },
+    {
+     "texte": "Une personne qui habite une ferme isolée",
+     "correcte": false
+    },
+    {
+     "texte": "Une personne qui visite la campagne",
+     "correcte": false
+    }
+   ],
+   "explication": "Un citadin est un habitant d'une ville."
+  },
+  {
+   "id": "f03",
+   "question": "Villes-centres françaises : quel élément ancien possèdent-elles souvent ?",
+   "reponses": [
+    {
+     "texte": "Une couronne de grands champs en leur centre",
+     "correcte": false
+    },
+    {
+     "texte": "Un cœur historique",
+     "correcte": true
+    },
+    {
+     "texte": "Un lotissement récent comme seul centre",
+     "correcte": false
+    }
+   ],
+   "explication": "Beaucoup de villes-centres sont anciennes et possèdent un cœur historique."
+  },
+  {
+   "id": "f04",
+   "question": "Logement en ville-centre : pourquoi certains ménages partent-ils vers la périphérie ?",
+   "reponses": [
+    {
+     "texte": "Il y est toujours gratuit et très vaste",
+     "correcte": false
+    },
+    {
+     "texte": "Il y est souvent cher et la place manque",
+     "correcte": true
+    },
+    {
+     "texte": "Il n'y a aucun habitant au centre",
+     "correcte": false
+    }
+   ],
+   "explication": "Le manque de place et les prix élevés poussent certains ménages à s'éloigner."
+  },
+  {
+   "id": "f05",
+   "question": "Zone pavillonnaire : quel habitat y est le plus caractéristique ?",
+   "reponses": [
+    {
+     "texte": "Des maisons individuelles",
+     "correcte": true
+    },
+    {
+     "texte": "De très hautes tours de bureaux",
+     "correcte": false
+    },
+    {
+     "texte": "De grandes barres d'immeubles",
+     "correcte": false
+    }
+   ],
+   "explication": "Une zone pavillonnaire est surtout composée de maisons individuelles."
+  },
+  {
+   "id": "f06",
+   "question": "Grands ensembles : quel paysage les caractérise souvent ?",
+   "reponses": [
+    {
+     "texte": "Des fermes séparées par des champs",
+     "correcte": false
+    },
+    {
+     "texte": "Des tours et des immeubles collectifs",
+     "correcte": true
+    },
+    {
+     "texte": "Des maisons toutes isolées en forêt",
+     "correcte": false
+    }
+   ],
+   "explication": "Les grands ensembles réunissent des tours ou de grands immeubles d'habitation."
+  },
+  {
+   "id": "f07",
+   "question": "Périurbanisation : quelle est sa bonne définition ?",
+   "reponses": [
+    {
+     "texte": "L'extension urbaine vers des communes rurales proches",
+     "correcte": true
+    },
+    {
+     "texte": "Le retour des habitants des campagnes vers le cœur historique",
+     "correcte": false
+    },
+    {
+     "texte": "La transformation de quartiers urbains en espaces agricoles",
+     "correcte": false
+    }
+   ],
+   "explication": "La périurbanisation étend les espaces urbains vers des communes rurales proches des agglomérations.",
+   "schema": "aire"
+  },
+  {
+   "id": "f08",
+   "question": "Périurbanisation : quel moyen de transport a beaucoup favorisé son développement ?",
+   "reponses": [
+    {
+     "texte": "L'automobile",
+     "correcte": true
+    },
+    {
+     "texte": "Le bateau",
+     "correcte": false
+    },
+    {
+     "texte": "L'avion long-courrier",
+     "correcte": false
+    }
+   ],
+   "explication": "La voiture permet d'habiter plus loin de son lieu de travail."
+  },
+  {
+   "id": "f09",
+   "question": "Périurbanisation : quel avantage foncier attire souvent les familles vers les communes proches ?",
+   "reponses": [
+    {
+     "texte": "Des terrains à bâtir moins chers",
+     "correcte": true
+    },
+    {
+     "texte": "Des terrains toujours plus chers qu'au centre",
+     "correcte": false
+    },
+    {
+     "texte": "L'impossibilité de construire des maisons",
+     "correcte": false
+    }
+   ],
+   "explication": "Les terrains y sont souvent moins chers, ce qui facilite l'accès à une maison."
+  },
+  {
+   "id": "f10",
+   "question": "Périurbanisation : quelle recherche pousse aussi de nombreuses familles à s'installer loin du centre ?",
+   "reponses": [
+    {
+     "texte": "Des logements plus étroits et plus bruyants",
+     "correcte": false
+    },
+    {
+     "texte": "Un cadre de vie plus agréable",
+     "correcte": true
+    },
+    {
+     "texte": "Une rue très animée sous leurs fenêtres",
+     "correcte": false
+    }
+   ],
+   "explication": "La recherche d'espace, de calme et de verdure peut motiver ce choix."
+  },
+  {
+   "id": "f11",
+   "question": "Familles périurbaines : où certaines personnes continuent-elles souvent à travailler ?",
+   "reponses": [
+    {
+     "texte": "Uniquement dans leur propre jardin",
+     "correcte": false
+    },
+    {
+     "texte": "Dans la ville-centre ou ses banlieues",
+     "correcte": true
+    },
+    {
+     "texte": "Uniquement dans une autre grande île",
+     "correcte": false
+    }
+   ],
+   "explication": "On peut habiter dans le périurbain tout en travaillant dans le pôle urbain.",
+   "schema": "aire"
+  },
+  {
+   "id": "f12",
+   "question": "Migrations pendulaires : de quels déplacements s'agit-il ici ?",
+   "reponses": [
+    {
+     "texte": "Les déménagements définitifs de la ville vers la campagne",
+     "correcte": false
+    },
+    {
+     "texte": "Les voyages faits une fois pendant les vacances",
+     "correcte": false
+    },
+    {
+     "texte": "Les allers-retours quotidiens entre domicile et travail",
+     "correcte": true
+    }
+   ],
+   "explication": "Il s'agit ici des déplacements quotidiens entre le domicile et le lieu de travail.",
+   "schema": "aire"
+  },
+  {
+   "id": "f13",
+   "question": "Étalement des villes : que signifie le « grignotage » des campagnes ?",
+   "reponses": [
+    {
+     "texte": "Des constructions gagnent sur les terres rurales",
+     "correcte": true
+    },
+    {
+     "texte": "Des champs remplacent peu à peu des quartiers urbains",
+     "correcte": false
+    },
+    {
+     "texte": "Les villages ferment leurs terres agricoles aux constructions",
+     "correcte": false
+    }
+   ],
+   "explication": "Maisons, routes et zones d'activités peuvent occuper peu à peu des terres rurales.",
+   "schema": "aire"
+  },
+  {
+   "id": "f14",
+   "question": "Étalement urbain : avec qui l'usage des terres peut-il provoquer des conflits ?",
+   "reponses": [
+    {
+     "texte": "Les marins en haute mer",
+     "correcte": false
+    },
+    {
+     "texte": "Les astronautes",
+     "correcte": false
+    },
+    {
+     "texte": "Les agriculteurs",
+     "correcte": true
+    }
+   ],
+   "explication": "La ville et l'agriculture peuvent vouloir utiliser les mêmes terrains."
+  },
+  {
+   "id": "f15",
+   "question": "Étalement urbain : quel effet peut-il avoir sur les terres agricoles ?",
+   "reponses": [
+    {
+     "texte": "Agrandir partout les champs",
+     "correcte": false
+    },
+    {
+     "texte": "Réduire les surfaces cultivées",
+     "correcte": true
+    },
+    {
+     "texte": "Supprimer le besoin de se loger",
+     "correcte": false
+    }
+   ],
+   "explication": "Les nouvelles constructions peuvent remplacer des terres cultivées."
+  },
+  {
+   "id": "f16",
+   "question": "Périurbain et transports : quel problème apparaît quand les transports collectifs sont insuffisants ?",
+   "reponses": [
+    {
+     "texte": "La disparition de la voiture",
+     "correcte": false
+    },
+    {
+     "texte": "Des trajets toujours faits à pied",
+     "correcte": false
+    },
+    {
+     "texte": "La dépendance à la voiture",
+     "correcte": true
+    }
+   ],
+   "explication": "Quand les autres solutions manquent, de nombreux habitants dépendent de leur voiture."
+  },
+  {
+   "id": "f17",
+   "question": "Trajets en voiture : que se produit-il souvent quand beaucoup de personnes circulent en même temps ?",
+   "reponses": [
+    {
+     "texte": "Des îlots de verdure",
+     "correcte": false
+    },
+    {
+     "texte": "Des embouteillages",
+     "correcte": true
+    },
+    {
+     "texte": "Une baisse automatique du trafic",
+     "correcte": false
+    }
+   ],
+   "explication": "Un trafic important aux heures de pointe peut créer de la congestion."
+  },
+  {
+   "id": "f18",
+   "question": "Voitures à essence ou diesel : quel gaz émis aggrave le réchauffement climatique ?",
+   "reponses": [
+    {
+     "texte": "Le dioxygène (O₂)",
+     "correcte": false
+    },
+    {
+     "texte": "Le dioxyde de carbone (CO₂)",
+     "correcte": true
+    },
+    {
+     "texte": "Le diazote (N₂)",
+     "correcte": false
+    }
+   ],
+   "explication": "Le CO₂ est un gaz à effet de serre qui contribue au réchauffement climatique."
+  },
+  {
+   "id": "f19",
+   "question": "Circulation urbaine intense : quelle nuisance directe peut-elle augmenter ?",
+   "reponses": [
+    {
+     "texte": "La surface des forêts",
+     "correcte": false
+    },
+    {
+     "texte": "La pollution de l'air",
+     "correcte": true
+    },
+    {
+     "texte": "La qualité du silence",
+     "correcte": false
+    }
+   ],
+   "explication": "La circulation motorisée peut dégrader la qualité de l'air."
+  },
+  {
+   "id": "f20",
+   "question": "Surfaces sombres en ville, comme le goudron : quel phénomène peuvent-elles favoriser ?",
+   "reponses": [
+    {
+     "texte": "La formation de glaciers",
+     "correcte": false
+    },
+    {
+     "texte": "Les îlots de chaleur urbains",
+     "correcte": true
+    },
+    {
+     "texte": "Un refroidissement permanent",
+     "correcte": false
+    }
+   ],
+   "explication": "Les matériaux sombres emmagasinent de la chaleur et participent aux îlots de chaleur."
+  },
+  {
+   "id": "f21",
+   "question": "Étalement urbain : quel aménagement nombreux accompagne souvent l'éloignement des logements ?",
+   "reponses": [
+    {
+     "texte": "Des ports maritimes dans chaque lotissement",
+     "correcte": false
+    },
+    {
+     "texte": "La suppression de toutes les voies d'accès",
+     "correcte": false
+    },
+    {
+     "texte": "Des routes et d'autres infrastructures de transport",
+     "correcte": true
+    }
+   ],
+   "explication": "Relier des lieux éloignés demande des routes et d'autres aménagements."
+  },
+  {
+   "id": "f22",
+   "question": "Extension des villes : quel risque pour le paysage peut-elle créer ?",
+   "reponses": [
+    {
+     "texte": "Le retour de tous les champs anciens",
+     "correcte": false
+    },
+    {
+     "texte": "Une pollution visuelle liée aux aménagements",
+     "correcte": true
+    },
+    {
+     "texte": "La disparition de tous les panneaux",
+     "correcte": false
+    }
+   ],
+   "explication": "La multiplication des constructions et aménagements peut dégrader certains paysages."
+  },
+  {
+   "id": "f23",
+   "question": "Pollution des déplacements : quelle solution favorise des trajets moins polluants ?",
+   "reponses": [
+    {
+     "texte": "Développer les infrastructures de transports doux",
+     "correcte": true
+    },
+    {
+     "texte": "Élargir les routes pour accueillir plus de voitures",
+     "correcte": false
+    },
+    {
+     "texte": "Supprimer les trottoirs et pistes cyclables",
+     "correcte": false
+    }
+   ],
+   "explication": "Des aménagements pour la marche, le vélo ou le tramway facilitent ces déplacements."
+  },
+  {
+   "id": "f24",
+   "question": "Covoiturage : en quoi consiste-t-il ?",
+   "reponses": [
+    {
+     "texte": "Utiliser deux voitures par personne",
+     "correcte": false
+    },
+    {
+     "texte": "Faire chaque trajet en avion",
+     "correcte": false
+    },
+    {
+     "texte": "Partager une voiture pour un même trajet",
+     "correcte": true
+    }
+   ],
+   "explication": "Le covoiturage permet à plusieurs personnes de voyager dans la même voiture."
+  },
+  {
+   "id": "f25",
+   "question": "Anciennes usines abandonnées : quelle action permet de réutiliser des espaces déjà urbanisés ?",
+   "reponses": [
+    {
+     "texte": "Les réhabiliter ou les reconvertir",
+     "correcte": true
+    },
+    {
+     "texte": "Construire toujours sur de nouveaux champs",
+     "correcte": false
+    },
+    {
+     "texte": "Les laisser toutes se dégrader",
+     "correcte": false
+    }
+   ],
+   "explication": "Réutiliser ces lieux peut limiter le besoin de construire sur de nouvelles terres."
+  },
+  {
+   "id": "f26",
+   "question": "Gestion de l'eau de pluie en ville : quel aménagement peut la retenir temporairement ?",
+   "reponses": [
+    {
+     "texte": "Une autoroute à plusieurs voies",
+     "correcte": false
+    },
+    {
+     "texte": "Un bassin de rétention",
+     "correcte": true
+    },
+    {
+     "texte": "Un parking entièrement goudronné",
+     "correcte": false
+    }
+   ],
+   "explication": "Un bassin de rétention stocke temporairement l'eau de pluie."
+  },
+  {
+   "id": "f27",
+   "question": "Chaleur et manque d'espaces verts en ville : quelle solution peut améliorer la situation ?",
+   "reponses": [
+    {
+     "texte": "Couvrir les parcs de goudron",
+     "correcte": false
+    },
+    {
+     "texte": "Retirer les arbres des rues",
+     "correcte": false
+    },
+    {
+     "texte": "Ajouter de la végétation",
+     "correcte": true
+    }
+   ],
+   "explication": "La végétation apporte de l'ombre et peut limiter la chaleur."
+  },
+  {
+   "id": "f28",
+   "question": "Étalement urbain et problèmes d'environnement : quel type de quartier peut faire partie des solutions ?",
+   "reponses": [
+    {
+     "texte": "Un écoquartier",
+     "correcte": true
+    },
+    {
+     "texte": "Un quartier sans aucun transport",
+     "correcte": false
+    },
+    {
+     "texte": "Une grande zone entièrement goudronnée",
+     "correcte": false
+    }
+   ],
+   "explication": "L'écoquartier est un projet qui cherche à mieux prendre en compte l'environnement."
+  },
+  {
+   "id": "f29",
+   "question": "Réseau urbain français : de quoi est-il formé ?",
+   "reponses": [
+    {
+     "texte": "Des aires urbaines reliées entre elles",
+     "correcte": true
+    },
+    {
+     "texte": "Des villes totalement coupées les unes des autres",
+     "correcte": false
+    },
+    {
+     "texte": "Des champs reliés sans aucune ville",
+     "correcte": false
+    }
+   ],
+   "explication": "Les aires urbaines forment un réseau relié par des infrastructures de communication.",
+   "schema": "etoile"
+  },
+  {
+   "id": "f30",
+   "question": "Réseau urbain français : quelle forme générale ses grands axes dessinent-ils autour de Paris ?",
+   "reponses": [
+    {
+     "texte": "Une étoile",
+     "correcte": true
+    },
+    {
+     "texte": "Un seul cercle fermé",
+     "correcte": false
+    },
+    {
+     "texte": "Une ligne sans embranchement",
+     "correcte": false
+    }
+   ],
+   "explication": "De nombreux grands axes partent de Paris, ce qui forme une étoile.",
+   "schema": "etoile"
+  },
+  {
+   "id": "f31",
+   "question": "Grandes aires urbaines et région : que signifie le fait qu'elles « polarisent » un territoire ?",
+   "reponses": [
+    {
+     "texte": "Elles l'attirent et exercent une influence sur lui",
+     "correcte": true
+    },
+    {
+     "texte": "Elles le coupent de tous les services",
+     "correcte": false
+    },
+    {
+     "texte": "Elles empêchent les habitants de circuler",
+     "correcte": false
+    }
+   ],
+   "explication": "Leurs emplois et services attirent des habitants et influencent les territoires voisins."
+  },
+  {
+   "id": "f32",
+   "question": "Fonctions de commandement : quel exemple relève de l'économie ?",
+   "reponses": [
+    {
+     "texte": "Les maisons individuelles d'un lotissement",
+     "correcte": false
+    },
+    {
+     "texte": "Les jardins privés des habitants",
+     "correcte": false
+    },
+    {
+     "texte": "Les sièges sociaux de grandes entreprises",
+     "correcte": true
+    }
+   ],
+   "explication": "Les sièges sociaux sont des lieux de décision économique."
+  },
+  {
+   "id": "f33",
+   "question": "Fonctions d'une grande ville : quel équipement relève surtout des études supérieures ?",
+   "reponses": [
+    {
+     "texte": "Un bassin de rétention",
+     "correcte": false
+    },
+    {
+     "texte": "Une zone pavillonnaire",
+     "correcte": false
+    },
+    {
+     "texte": "Une université",
+     "correcte": true
+    }
+   ],
+   "explication": "Une université accueille des étudiants et participe à la recherche."
+  },
+  {
+   "id": "f34",
+   "question": "CHU : que signifie ce sigle ?",
+   "reponses": [
+    {
+     "texte": "Centre d'habitation urbaine",
+     "correcte": false
+    },
+    {
+     "texte": "Campus d'hébergement universitaire",
+     "correcte": false
+    },
+    {
+     "texte": "Centre hospitalier universitaire",
+     "correcte": true
+    }
+   ],
+   "explication": "Un CHU est un grand hôpital lié à la formation et à la recherche."
+  },
+  {
+   "id": "f35",
+   "question": "Fonction de santé d'une grande ville : quel équipement offre notamment des soins spécialisés ?",
+   "reponses": [
+    {
+     "texte": "Une salle de concert",
+     "correcte": false
+    },
+    {
+     "texte": "Un centre commercial",
+     "correcte": false
+    },
+    {
+     "texte": "Un CHU",
+     "correcte": true
+    }
+   ],
+   "explication": "Le centre hospitalier universitaire propose des services de santé de haut niveau."
+  },
+  {
+   "id": "f36",
+   "question": "Fonction culturelle d'une grande ville : quel ensemble en donne des exemples ?",
+   "reponses": [
+    {
+     "texte": "Des champs et des exploitations agricoles",
+     "correcte": false
+    },
+    {
+     "texte": "Des musées et des salles de concert",
+     "correcte": true
+    },
+    {
+     "texte": "Des autoroutes et des parkings",
+     "correcte": false
+    }
+   ],
+   "explication": "Les musées et salles de concert renforcent l'offre culturelle."
+  },
+  {
+   "id": "f37",
+   "question": "Paris et les autres aires urbaines françaises : quelle est sa place ?",
+   "reponses": [
+    {
+     "texte": "La plus peuplée et la plus influente",
+     "correcte": true
+    },
+    {
+     "texte": "La deuxième, derrière Lyon",
+     "correcte": false
+    },
+    {
+     "texte": "Une aire moyenne sans rôle national",
+     "correcte": false
+    }
+   ],
+   "explication": "Paris possède la plus grande et la plus influente aire urbaine de France.",
+   "schema": "etoile"
+  },
+  {
+   "id": "f38",
+   "question": "Macrocéphalie parisienne : quelle idée cette expression traduit-elle ?",
+   "reponses": [
+    {
+     "texte": "Une répartition équilibrée des pouvoirs entre les grandes villes",
+     "correcte": false
+    },
+    {
+     "texte": "Le déclin de l'influence de Paris au profit des autres villes",
+     "correcte": false
+    },
+    {
+     "texte": "Le poids très dominant de Paris dans le réseau urbain",
+     "correcte": true
+    }
+   ],
+   "explication": "On parle du poids très important de Paris par rapport aux autres villes françaises.",
+   "schema": "etoile"
+  },
+  {
+   "id": "f39",
+   "question": "Métropolisation : qu'est-ce qui se concentre de plus en plus dans les grandes villes ?",
+   "reponses": [
+    {
+     "texte": "Les terres agricoles, les forêts et les espaces naturels",
+     "correcte": false
+    },
+    {
+     "texte": "La population, les richesses et le pouvoir de décision",
+     "correcte": true
+    },
+    {
+     "texte": "Les résidences de vacances et les villages touristiques",
+     "correcte": false
+    }
+   ],
+   "explication": "La métropolisation concentre population, richesses et fonctions de commandement."
+  },
+  {
+   "id": "f40",
+   "question": "Gouvernement français : qui le compose ?",
+   "reponses": [
+    {
+     "texte": "Les députés et les sénateurs",
+     "correcte": false
+    },
+    {
+     "texte": "Le Premier ministre et les ministres",
+     "correcte": true
+    },
+    {
+     "texte": "Les maires et les préfets",
+     "correcte": false
+    }
+   ],
+   "explication": "Le Gouvernement réunit le Premier ministre et les ministres.",
+   "schema": "pouvoirs"
+  },
+  {
+   "id": "f41",
+   "question": "Premier ministre : quel est son lieu de travail officiel à Paris ?",
+   "reponses": [
+    {
+     "texte": "Le palais Bourbon",
+     "correcte": false
+    },
+    {
+     "texte": "L'hôtel de Matignon",
+     "correcte": true
+    },
+    {
+     "texte": "Le palais de l'Élysée",
+     "correcte": false
+    }
+   ],
+   "explication": "L'hôtel de Matignon est la résidence officielle et le lieu de travail du Premier ministre.",
+   "schema": "pouvoirs"
+  },
+  {
+   "id": "f42",
+   "question": "Parlement français : quelles sont ses deux assemblées ?",
+   "reponses": [
+    {
+     "texte": "L'Assemblée nationale et le Sénat",
+     "correcte": true
+    },
+    {
+     "texte": "Le Gouvernement et la mairie de Paris",
+     "correcte": false
+    },
+    {
+     "texte": "La présidence et le conseil régional",
+     "correcte": false
+    }
+   ],
+   "explication": "Le Parlement comprend l'Assemblée nationale et le Sénat.",
+   "schema": "pouvoirs"
+  },
+  {
+   "id": "f43",
+   "question": "Assemblée nationale : où siège-t-elle ?",
+   "reponses": [
+    {
+     "texte": "Au palais du Luxembourg",
+     "correcte": false
+    },
+    {
+     "texte": "À l'hôtel de Matignon",
+     "correcte": false
+    },
+    {
+     "texte": "Au palais Bourbon",
+     "correcte": true
+    }
+   ],
+   "explication": "Les députés siègent au palais Bourbon.",
+   "schema": "pouvoirs"
+  },
+  {
+   "id": "f44",
+   "question": "Sénat français : où siège-t-il ?",
+   "reponses": [
+    {
+     "texte": "Au palais Bourbon",
+     "correcte": false
+    },
+    {
+     "texte": "Au palais de l'Élysée",
+     "correcte": false
+    },
+    {
+     "texte": "Au palais du Luxembourg",
+     "correcte": true
+    }
+   ],
+   "explication": "Les sénateurs siègent au palais du Luxembourg.",
+   "schema": "pouvoirs"
+  },
+  {
+   "id": "f45",
+   "question": "Président de la République : quelle est sa résidence officielle à Paris ?",
+   "reponses": [
+    {
+     "texte": "L'hôtel de Matignon",
+     "correcte": false
+    },
+    {
+     "texte": "Le palais Bourbon",
+     "correcte": false
+    },
+    {
+     "texte": "Le palais de l'Élysée",
+     "correcte": true
+    }
+   ],
+   "explication": "Le président de la République réside et travaille au palais de l'Élysée.",
+   "schema": "pouvoirs"
+  },
+  {
+   "id": "f46",
+   "question": "Région parisienne : quel grand quartier d'affaires accueille des sièges de multinationales ?",
+   "reponses": [
+    {
+     "texte": "La Défense",
+     "correcte": true
+    },
+    {
+     "texte": "Montparnasse",
+     "correcte": false
+    },
+    {
+     "texte": "Montmartre",
+     "correcte": false
+    }
+   ],
+   "explication": "La Défense est un grand quartier d'affaires international à l'ouest de Paris."
+  },
+  {
+   "id": "f47",
+   "question": "Transports de la région parisienne : quel équipement est Roissy-Charles-de-Gaulle ?",
+   "reponses": [
+    {
+     "texte": "Une gare située au centre de Paris",
+     "correcte": false
+    },
+    {
+     "texte": "Un aéroport international",
+     "correcte": true
+    },
+    {
+     "texte": "Un port maritime",
+     "correcte": false
+    }
+   ],
+   "explication": "Roissy-Charles-de-Gaulle est un grand aéroport international."
+  },
+  {
+   "id": "f48",
+   "question": "Gares de Paris : laquelle est un exemple de grande gare desservie par des TGV ?",
+   "reponses": [
+    {
+     "texte": "La gare de Lyon-Part-Dieu",
+     "correcte": false
+    },
+    {
+     "texte": "La gare de Lille-Flandres",
+     "correcte": false
+    },
+    {
+     "texte": "La gare Montparnasse",
+     "correcte": true
+    }
+   ],
+   "explication": "La gare Montparnasse est l'une des grandes gares parisiennes."
+  },
+  {
+   "id": "f49",
+   "question": "Études à Paris : quel nom est celui d'une université célèbre ?",
+   "reponses": [
+    {
+     "texte": "La Défense",
+     "correcte": false
+    },
+    {
+     "texte": "Le palais Bourbon",
+     "correcte": false
+    },
+    {
+     "texte": "La Sorbonne",
+     "correcte": true
+    }
+   ],
+   "explication": "La Sorbonne est un nom célèbre de l'enseignement supérieur à Paris."
+  },
+  {
+   "id": "f50",
+   "question": "Loisirs dans l'aire parisienne : quel grand stade se trouve à Saint-Denis ?",
+   "reponses": [
+    {
+     "texte": "Le Stade de France",
+     "correcte": true
+    },
+    {
+     "texte": "Le Parc des Princes",
+     "correcte": false
+    },
+    {
+     "texte": "L'Accor Arena",
+     "correcte": false
+    }
+   ],
+   "explication": "Le Stade de France est un grand équipement sportif et culturel situé à Saint-Denis."
+  }
+ ]
+}

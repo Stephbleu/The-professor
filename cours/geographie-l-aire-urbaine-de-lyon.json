@@ -1,0 +1,971 @@
+{
+ "id": "geographie-l-aire-urbaine-de-lyon",
+ "matiere": "Géographie",
+ "cours": "L'aire urbaine de Lyon",
+ "schemas": {
+  "aire": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 262\" width=\"320\" height=\"262\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Organisation simplifiée d'une aire urbaine</text><circle cx=\"160\" cy=\"130\" r=\"100\" fill=\"#fef08a\" stroke=\"#263b80\"/><circle cx=\"160\" cy=\"130\" r=\"68\" fill=\"#fdba74\" stroke=\"#263b80\"/><circle cx=\"160\" cy=\"130\" r=\"34\" fill=\"#fca5a5\" stroke=\"#263b80\"/><text x=\"160\" y=\"127\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">Ville-</text><text x=\"160\" y=\"141\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">centre</text><text x=\"160\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">Banlieues</text><text x=\"160\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">Couronne périurbaine</text><text x=\"160\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1d2433\">Pôle urbain = ville-centre + banlieues</text></svg>",
+  "echelles": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\" width=\"320\" height=\"205\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d2433\">Du plus petit au plus grand espace</text><rect x=\"110\" y=\"32\" width=\"100\" height=\"34\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Locale</text><rect x=\"78\" y=\"74\" width=\"164\" height=\"34\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Régionale</text><rect x=\"46\" y=\"116\" width=\"228\" height=\"34\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Nationale</text><rect x=\"14\" y=\"158\" width=\"292\" height=\"34\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">Européenne</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "l01",
+   "question": "Aire urbaine : de quels trois espaces est-elle composée ?",
+   "reponses": [
+    {
+     "texte": "Ville-centre, banlieues et couronne périurbaine",
+     "correcte": true
+    },
+    {
+     "texte": "Ville-centre, banlieues et espace rural isolé",
+     "correcte": false
+    },
+    {
+     "texte": "Centre historique, port et couronne agricole",
+     "correcte": false
+    }
+   ],
+   "explication": "Une aire urbaine réunit une ville-centre, ses banlieues et une couronne périurbaine.",
+   "schema": "aire"
+  },
+  {
+   "id": "l02",
+   "question": "Pôle urbain : quels espaces réunit-il ?",
+   "reponses": [
+    {
+     "texte": "La ville-centre et l'espace rural",
+     "correcte": false
+    },
+    {
+     "texte": "La ville-centre et ses banlieues",
+     "correcte": true
+    },
+    {
+     "texte": "Les banlieues et la couronne périurbaine",
+     "correcte": false
+    }
+   ],
+   "explication": "Le pôle urbain est formé de la ville-centre et des banlieues.",
+   "schema": "aire"
+  },
+  {
+   "id": "l03",
+   "question": "Aire urbaine de Lyon : quel est le rôle de la commune de Lyon dans cet ensemble ?",
+   "reponses": [
+    {
+     "texte": "Une commune de banlieue",
+     "correcte": false
+    },
+    {
+     "texte": "La ville-centre",
+     "correcte": true
+    },
+    {
+     "texte": "Une commune périurbaine",
+     "correcte": false
+    }
+   ],
+   "explication": "Lyon est la ville-centre, autour de laquelle s'organise l'aire urbaine.",
+   "schema": "aire"
+  },
+  {
+   "id": "l04",
+   "question": "Banlieues : où se situent-elles dans une aire urbaine ?",
+   "reponses": [
+    {
+     "texte": "Au cœur de la ville-centre",
+     "correcte": false
+    },
+    {
+     "texte": "Autour de la ville-centre",
+     "correcte": true
+    },
+    {
+     "texte": "Au-delà de la couronne périurbaine",
+     "correcte": false
+    }
+   ],
+   "explication": "Les banlieues entourent la ville-centre.",
+   "schema": "aire"
+  },
+  {
+   "id": "l05",
+   "question": "Couronne périurbaine : où se situe-t-elle ?",
+   "reponses": [
+    {
+     "texte": "Au-delà des banlieues",
+     "correcte": true
+    },
+    {
+     "texte": "Entre le centre et les banlieues",
+     "correcte": false
+    },
+    {
+     "texte": "Au cœur de la ville-centre",
+     "correcte": false
+    }
+   ],
+   "explication": "La couronne périurbaine se trouve autour des banlieues.",
+   "schema": "aire"
+  },
+  {
+   "id": "l06",
+   "question": "Couronne périurbaine : selon la définition en aires urbaines, quelle part au moins des habitants ayant un emploi travaille dans cette aire ?",
+   "reponses": [
+    {
+     "texte": "40 %",
+     "correcte": true
+    },
+    {
+     "texte": "10 %",
+     "correcte": false
+    },
+    {
+     "texte": "90 %",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans cette définition, au moins 40 % des habitants ayant un emploi travaillent dans l'aire."
+  },
+  {
+   "id": "l07",
+   "question": "Étalement urbain : que désigne cette expression ?",
+   "reponses": [
+    {
+     "texte": "L'extension des banlieues et du périurbain",
+     "correcte": true
+    },
+    {
+     "texte": "La construction de tours au centre-ville",
+     "correcte": false
+    },
+    {
+     "texte": "Le retour des habitants vers les villages isolés",
+     "correcte": false
+    }
+   ],
+   "explication": "L'étalement urbain est l'extension des banlieues et des zones périurbaines d'une ville.",
+   "schema": "aire"
+  },
+  {
+   "id": "l08",
+   "question": "Étalement urbain à Lyon : vers quels espaces la ville s'agrandit-elle de plus en plus ?",
+   "reponses": [
+    {
+     "texte": "Vers son centre historique seulement",
+     "correcte": false
+    },
+    {
+     "texte": "Vers les campagnes environnantes",
+     "correcte": true
+    },
+    {
+     "texte": "Vers les quais du Rhône seulement",
+     "correcte": false
+    }
+   ],
+   "explication": "L'agglomération lyonnaise gagne sur les campagnes qui l'entourent."
+  },
+  {
+   "id": "l09",
+   "question": "Étalement urbain à Lyon : dans quel espace la progression est-elle particulièrement forte depuis 1975 ?",
+   "reponses": [
+    {
+     "texte": "La couronne périurbaine",
+     "correcte": true
+    },
+    {
+     "texte": "La commune de Lyon",
+     "correcte": false
+    },
+    {
+     "texte": "Le centre de la Presqu'île",
+     "correcte": false
+    }
+   ],
+   "explication": "Entre 1975 et 2020, la couronne périurbaine s'est beaucoup agrandie."
+  },
+  {
+   "id": "l10",
+   "question": "Aire urbaine de Lyon : environ combien d'habitants comptait-elle en 1975 ?",
+   "reponses": [
+    {
+     "texte": "600 000",
+     "correcte": false
+    },
+    {
+     "texte": "1,6 million",
+     "correcte": true
+    },
+    {
+     "texte": "3,6 millions",
+     "correcte": false
+    }
+   ],
+   "explication": "L'aire urbaine de Lyon comptait environ 1,6 million d'habitants en 1975."
+  },
+  {
+   "id": "l11",
+   "question": "Aire urbaine de Lyon : environ combien d'habitants comptait-elle en 2020 ?",
+   "reponses": [
+    {
+     "texte": "1,3 million",
+     "correcte": false
+    },
+    {
+     "texte": "4,3 millions",
+     "correcte": false
+    },
+    {
+     "texte": "2,3 millions",
+     "correcte": true
+    }
+   ],
+   "explication": "En 2020, elle réunissait environ 2,3 millions d'habitants."
+  },
+  {
+   "id": "l12",
+   "question": "Aire urbaine de Lyon : comment sa population a-t-elle évolué de 1975 à 2020 ?",
+   "reponses": [
+    {
+     "texte": "Elle a diminué",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est restée stable",
+     "correcte": false
+    },
+    {
+     "texte": "Elle a augmenté",
+     "correcte": true
+    }
+   ],
+   "explication": "Elle est passée d'environ 1,6 à 2,3 millions d'habitants."
+  },
+  {
+   "id": "l13",
+   "question": "Aire urbaine de Lyon : environ combien de communes comptait-elle en 2020 ?",
+   "reponses": [
+    {
+     "texte": "Environ 50",
+     "correcte": false
+    },
+    {
+     "texte": "Environ 2 000",
+     "correcte": false
+    },
+    {
+     "texte": "Environ 500",
+     "correcte": true
+    }
+   ],
+   "explication": "En 2020, elle comptait 507 communes."
+  },
+  {
+   "id": "l14",
+   "question": "Aires urbaines françaises : quel est le rang de celle de Lyon pour la population ?",
+   "reponses": [
+    {
+     "texte": "La première, devant Paris",
+     "correcte": false
+    },
+    {
+     "texte": "La deuxième, après Paris",
+     "correcte": true
+    },
+    {
+     "texte": "La quatrième, après Marseille",
+     "correcte": false
+    }
+   ],
+   "explication": "L'aire de Lyon est la deuxième plus peuplée, après celle de Paris."
+  },
+  {
+   "id": "l15",
+   "question": "Lyon : dans quelle partie de la France cette ville se situe-t-elle ?",
+   "reponses": [
+    {
+     "texte": "Le sud-est",
+     "correcte": true
+    },
+    {
+     "texte": "Le sud-ouest",
+     "correcte": false
+    },
+    {
+     "texte": "Le nord-est",
+     "correcte": false
+    }
+   ],
+   "explication": "Lyon se situe dans le sud-est de la France."
+  },
+  {
+   "id": "l16",
+   "question": "Lyon : quels sont les deux cours d'eau qui se rejoignent dans la ville ?",
+   "reponses": [
+    {
+     "texte": "Le Rhône et la Loire",
+     "correcte": false
+    },
+    {
+     "texte": "Le Rhône et la Saône",
+     "correcte": true
+    },
+    {
+     "texte": "La Saône et la Seine",
+     "correcte": false
+    }
+   ],
+   "explication": "La Saône rejoint le Rhône à Lyon."
+  },
+  {
+   "id": "l17",
+   "question": "Métropole : quelle est sa bonne définition ?",
+   "reponses": [
+    {
+     "texte": "Une commune rurale qui concentre surtout les activités agricoles",
+     "correcte": false
+    },
+    {
+     "texte": "Une banlieue résidentielle formée surtout de maisons individuelles",
+     "correcte": false
+    },
+    {
+     "texte": "Une grande ville influente qui concentre activités et richesses",
+     "correcte": true
+    }
+   ],
+   "explication": "Une métropole concentre population, activités et richesses et exerce une influence sur de vastes territoires."
+  },
+  {
+   "id": "l18",
+   "question": "Siège social : de quoi s'agit-il pour une entreprise ?",
+   "reponses": [
+    {
+     "texte": "Son principal point de vente",
+     "correcte": false
+    },
+    {
+     "texte": "Son lieu de décision",
+     "correcte": true
+    },
+    {
+     "texte": "Son entrepôt de marchandises",
+     "correcte": false
+    }
+   ],
+   "explication": "Le siège social est le lieu de décision d'une entreprise."
+  },
+  {
+   "id": "l19",
+   "question": "Lyon, métropole : quel secteur d'activité contribue à son rayonnement européen ?",
+   "reponses": [
+    {
+     "texte": "La chimie et la pharmacie",
+     "correcte": true
+    },
+    {
+     "texte": "La pêche en haute mer",
+     "correcte": false
+    },
+    {
+     "texte": "L'extraction du pétrole",
+     "correcte": false
+    }
+   ],
+   "explication": "La chimie et la pharmacie sont des activités importantes à Lyon."
+  },
+  {
+   "id": "l20",
+   "question": "Lyon, métropole : quelle entreprise liée aux vaccins illustre son activité pharmaceutique ?",
+   "reponses": [
+    {
+     "texte": "Airbus",
+     "correcte": false
+    },
+    {
+     "texte": "Sanofi Pasteur",
+     "correcte": true
+    },
+    {
+     "texte": "Michelin",
+     "correcte": false
+    }
+   ],
+   "explication": "Sanofi Pasteur est une entreprise spécialisée dans les vaccins, implantée dans la région lyonnaise."
+  },
+  {
+   "id": "l21",
+   "question": "Lyon, métropole : quelle organisation internationale de police a son siège dans la ville ?",
+   "reponses": [
+    {
+     "texte": "Interpol",
+     "correcte": true
+    },
+    {
+     "texte": "L'UNESCO",
+     "correcte": false
+    },
+    {
+     "texte": "L'OTAN",
+     "correcte": false
+    }
+   ],
+   "explication": "Interpol, organisation internationale de police, a son siège à Lyon."
+  },
+  {
+   "id": "l22",
+   "question": "Lyon, métropole : quels équipements montrent son importance pour les études supérieures ?",
+   "reponses": [
+    {
+     "texte": "Des zones pavillonnaires et des jardins",
+     "correcte": false
+    },
+    {
+     "texte": "Des hypermarchés et des parkings",
+     "correcte": false
+    },
+    {
+     "texte": "Des universités et des grandes écoles",
+     "correcte": true
+    }
+   ],
+   "explication": "Les universités et les grandes écoles attirent de nombreux étudiants."
+  },
+  {
+   "id": "l23",
+   "question": "Lyon, métropole : quel élément montre sa fonction économique auprès des entreprises ?",
+   "reponses": [
+    {
+     "texte": "Les cabanes de jardin des lotissements",
+     "correcte": false
+    },
+    {
+     "texte": "Les espaces naturels sans activité",
+     "correcte": false
+    },
+    {
+     "texte": "Les services de gestion aux entreprises",
+     "correcte": true
+    }
+   ],
+   "explication": "La gestion et les services aux entreprises sont des fonctions métropolitaines."
+  },
+  {
+   "id": "l24",
+   "question": "Rayonnement de Lyon : jusqu'où son influence régionale s'étend-elle notamment ?",
+   "reponses": [
+    {
+     "texte": "Dans la seule commune de Lyon",
+     "correcte": false
+    },
+    {
+     "texte": "Dans un grand Sud-Est et en Bourgogne",
+     "correcte": true
+    },
+    {
+     "texte": "Dans toute la Bretagne et la Normandie",
+     "correcte": false
+    }
+   ],
+   "explication": "L'influence de Lyon concerne un grand Sud-Est, la Bourgogne et le nord de la région PACA.",
+   "schema": "echelles"
+  },
+  {
+   "id": "l25",
+   "question": "Échelles géographiques : quel ordre va du plus petit espace au plus grand ?",
+   "reponses": [
+    {
+     "texte": "Régionale, locale, européenne, nationale",
+     "correcte": false
+    },
+    {
+     "texte": "Européenne, locale, nationale, régionale",
+     "correcte": false
+    },
+    {
+     "texte": "Locale, régionale, nationale, européenne",
+     "correcte": true
+    }
+   ],
+   "explication": "On passe de l'échelle locale à la région, puis au pays et à l'Europe.",
+   "schema": "echelles"
+  },
+  {
+   "id": "l26",
+   "question": "Liaisons de Lyon : pourquoi ses liaisons aériennes internationales renforcent-elles son rôle ?",
+   "reponses": [
+    {
+     "texte": "Elles permettent de voyager sans toujours passer par Paris",
+     "correcte": true
+    },
+    {
+     "texte": "Elles obligent tous les voyageurs à passer par Paris",
+     "correcte": false
+    },
+    {
+     "texte": "Elles limitent les échanges à la région lyonnaise",
+     "correcte": false
+    }
+   ],
+   "explication": "Des liaisons directes relient Lyon à l'étranger."
+  },
+  {
+   "id": "l27",
+   "question": "Aire urbaine de Lyon : quel aéroport international la dessert ?",
+   "reponses": [
+    {
+     "texte": "Paris-Charles-de-Gaulle",
+     "correcte": false
+    },
+    {
+     "texte": "Lyon-Saint-Exupéry",
+     "correcte": true
+    },
+    {
+     "texte": "Nice-Côte d'Azur",
+     "correcte": false
+    }
+   ],
+   "explication": "L'aéroport Lyon-Saint-Exupéry relie la région à d'autres pays."
+  },
+  {
+   "id": "l28",
+   "question": "Ville-centre de Lyon : quels avantages y trouve-t-on fréquemment ?",
+   "reponses": [
+    {
+     "texte": "De grands terrains peu chers partout",
+     "correcte": false
+    },
+    {
+     "texte": "De nombreux commerces et loisirs à proximité",
+     "correcte": true
+    },
+    {
+     "texte": "Très peu de transports et de services",
+     "correcte": false
+    }
+   ],
+   "explication": "Le centre offre des commerces, des loisirs et des services proches des habitants."
+  },
+  {
+   "id": "l29",
+   "question": "Mobilités à Lyon : quels transports une personne vivant près de son travail au centre peut-elle utiliser pour polluer moins ?",
+   "reponses": [
+    {
+     "texte": "Le vélo ou le tramway",
+     "correcte": true
+    },
+    {
+     "texte": "La voiture seule ou la moto",
+     "correcte": false
+    },
+    {
+     "texte": "Le taxi ou le scooter à essence",
+     "correcte": false
+    }
+   ],
+   "explication": "Le vélo et le tramway sont des modes de déplacement moins polluants que la voiture seule."
+  },
+  {
+   "id": "l30",
+   "question": "Villeurbanne : à quel espace de l'aire urbaine lyonnaise appartient cette commune ?",
+   "reponses": [
+    {
+     "texte": "La ville-centre",
+     "correcte": false
+    },
+    {
+     "texte": "La couronne périurbaine",
+     "correcte": false
+    },
+    {
+     "texte": "La banlieue",
+     "correcte": true
+    }
+   ],
+   "explication": "Villeurbanne est une commune de banlieue, voisine de Lyon.",
+   "schema": "aire"
+  },
+  {
+   "id": "l31",
+   "question": "Villeurbanne : quel type d'habitat caractérise le quartier des Gratte-Ciel ?",
+   "reponses": [
+    {
+     "texte": "Des immeubles avec des commerces en bas",
+     "correcte": true
+    },
+    {
+     "texte": "Des fermes isolées entourées de champs",
+     "correcte": false
+    },
+    {
+     "texte": "Des maisons éloignées de tout commerce",
+     "correcte": false
+    }
+   ],
+   "explication": "Ce quartier réunit des immeubles d'habitation et des commerces au rez-de-chaussée."
+  },
+  {
+   "id": "l32",
+   "question": "Mixité sociale : que signifie cette expression dans un quartier ?",
+   "reponses": [
+    {
+     "texte": "Tous les habitants y ont le même revenu",
+     "correcte": false
+    },
+    {
+     "texte": "Des habitants aux revenus différents y vivent",
+     "correcte": true
+    },
+    {
+     "texte": "Les logements y sont séparés des commerces",
+     "correcte": false
+    }
+   ],
+   "explication": "La mixité sociale désigne la présence de groupes sociaux différents dans un même lieu."
+  },
+  {
+   "id": "l33",
+   "question": "Vaulx-en-Velin : à quel espace de l'aire urbaine lyonnaise appartient cette commune ?",
+   "reponses": [
+    {
+     "texte": "La couronne périurbaine",
+     "correcte": false
+    },
+    {
+     "texte": "La ville-centre",
+     "correcte": false
+    },
+    {
+     "texte": "La banlieue",
+     "correcte": true
+    }
+   ],
+   "explication": "Vaulx-en-Velin fait partie de la banlieue lyonnaise.",
+   "schema": "aire"
+  },
+  {
+   "id": "l34",
+   "question": "Vaulx-en-Velin : quelle action la municipalité a-t-elle lancée en 2004 ?",
+   "reponses": [
+    {
+     "texte": "La suppression des transports collectifs",
+     "correcte": false
+    },
+    {
+     "texte": "La transformation de la ville en champs",
+     "correcte": false
+    },
+    {
+     "texte": "La réhabilitation des logements",
+     "correcte": true
+    }
+   ],
+   "explication": "À partir de 2004, des logements ont été réhabilités et de nouveaux aménagements créés."
+  },
+  {
+   "id": "l35",
+   "question": "Vaulx-en-Velin rénovée : quel groupe de population est venu s'y installer ?",
+   "reponses": [
+    {
+     "texte": "Des classes moyennes",
+     "correcte": true
+    },
+    {
+     "texte": "Uniquement des agriculteurs",
+     "correcte": false
+    },
+    {
+     "texte": "Uniquement des touristes",
+     "correcte": false
+    }
+   ],
+   "explication": "La rénovation a contribué à l'arrivée de ménages des classes moyennes."
+  },
+  {
+   "id": "l36",
+   "question": "Vaulx-en-Velin rénovée : quels atouts ont attiré de nouveaux habitants ?",
+   "reponses": [
+    {
+     "texte": "De vastes terrains agricoles et de nouvelles fermes",
+     "correcte": false
+    },
+    {
+     "texte": "Un nouveau port maritime et des emplois sur les quais",
+     "correcte": false
+    },
+    {
+     "texte": "Des offres immobilières et les transports collectifs",
+     "correcte": true
+    }
+   ],
+   "explication": "Des ventes immobilières intéressantes et une meilleure accessibilité ont attiré des habitants."
+  },
+  {
+   "id": "l37",
+   "question": "Ménages et périurbain lyonnais : pourquoi des familles s'éloignent-elles du centre pour acheter une maison ?",
+   "reponses": [
+    {
+     "texte": "Pour payer plus cher un logement plus petit",
+     "correcte": false
+    },
+    {
+     "texte": "Pour trouver des prix moins élevés et plus d'espace",
+     "correcte": true
+    },
+    {
+     "texte": "Pour supprimer tous leurs trajets quotidiens",
+     "correcte": false
+    }
+   ],
+   "explication": "Le périurbain offre souvent des maisons plus grandes et moins chères qu'au centre."
+  },
+  {
+   "id": "l38",
+   "question": "Vie périurbaine : quel avantage les familles y recherchent-elles souvent ?",
+   "reponses": [
+    {
+     "texte": "La foule du centre-ville",
+     "correcte": false
+    },
+    {
+     "texte": "Des appartements plus petits",
+     "correcte": false
+    },
+    {
+     "texte": "Le calme et un jardin",
+     "correcte": true
+    }
+   ],
+   "explication": "Beaucoup recherchent le calme et un jardin."
+  },
+  {
+   "id": "l39",
+   "question": "Vie périurbaine loin des transports collectifs : quel inconvénient apparaît pour aller travailler à Lyon ?",
+   "reponses": [
+    {
+     "texte": "La dépendance à la voiture et les bouchons",
+     "correcte": true
+    },
+    {
+     "texte": "La disparition de tout trajet quotidien",
+     "correcte": false
+    },
+    {
+     "texte": "La possibilité de tout faire à pied",
+     "correcte": false
+    }
+   ],
+   "explication": "Sans transport collectif, la voiture devient souvent nécessaire, avec des embouteillages."
+  },
+  {
+   "id": "l40",
+   "question": "Quartier de la Presqu'île à Lyon : quel est son rôle particulier ?",
+   "reponses": [
+    {
+     "texte": "L'hypercentre historique",
+     "correcte": true
+    },
+    {
+     "texte": "Le principal aéroport",
+     "correcte": false
+    },
+    {
+     "texte": "La couronne périurbaine",
+     "correcte": false
+    }
+   ],
+   "explication": "La Presqu'île est le cœur historique de Lyon."
+  },
+  {
+   "id": "l41",
+   "question": "Quartier de la Part-Dieu à Lyon : quelles fonctions le caractérisent ?",
+   "reponses": [
+    {
+     "texte": "Agriculture, élevage et forêt",
+     "correcte": false
+    },
+    {
+     "texte": "Affaires, commerces et administration",
+     "correcte": true
+    },
+    {
+     "texte": "Pêche, plages et activités marines",
+     "correcte": false
+    }
+   ],
+   "explication": "La Part-Dieu est un important quartier d'affaires, de commerce et d'administration."
+  },
+  {
+   "id": "l42",
+   "question": "Quartier de la Part-Dieu à Lyon : quel grand équipement de transport s'y trouve ?",
+   "reponses": [
+    {
+     "texte": "Un port maritime",
+     "correcte": false
+    },
+    {
+     "texte": "L'aéroport Saint-Exupéry",
+     "correcte": false
+    },
+    {
+     "texte": "Une grande gare TGV",
+     "correcte": true
+    }
+   ],
+   "explication": "La gare TGV de la Part-Dieu facilite les déplacements."
+  },
+  {
+   "id": "l43",
+   "question": "Quartier de Gerland à Lyon : comment le décrit-on pour ses activités ?",
+   "reponses": [
+    {
+     "texte": "Un technopôle industriel et tertiaire",
+     "correcte": true
+    },
+    {
+     "texte": "Un espace uniquement agricole",
+     "correcte": false
+    },
+    {
+     "texte": "Un centre historique sans entreprises",
+     "correcte": false
+    }
+   ],
+   "explication": "Gerland accueille des activités industrielles, scientifiques et de services."
+  },
+  {
+   "id": "l44",
+   "question": "Technopôle : quelles activités rassemble-t-il souvent ?",
+   "reponses": [
+    {
+     "texte": "Des exploitations agricoles isolées",
+     "correcte": false
+    },
+    {
+     "texte": "Des logements sans emplois proches",
+     "correcte": false
+    },
+    {
+     "texte": "Des entreprises innovantes et de la recherche",
+     "correcte": true
+    }
+   ],
+   "explication": "Un technopôle favorise les liens entre entreprises innovantes et recherche."
+  },
+  {
+   "id": "l45",
+   "question": "Quartier de la Confluence : quelles activités l'occupaient fortement avant sa rénovation ?",
+   "reponses": [
+    {
+     "texte": "Le tourisme de montagne et le ski",
+     "correcte": false
+    },
+    {
+     "texte": "L'industrie et les activités portuaires",
+     "correcte": true
+    },
+    {
+     "texte": "La grande agriculture et la forêt",
+     "correcte": false
+    }
+   ],
+   "explication": "La Confluence était un ancien espace industriel et portuaire."
+  },
+  {
+   "id": "l46",
+   "question": "Rénovation de la Confluence : par quoi les anciennes activités sont-elles en partie remplacées ?",
+   "reponses": [
+    {
+     "texte": "Des champs, des forêts, des fermes et des élevages",
+     "correcte": false
+    },
+    {
+     "texte": "Des logements, des bureaux, des commerces et des loisirs",
+     "correcte": true
+    },
+    {
+     "texte": "Des mines, des raffineries et de grandes industries lourdes",
+     "correcte": false
+    }
+   ],
+   "explication": "Le quartier est transformé en un espace moderne aux fonctions variées."
+  },
+  {
+   "id": "l47",
+   "question": "Ville-centre de Lyon : pourquoi la présence de plusieurs quartiers dynamiques est-elle un atout ?",
+   "reponses": [
+    {
+     "texte": "Un seul quartier peut ainsi garder toutes les activités",
+     "correcte": false
+    },
+    {
+     "texte": "Les habitants n'ont ainsi plus aucun besoin de se déplacer",
+     "correcte": false
+    },
+    {
+     "texte": "Plusieurs pôles contribuent à l'activité de la métropole",
+     "correcte": true
+    }
+   ],
+   "explication": "La Presqu'île, la Part-Dieu, Gerland et la Confluence participent au dynamisme lyonnais."
+  },
+  {
+   "id": "l48",
+   "question": "Transports doux : quel ensemble en donne des exemples ?",
+   "reponses": [
+    {
+     "texte": "La marche, le vélo et le tramway",
+     "correcte": true
+    },
+    {
+     "texte": "La voiture, la moto et le camion",
+     "correcte": false
+    },
+    {
+     "texte": "L'avion, le taxi et le camion",
+     "correcte": false
+    }
+   ],
+   "explication": "La marche, le vélo et le tramway sont des exemples de transports doux ou moins polluants."
+  },
+  {
+   "id": "l49",
+   "question": "Pont Raymond-Barre à Lyon : à quels usages est-il réservé ?",
+   "reponses": [
+    {
+     "texte": "Les voitures et les camions",
+     "correcte": false
+    },
+    {
+     "texte": "Les trains à grande vitesse seulement",
+     "correcte": false
+    },
+    {
+     "texte": "La marche, le vélo et le tramway",
+     "correcte": true
+    }
+   ],
+   "explication": "Ouvert en 2014, ce pont est destiné aux modes de déplacement doux."
+  },
+  {
+   "id": "l50",
+   "question": "Pont Raymond-Barre à Lyon : quel quartier relie-t-il à celui de la Confluence ?",
+   "reponses": [
+    {
+     "texte": "Gerland",
+     "correcte": true
+    },
+    {
+     "texte": "La Part-Dieu",
+     "correcte": false
+    },
+    {
+     "texte": "La Presqu'île",
+     "correcte": false
+    }
+   ],
+   "explication": "Le pont relie le quartier du musée des Confluences à Gerland."
+  }
+ ]
+}

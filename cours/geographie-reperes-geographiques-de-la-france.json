@@ -1,0 +1,963 @@
+{
+ "id": "geographie-reperes-geographiques-de-la-france",
+ "matiere": "Géographie",
+ "cours": "Repères géographiques de la France",
+ "schemas": {
+  "climats": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 175\" width=\"320\" height=\"175\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d2433\">Trois climats à reconnaître</text><rect x=\"12\" y=\"32\" width=\"296\" height=\"40\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#263b80\"/><text x=\"160\" y=\"49\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Océanique</text><text x=\"160\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">surtout à l'ouest</text><rect x=\"12\" y=\"78\" width=\"296\" height=\"40\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#263b80\"/><text x=\"160\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Semi-continental</text><text x=\"160\" y=\"111\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">notamment au nord-est</text><rect x=\"12\" y=\"124\" width=\"296\" height=\"40\" rx=\"8\" fill=\"#ffedd5\" stroke=\"#263b80\"/><text x=\"160\" y=\"141\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">Méditerranéen</text><text x=\"160\" y=\"157\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d2433\">sur la côte du sud</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "r01",
+   "question": "Régions de France : quelle est la capitale de la région Hauts-de-France ?",
+   "reponses": [
+    {
+     "texte": "Amiens",
+     "correcte": false
+    },
+    {
+     "texte": "Rouen",
+     "correcte": false
+    },
+    {
+     "texte": "Lille",
+     "correcte": true
+    }
+   ],
+   "explication": "Lille est la capitale des Hauts-de-France."
+  },
+  {
+   "id": "r02",
+   "question": "Régions de France : quelle est la capitale de la région Normandie ?",
+   "reponses": [
+    {
+     "texte": "Rouen",
+     "correcte": true
+    },
+    {
+     "texte": "Caen",
+     "correcte": false
+    },
+    {
+     "texte": "Le Havre",
+     "correcte": false
+    }
+   ],
+   "explication": "Rouen est la capitale de la Normandie."
+  },
+  {
+   "id": "r03",
+   "question": "Régions de France : quelle est la capitale de la région Île-de-France ?",
+   "reponses": [
+    {
+     "texte": "Versailles",
+     "correcte": false
+    },
+    {
+     "texte": "Paris",
+     "correcte": true
+    },
+    {
+     "texte": "Saint-Denis",
+     "correcte": false
+    }
+   ],
+   "explication": "Paris est la capitale de l'Île-de-France, et aussi celle de la France."
+  },
+  {
+   "id": "r04",
+   "question": "Régions de France : quelle est la capitale de la région Grand Est ?",
+   "reponses": [
+    {
+     "texte": "Metz",
+     "correcte": false
+    },
+    {
+     "texte": "Strasbourg",
+     "correcte": true
+    },
+    {
+     "texte": "Reims",
+     "correcte": false
+    }
+   ],
+   "explication": "Strasbourg est la capitale du Grand Est."
+  },
+  {
+   "id": "r05",
+   "question": "Régions de France : quelle est la capitale de la région Bretagne ?",
+   "reponses": [
+    {
+     "texte": "Brest",
+     "correcte": false
+    },
+    {
+     "texte": "Rennes",
+     "correcte": true
+    },
+    {
+     "texte": "Nantes",
+     "correcte": false
+    }
+   ],
+   "explication": "Rennes est la capitale de la Bretagne."
+  },
+  {
+   "id": "r06",
+   "question": "Régions de France : quelle est la capitale de la région Pays de la Loire ?",
+   "reponses": [
+    {
+     "texte": "Angers",
+     "correcte": false
+    },
+    {
+     "texte": "Le Mans",
+     "correcte": false
+    },
+    {
+     "texte": "Nantes",
+     "correcte": true
+    }
+   ],
+   "explication": "Nantes est la capitale des Pays de la Loire."
+  },
+  {
+   "id": "r07",
+   "question": "Régions de France : quelle est la capitale de la région Centre-Val de Loire ?",
+   "reponses": [
+    {
+     "texte": "Tours",
+     "correcte": false
+    },
+    {
+     "texte": "Orléans",
+     "correcte": true
+    },
+    {
+     "texte": "Bourges",
+     "correcte": false
+    }
+   ],
+   "explication": "Orléans est la capitale du Centre-Val de Loire."
+  },
+  {
+   "id": "r08",
+   "question": "Régions de France : quelle est la capitale de la région Bourgogne-Franche-Comté ?",
+   "reponses": [
+    {
+     "texte": "Dijon",
+     "correcte": true
+    },
+    {
+     "texte": "Besançon",
+     "correcte": false
+    },
+    {
+     "texte": "Auxerre",
+     "correcte": false
+    }
+   ],
+   "explication": "Dijon est la capitale de la Bourgogne-Franche-Comté."
+  },
+  {
+   "id": "r09",
+   "question": "Régions de France : quelle est la capitale de la région Nouvelle-Aquitaine ?",
+   "reponses": [
+    {
+     "texte": "Bordeaux",
+     "correcte": true
+    },
+    {
+     "texte": "Limoges",
+     "correcte": false
+    },
+    {
+     "texte": "Poitiers",
+     "correcte": false
+    }
+   ],
+   "explication": "Bordeaux est la capitale de la Nouvelle-Aquitaine. La Gironde est le département où se trouve cette ville."
+  },
+  {
+   "id": "r10",
+   "question": "Régions de France : quelle est la capitale de la région Auvergne-Rhône-Alpes ?",
+   "reponses": [
+    {
+     "texte": "Grenoble",
+     "correcte": false
+    },
+    {
+     "texte": "Clermont-Ferrand",
+     "correcte": false
+    },
+    {
+     "texte": "Lyon",
+     "correcte": true
+    }
+   ],
+   "explication": "Lyon est la capitale d'Auvergne-Rhône-Alpes."
+  },
+  {
+   "id": "r11",
+   "question": "Régions de France : quelle est la capitale de la région Occitanie ?",
+   "reponses": [
+    {
+     "texte": "Montpellier",
+     "correcte": false
+    },
+    {
+     "texte": "Toulouse",
+     "correcte": true
+    },
+    {
+     "texte": "Perpignan",
+     "correcte": false
+    }
+   ],
+   "explication": "Toulouse est la capitale de l'Occitanie."
+  },
+  {
+   "id": "r12",
+   "question": "Régions de France : quelle est la capitale de la région Provence-Alpes-Côte d'Azur ?",
+   "reponses": [
+    {
+     "texte": "Marseille",
+     "correcte": true
+    },
+    {
+     "texte": "Nice",
+     "correcte": false
+    },
+    {
+     "texte": "Toulon",
+     "correcte": false
+    }
+   ],
+   "explication": "Marseille est la capitale de Provence-Alpes-Côte d'Azur."
+  },
+  {
+   "id": "r13",
+   "question": "Régions de France : quelle est la capitale de la Corse ?",
+   "reponses": [
+    {
+     "texte": "Bastia",
+     "correcte": false
+    },
+    {
+     "texte": "Ajaccio",
+     "correcte": true
+    },
+    {
+     "texte": "Calvi",
+     "correcte": false
+    }
+   ],
+   "explication": "Ajaccio est la capitale de la Corse."
+  },
+  {
+   "id": "r14",
+   "question": "Localiser une région : laquelle se trouve à l'extrême nord de la France métropolitaine ?",
+   "reponses": [
+    {
+     "texte": "Normandie",
+     "correcte": false
+    },
+    {
+     "texte": "Hauts-de-France",
+     "correcte": true
+    },
+    {
+     "texte": "Grand Est",
+     "correcte": false
+    }
+   ],
+   "explication": "Les Hauts-de-France sont la région la plus au nord."
+  },
+  {
+   "id": "r15",
+   "question": "Localiser une région : laquelle forme la pointe ouest de la France métropolitaine ?",
+   "reponses": [
+    {
+     "texte": "Bretagne",
+     "correcte": true
+    },
+    {
+     "texte": "Normandie",
+     "correcte": false
+    },
+    {
+     "texte": "Pays de la Loire",
+     "correcte": false
+    }
+   ],
+   "explication": "La Bretagne avance dans la mer à l'ouest du pays."
+  },
+  {
+   "id": "r16",
+   "question": "Localiser une région : laquelle touche à la fois la Belgique, le Luxembourg, l'Allemagne et la Suisse ?",
+   "reponses": [
+    {
+     "texte": "Hauts-de-France",
+     "correcte": false
+    },
+    {
+     "texte": "Bourgogne-Franche-Comté",
+     "correcte": false
+    },
+    {
+     "texte": "Grand Est",
+     "correcte": true
+    }
+   ],
+   "explication": "Le Grand Est a des frontières avec ces quatre pays."
+  },
+  {
+   "id": "r17",
+   "question": "Localiser une région : laquelle entoure la ville de Paris ?",
+   "reponses": [
+    {
+     "texte": "Île-de-France",
+     "correcte": true
+    },
+    {
+     "texte": "Centre-Val de Loire",
+     "correcte": false
+    },
+    {
+     "texte": "Hauts-de-France",
+     "correcte": false
+    }
+   ],
+   "explication": "Paris se trouve au cœur de l'Île-de-France."
+  },
+  {
+   "id": "r18",
+   "question": "Localiser une région : laquelle occupe une grande partie du sud-ouest, le long de l'océan Atlantique ?",
+   "reponses": [
+    {
+     "texte": "Occitanie",
+     "correcte": false
+    },
+    {
+     "texte": "Nouvelle-Aquitaine",
+     "correcte": true
+    },
+    {
+     "texte": "Pays de la Loire",
+     "correcte": false
+    }
+   ],
+   "explication": "La Nouvelle-Aquitaine borde l'Atlantique dans le sud-ouest."
+  },
+  {
+   "id": "r19",
+   "question": "Localiser une région : laquelle se trouve à l'extrême sud-est du continent, près de l'Italie, au bord de la Méditerranée ?",
+   "reponses": [
+    {
+     "texte": "Provence-Alpes-Côte d'Azur",
+     "correcte": true
+    },
+    {
+     "texte": "Auvergne-Rhône-Alpes",
+     "correcte": false
+    },
+    {
+     "texte": "Bourgogne-Franche-Comté",
+     "correcte": false
+    }
+   ],
+   "explication": "Provence-Alpes-Côte d'Azur touche l'Italie et la Méditerranée."
+  },
+  {
+   "id": "r20",
+   "question": "Grands fleuves français : lequel traverse Paris ?",
+   "reponses": [
+    {
+     "texte": "La Loire",
+     "correcte": false
+    },
+    {
+     "texte": "La Seine",
+     "correcte": true
+    },
+    {
+     "texte": "Le Rhône",
+     "correcte": false
+    }
+   ],
+   "explication": "La Seine traverse Paris."
+  },
+  {
+   "id": "r21",
+   "question": "Grands fleuves français : dans quelle mer la Seine se jette-t-elle ?",
+   "reponses": [
+    {
+     "texte": "La Manche",
+     "correcte": true
+    },
+    {
+     "texte": "La mer du Nord",
+     "correcte": false
+    },
+    {
+     "texte": "La mer Méditerranée",
+     "correcte": false
+    }
+   ],
+   "explication": "La Seine se jette dans la Manche."
+  },
+  {
+   "id": "r22",
+   "question": "Grands fleuves français : lequel prend sa source dans le Massif central et rejoint l'Atlantique près de Nantes ?",
+   "reponses": [
+    {
+     "texte": "La Garonne",
+     "correcte": false
+    },
+    {
+     "texte": "La Seine",
+     "correcte": false
+    },
+    {
+     "texte": "La Loire",
+     "correcte": true
+    }
+   ],
+   "explication": "La Loire part du Massif central et rejoint l'océan Atlantique."
+  },
+  {
+   "id": "r23",
+   "question": "Grands fleuves français : lequel passe à Toulouse puis à Bordeaux ?",
+   "reponses": [
+    {
+     "texte": "La Garonne",
+     "correcte": true
+    },
+    {
+     "texte": "La Loire",
+     "correcte": false
+    },
+    {
+     "texte": "Le Rhône",
+     "correcte": false
+    }
+   ],
+   "explication": "La Garonne traverse Toulouse et Bordeaux."
+  },
+  {
+   "id": "r24",
+   "question": "Grands fleuves français : dans quelle chaîne de montagnes la Garonne prend-elle sa source ?",
+   "reponses": [
+    {
+     "texte": "Les Alpes",
+     "correcte": false
+    },
+    {
+     "texte": "Les Pyrénées",
+     "correcte": true
+    },
+    {
+     "texte": "Le Jura",
+     "correcte": false
+    }
+   ],
+   "explication": "La Garonne prend sa source dans les Pyrénées."
+  },
+  {
+   "id": "r25",
+   "question": "Grands fleuves français : lequel passe par Lyon puis coule vers le sud ?",
+   "reponses": [
+    {
+     "texte": "Le Rhin",
+     "correcte": false
+    },
+    {
+     "texte": "La Loire",
+     "correcte": false
+    },
+    {
+     "texte": "Le Rhône",
+     "correcte": true
+    }
+   ],
+   "explication": "Le Rhône traverse Lyon puis se dirige vers la Méditerranée."
+  },
+  {
+   "id": "r26",
+   "question": "Grands fleuves français : où le Rhône se jette-t-il ?",
+   "reponses": [
+    {
+     "texte": "Dans la mer Méditerranée",
+     "correcte": true
+    },
+    {
+     "texte": "Dans l'océan Atlantique",
+     "correcte": false
+    },
+    {
+     "texte": "Dans la Manche",
+     "correcte": false
+    }
+   ],
+   "explication": "Le Rhône se jette dans la mer Méditerranée."
+  },
+  {
+   "id": "r27",
+   "question": "Grands fleuves français : lequel marque une partie de la frontière entre la France et l'Allemagne ?",
+   "reponses": [
+    {
+     "texte": "Le Rhin",
+     "correcte": true
+    },
+    {
+     "texte": "Le Rhône",
+     "correcte": false
+    },
+    {
+     "texte": "La Seine",
+     "correcte": false
+    }
+   ],
+   "explication": "Le Rhin sépare en partie la France et l'Allemagne."
+  },
+  {
+   "id": "r28",
+   "question": "Mers autour de la France : quelle mer sépare la France du sud de l'Angleterre ?",
+   "reponses": [
+    {
+     "texte": "La mer Méditerranée",
+     "correcte": false
+    },
+    {
+     "texte": "La Manche",
+     "correcte": true
+    },
+    {
+     "texte": "La mer Baltique",
+     "correcte": false
+    }
+   ],
+   "explication": "La Manche se trouve entre la France et l'Angleterre."
+  },
+  {
+   "id": "r29",
+   "question": "Mers autour de la France : quelle étendue d'eau borde la côte ouest du pays ?",
+   "reponses": [
+    {
+     "texte": "La mer Méditerranée",
+     "correcte": false
+    },
+    {
+     "texte": "L'océan Atlantique",
+     "correcte": true
+    },
+    {
+     "texte": "La mer du Nord",
+     "correcte": false
+    }
+   ],
+   "explication": "L'océan Atlantique borde la façade ouest de la France."
+  },
+  {
+   "id": "r30",
+   "question": "Mers autour de la France : quelle mer borde le sud du pays ?",
+   "reponses": [
+    {
+     "texte": "La mer Méditerranée",
+     "correcte": true
+    },
+    {
+     "texte": "La Manche",
+     "correcte": false
+    },
+    {
+     "texte": "La mer du Nord",
+     "correcte": false
+    }
+   ],
+   "explication": "La mer Méditerranée borde le sud de la France."
+  },
+  {
+   "id": "r31",
+   "question": "Mers autour de la France : quelle mer baigne la côte près de Dunkerque, tout au nord ?",
+   "reponses": [
+    {
+     "texte": "La mer Méditerranée",
+     "correcte": false
+    },
+    {
+     "texte": "La mer du Nord",
+     "correcte": true
+    },
+    {
+     "texte": "La mer Baltique",
+     "correcte": false
+    }
+   ],
+   "explication": "La mer du Nord borde l'extrémité nord du littoral français."
+  },
+  {
+   "id": "r32",
+   "question": "Pays voisins de la France : lequel se trouve de l'autre côté des Pyrénées ?",
+   "reponses": [
+    {
+     "texte": "L'Italie",
+     "correcte": false
+    },
+    {
+     "texte": "La Suisse",
+     "correcte": false
+    },
+    {
+     "texte": "L'Espagne",
+     "correcte": true
+    }
+   ],
+   "explication": "Les Pyrénées séparent la France et l'Espagne."
+  },
+  {
+   "id": "r33",
+   "question": "Pays voisins de la France : lequel se trouve au nord-ouest, de l'autre côté de la Manche ?",
+   "reponses": [
+    {
+     "texte": "La Belgique",
+     "correcte": false
+    },
+    {
+     "texte": "Les Pays-Bas",
+     "correcte": false
+    },
+    {
+     "texte": "Le Royaume-Uni",
+     "correcte": true
+    }
+   ],
+   "explication": "Le Royaume-Uni est séparé de la France par la Manche."
+  },
+  {
+   "id": "r34",
+   "question": "Pays voisins de la France : lequel est frontalier des Hauts-de-France ?",
+   "reponses": [
+    {
+     "texte": "La Suisse",
+     "correcte": false
+    },
+    {
+     "texte": "La Belgique",
+     "correcte": true
+    },
+    {
+     "texte": "L'Italie",
+     "correcte": false
+    }
+   ],
+   "explication": "La Belgique est voisine des Hauts-de-France."
+  },
+  {
+   "id": "r35",
+   "question": "Pays voisins de la France : quel petit pays se situe entre la Belgique, l'Allemagne et la France ?",
+   "reponses": [
+    {
+     "texte": "La Suisse",
+     "correcte": false
+    },
+    {
+     "texte": "Les Pays-Bas",
+     "correcte": false
+    },
+    {
+     "texte": "Le Luxembourg",
+     "correcte": true
+    }
+   ],
+   "explication": "Le Luxembourg touche ces trois pays."
+  },
+  {
+   "id": "r36",
+   "question": "Pays voisins de la France : lequel touche à la fois la Provence-Alpes-Côte d'Azur et la région Auvergne-Rhône-Alpes, par les Alpes ?",
+   "reponses": [
+    {
+     "texte": "L'Italie",
+     "correcte": true
+    },
+    {
+     "texte": "L'Espagne",
+     "correcte": false
+    },
+    {
+     "texte": "L'Allemagne",
+     "correcte": false
+    }
+   ],
+   "explication": "L'Italie partage avec la France une frontière dans les Alpes."
+  },
+  {
+   "id": "r37",
+   "question": "Pays voisins de la France : lequel a une frontière avec la France près du Jura et du lac Léman ?",
+   "reponses": [
+    {
+     "texte": "La Belgique",
+     "correcte": false
+    },
+    {
+     "texte": "La Suisse",
+     "correcte": true
+    },
+    {
+     "texte": "Le Luxembourg",
+     "correcte": false
+    }
+   ],
+   "explication": "Le Jura et le lac Léman sont à la frontière franco-suisse."
+  },
+  {
+   "id": "r38",
+   "question": "Reliefs français : quel massif montagneux se trouve au centre-sud du pays, à l'ouest du Rhône ?",
+   "reponses": [
+    {
+     "texte": "Le Jura",
+     "correcte": false
+    },
+    {
+     "texte": "Les Vosges",
+     "correcte": false
+    },
+    {
+     "texte": "Le Massif central",
+     "correcte": true
+    }
+   ],
+   "explication": "Le Massif central s'étend à l'ouest de la vallée du Rhône."
+  },
+  {
+   "id": "r39",
+   "question": "Reliefs français : quelle chaîne de montagnes forme la frontière avec l'Espagne ?",
+   "reponses": [
+    {
+     "texte": "Les Alpes",
+     "correcte": false
+    },
+    {
+     "texte": "Les Vosges",
+     "correcte": false
+    },
+    {
+     "texte": "Les Pyrénées",
+     "correcte": true
+    }
+   ],
+   "explication": "Les Pyrénées s'étendent entre la France et l'Espagne."
+  },
+  {
+   "id": "r40",
+   "question": "Reliefs français : quelles montagnes se trouvent au sud-est, à la frontière avec l'Italie ?",
+   "reponses": [
+    {
+     "texte": "Les Pyrénées",
+     "correcte": false
+    },
+    {
+     "texte": "Les Alpes",
+     "correcte": true
+    },
+    {
+     "texte": "Les Vosges",
+     "correcte": false
+    }
+   ],
+   "explication": "Les Alpes occupent le sud-est de la France."
+  },
+  {
+   "id": "r41",
+   "question": "Reliefs français : quel massif se trouve dans le nord-est, à l'ouest de la plaine du Rhin ?",
+   "reponses": [
+    {
+     "texte": "Les Vosges",
+     "correcte": true
+    },
+    {
+     "texte": "Le Jura",
+     "correcte": false
+    },
+    {
+     "texte": "Le Massif central",
+     "correcte": false
+    }
+   ],
+   "explication": "Les Vosges dominent la plaine du Rhin à l'ouest."
+  },
+  {
+   "id": "r42",
+   "question": "Reliefs français : quel massif, au nord des Alpes, longe la frontière avec la Suisse ?",
+   "reponses": [
+    {
+     "texte": "Le Jura",
+     "correcte": true
+    },
+    {
+     "texte": "Les Vosges",
+     "correcte": false
+    },
+    {
+     "texte": "Les Pyrénées",
+     "correcte": false
+    }
+   ],
+   "explication": "Le Jura se trouve à la frontière entre la France et la Suisse."
+  },
+  {
+   "id": "r43",
+   "question": "Reliefs français : comment appelle-t-on le vaste ensemble de terres basses autour de Paris ?",
+   "reponses": [
+    {
+     "texte": "Le Bassin aquitain",
+     "correcte": false
+    },
+    {
+     "texte": "Le Massif central",
+     "correcte": false
+    },
+    {
+     "texte": "Le Bassin parisien",
+     "correcte": true
+    }
+   ],
+   "explication": "Le Bassin parisien entoure la région de Paris."
+  },
+  {
+   "id": "r44",
+   "question": "Reliefs français : comment appelle-t-on le grand ensemble de terres basses du sud-ouest ?",
+   "reponses": [
+    {
+     "texte": "Le Bassin parisien",
+     "correcte": false
+    },
+    {
+     "texte": "Le Massif corse",
+     "correcte": false
+    },
+    {
+     "texte": "Le Bassin aquitain",
+     "correcte": true
+    }
+   ],
+   "explication": "Le Bassin aquitain se trouve dans le sud-ouest."
+  },
+  {
+   "id": "r45",
+   "question": "Reliefs français : quel est le nom du relief montagneux situé sur l'île de Corse ?",
+   "reponses": [
+    {
+     "texte": "Le Massif central",
+     "correcte": false
+    },
+    {
+     "texte": "Le massif des Vosges",
+     "correcte": false
+    },
+    {
+     "texte": "Le massif corse",
+     "correcte": true
+    }
+   ],
+   "explication": "La Corse possède son propre massif montagneux."
+  },
+  {
+   "id": "r46",
+   "question": "Climats en France : quel climat domine à l'ouest du pays, près de l'Atlantique ?",
+   "reponses": [
+    {
+     "texte": "Le climat méditerranéen",
+     "correcte": false
+    },
+    {
+     "texte": "Le climat semi-continental",
+     "correcte": false
+    },
+    {
+     "texte": "Le climat océanique",
+     "correcte": true
+    }
+   ],
+   "explication": "Le climat océanique domine l'ouest de la France.",
+   "schema": "climats"
+  },
+  {
+   "id": "r47",
+   "question": "Climats en France : quel climat domine le long de la côte du sud, près de la Méditerranée ?",
+   "reponses": [
+    {
+     "texte": "Le climat océanique",
+     "correcte": false
+    },
+    {
+     "texte": "Le climat méditerranéen",
+     "correcte": true
+    },
+    {
+     "texte": "Le climat semi-continental",
+     "correcte": false
+    }
+   ],
+   "explication": "Le climat méditerranéen domine le littoral du sud.",
+   "schema": "climats"
+  },
+  {
+   "id": "r48",
+   "question": "Climats en France : quel climat domine dans le nord-est, près de Strasbourg ?",
+   "reponses": [
+    {
+     "texte": "Le climat semi-continental",
+     "correcte": true
+    },
+    {
+     "texte": "Le climat méditerranéen",
+     "correcte": false
+    },
+    {
+     "texte": "Le climat océanique",
+     "correcte": false
+    }
+   ],
+   "explication": "Le climat semi-continental domine dans le nord-est.",
+   "schema": "climats"
+  },
+  {
+   "id": "r49",
+   "question": "Localiser une région : laquelle se trouve entre la Bretagne et les Hauts-de-France, au bord de la Manche ?",
+   "reponses": [
+    {
+     "texte": "Pays de la Loire",
+     "correcte": false
+    },
+    {
+     "texte": "Île-de-France",
+     "correcte": false
+    },
+    {
+     "texte": "Normandie",
+     "correcte": true
+    }
+   ],
+   "explication": "La Normandie borde la Manche entre ces deux régions."
+  },
+  {
+   "id": "r50",
+   "question": "Localiser une région : laquelle s'étend au sud, de la frontière espagnole jusqu'à la vallée du Rhône ?",
+   "reponses": [
+    {
+     "texte": "Occitanie",
+     "correcte": true
+    },
+    {
+     "texte": "Auvergne-Rhône-Alpes",
+     "correcte": false
+    },
+    {
+     "texte": "Provence-Alpes-Côte d'Azur",
+     "correcte": false
+    }
+   ],
+   "explication": "L'Occitanie va des Pyrénées jusqu'au Rhône."
+  }
+ ]
+}
