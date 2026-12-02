@@ -1,0 +1,979 @@
+{
+  "id": "la-gravitation-—-qcm-1",
+  "matiere": "Physique-Chimie",
+  "cours": "La gravitation — QCM 1",
+  "schemas": {
+    "gravitation_vecteurs": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"250\" viewBox=\"0 0 640 250\"><rect width=\"640\" height=\"250\" fill=\"#fff\"/><circle cx=\"150\" cy=\"125\" r=\"58\" fill=\"#e7f0ff\" stroke=\"#2864b0\" stroke-width=\"3\"/><circle cx=\"490\" cy=\"125\" r=\"38\" fill=\"#ffe8b5\" stroke=\"#b87512\" stroke-width=\"3\"/><text x=\"150\" y=\"130\" font-size=\"24\" text-anchor=\"middle\" fill=\"#18375e\">A</text><text x=\"490\" y=\"130\" font-size=\"24\" text-anchor=\"middle\" fill=\"#704600\">B</text><line x1=\"150\" y1=\"125\" x2=\"420\" y2=\"125\" stroke=\"#777\" stroke-dasharray=\"7 6\" stroke-width=\"2\"/><line x1=\"150\" y1=\"125\" x2=\"260\" y2=\"125\" stroke=\"#2864b0\" stroke-width=\"5\"/><polygon points=\"260,125 241,114 241,136\" fill=\"#2864b0\"/><line x1=\"490\" y1=\"125\" x2=\"380\" y2=\"125\" stroke=\"#b87512\" stroke-width=\"5\"/><polygon points=\"380,125 399,114 399,136\" fill=\"#b87512\"/><text x=\"320\" y=\"96\" font-size=\"18\" text-anchor=\"middle\" fill=\"#333\">Ligne des centres</text><text x=\"205\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2864b0\">F de B sur A</text><text x=\"435\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" fill=\"#b87512\">F de A sur B</text></svg>",
+    "poids_terre": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"300\" viewBox=\"0 0 420 300\"><rect width=\"420\" height=\"300\" fill=\"#fff\"/><circle cx=\"210\" cy=\"255\" r=\"150\" fill=\"#d9edff\" stroke=\"#3276b4\" stroke-width=\"3\"/><text x=\"210\" y=\"270\" text-anchor=\"middle\" font-size=\"25\" fill=\"#24537b\">Terre</text><rect x=\"190\" y=\"35\" width=\"40\" height=\"38\" rx=\"5\" fill=\"#f3d9a8\" stroke=\"#9d6b22\" stroke-width=\"2\"/><text x=\"210\" y=\"26\" text-anchor=\"middle\" font-size=\"18\" fill=\"#333\">Objet</text><line x1=\"210\" y1=\"74\" x2=\"210\" y2=\"145\" stroke=\"#c83232\" stroke-width=\"6\"/><polygon points=\"210,145 196,124 224,124\" fill=\"#c83232\"/><text x=\"238\" y=\"116\" font-size=\"22\" fill=\"#a32626\">P</text><text x=\"210\" y=\"298\" text-anchor=\"middle\" font-size=\"14\" fill=\"#333\">Vecteur poids dirigé vers le centre terrestre</text></svg>",
+    "parallaxe": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"300\" viewBox=\"0 0 640 300\"><rect width=\"640\" height=\"300\" fill=\"#fff\"/><circle cx=\"145\" cy=\"150\" r=\"95\" fill=\"none\" stroke=\"#7ca6d8\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"150\" r=\"27\" fill=\"#f4c542\" stroke=\"#c58e12\" stroke-width=\"2\"/><text x=\"145\" y=\"155\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5a4300\">Soleil</text><circle cx=\"80\" cy=\"82\" r=\"9\" fill=\"#2864b0\"/><circle cx=\"210\" cy=\"218\" r=\"9\" fill=\"#2864b0\"/><text x=\"62\" y=\"70\" font-size=\"16\" fill=\"#24537b\">Terre A</text><text x=\"215\" y=\"239\" font-size=\"16\" fill=\"#24537b\">Terre B</text><circle cx=\"540\" cy=\"150\" r=\"10\" fill=\"#555\"/><text x=\"540\" y=\"175\" text-anchor=\"middle\" font-size=\"17\" fill=\"#333\">Étoile proche</text><line x1=\"80\" y1=\"82\" x2=\"540\" y2=\"150\" stroke=\"#777\" stroke-dasharray=\"7 6\" stroke-width=\"2\"/><line x1=\"210\" y1=\"218\" x2=\"540\" y2=\"150\" stroke=\"#777\" stroke-dasharray=\"7 6\" stroke-width=\"2\"/><text x=\"355\" y=\"106\" font-size=\"19\" fill=\"#333\">Angle apparent</text><text x=\"320\" y=\"282\" text-anchor=\"middle\" font-size=\"16\" fill=\"#333\">Deux positions d’observation : direction apparente différente</text></svg>",
+    "orbite_planete": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"300\" viewBox=\"0 0 600 300\"><rect width=\"600\" height=\"300\" fill=\"#fff\"/><ellipse cx=\"300\" cy=\"150\" rx=\"230\" ry=\"105\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"150\" r=\"28\" fill=\"#f4c542\" stroke=\"#c58e12\" stroke-width=\"2\"/><text x=\"190\" y=\"155\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5a4300\">Soleil</text><circle cx=\"75\" cy=\"150\" r=\"11\" fill=\"#2864b0\"/><circle cx=\"525\" cy=\"150\" r=\"11\" fill=\"#2864b0\"/><text x=\"75\" y=\"127\" text-anchor=\"middle\" font-size=\"17\" fill=\"#24537b\">Plus proche</text><text x=\"525\" y=\"127\" text-anchor=\"middle\" font-size=\"17\" fill=\"#24537b\">Plus éloignée</text><text x=\"300\" y=\"285\" text-anchor=\"middle\" font-size=\"18\" fill=\"#333\">Dans le cours : vitesse plus élevée près du Soleil</text></svg>",
+    "annee_lumiere": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"210\" viewBox=\"0 0 600 210\"><rect width=\"600\" height=\"210\" fill=\"#fff\"/><circle cx=\"70\" cy=\"105\" r=\"28\" fill=\"#f4c542\" stroke=\"#c58e12\" stroke-width=\"2\"/><text x=\"70\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" fill=\"#5a4300\">Source</text><line x1=\"110\" y1=\"105\" x2=\"500\" y2=\"105\" stroke=\"#2864b0\" stroke-width=\"5\"/><polygon points=\"500,105 480,93 480,117\" fill=\"#2864b0\"/><text x=\"300\" y=\"80\" text-anchor=\"middle\" font-size=\"20\" fill=\"#24537b\">Lumière dans le vide</text><text x=\"300\" y=\"145\" text-anchor=\"middle\" font-size=\"18\" fill=\"#333\">300 000 km/s pendant une année</text><text x=\"300\" y=\"180\" text-anchor=\"middle\" font-size=\"20\" fill=\"#333\">Distance parcourue = 1 année-lumière</text></svg>"
+  },
+  "questions": [
+    {
+      "id": "la gravitation — qcm 1-01",
+      "question": "Quelle écriture scientifique correspond à 5 950 000 000 000 000 000 000 000 kg ?",
+      "reponses": [
+        {
+          "texte": "59,5 × 10²³ kg",
+          "correcte": false
+        },
+        {
+          "texte": "5,95 × 10²⁴ kg",
+          "correcte": true
+        },
+        {
+          "texte": "0,595 × 10²⁶ kg",
+          "correcte": false
+        }
+      ],
+      "explication": "L’écriture scientifique comporte un seul chiffre non nul avant la virgule, suivi d’une puissance de 10."
+    },
+    {
+      "id": "la gravitation — qcm 1-02",
+      "question": "Quelle est la masse de la Terre donnée dans le cours en écriture scientifique ?",
+      "reponses": [
+        {
+          "texte": "1,50 × 10¹¹ kg",
+          "correcte": false
+        },
+        {
+          "texte": "7,94 × 10²² kg",
+          "correcte": false
+        },
+        {
+          "texte": "5,95 × 10²⁴ kg",
+          "correcte": true
+        }
+      ],
+      "explication": "Le cours indique une masse terrestre de 5,95 × 10²⁴ kg."
+    },
+    {
+      "id": "la gravitation — qcm 1-03",
+      "question": "Quel est l’ordre de grandeur de 5,95 × 10²⁴ kg ?",
+      "reponses": [
+        {
+          "texte": "10²⁶ kg",
+          "correcte": false
+        },
+        {
+          "texte": "10²⁵ kg",
+          "correcte": true
+        },
+        {
+          "texte": "10²⁴ kg",
+          "correcte": false
+        }
+      ],
+      "explication": "Le coefficient 5,95 est supérieur ou égal à 5 : on augmente l’exposant d’une unité."
+    },
+    {
+      "id": "la gravitation — qcm 1-04",
+      "question": "Quel est l’ordre de grandeur de la masse lunaire 7,94 × 10²² kg ?",
+      "reponses": [
+        {
+          "texte": "10²⁴ kg",
+          "correcte": false
+        },
+        {
+          "texte": "10²³ kg",
+          "correcte": true
+        },
+        {
+          "texte": "10²² kg",
+          "correcte": false
+        }
+      ],
+      "explication": "Le coefficient 7,94 conduit à retenir la puissance 10²³."
+    },
+    {
+      "id": "la gravitation — qcm 1-05",
+      "question": "Selon les ordres de grandeur du cours, combien de fois le Soleil est-il plus massif que la Terre ?",
+      "reponses": [
+        {
+          "texte": "Environ 100 000 fois",
+          "correcte": true
+        },
+        {
+          "texte": "Environ 100 fois",
+          "correcte": false
+        },
+        {
+          "texte": "Environ 1 000 fois",
+          "correcte": false
+        }
+      ],
+      "explication": "10³⁰ / 10²⁵ = 10⁵, soit 100 000."
+    },
+    {
+      "id": "la gravitation — qcm 1-06",
+      "question": "Quelle est l’unité de longueur du système international ?",
+      "reponses": [
+        {
+          "texte": "L’année-lumière (a.l.)",
+          "correcte": false
+        },
+        {
+          "texte": "L’unité astronomique (UA)",
+          "correcte": false
+        },
+        {
+          "texte": "Le mètre (m)",
+          "correcte": true
+        }
+      ],
+      "explication": "Le mètre est l’unité de longueur du SI."
+    },
+    {
+      "id": "la gravitation — qcm 1-07",
+      "question": "À quoi correspond 1 UA ?",
+      "reponses": [
+        {
+          "texte": "La distance parcourue par la lumière en une année",
+          "correcte": false
+        },
+        {
+          "texte": "La distance Terre–Lune",
+          "correcte": false
+        },
+        {
+          "texte": "La distance Terre–Soleil",
+          "correcte": true
+        }
+      ],
+      "explication": "Le cours définit l’unité astronomique comme la distance Terre–Soleil.",
+      "schema": "annee_lumiere"
+    },
+    {
+      "id": "la gravitation — qcm 1-08",
+      "question": "Quelle valeur du cours correspond à 1 UA en kilomètres ?",
+      "reponses": [
+        {
+          "texte": "150 millions de kilomètres",
+          "correcte": true
+        },
+        {
+          "texte": "300 000 kilomètres",
+          "correcte": false
+        },
+        {
+          "texte": "9,5 millions de kilomètres",
+          "correcte": false
+        }
+      ],
+      "explication": "1 UA = 150 000 000 km = 1,50 × 10⁸ km.",
+      "schema": "annee_lumiere"
+    },
+    {
+      "id": "la gravitation — qcm 1-09",
+      "question": "Quelle conversion de 1 UA en mètres est correcte ?",
+      "reponses": [
+        {
+          "texte": "1,50 × 10¹⁵ m",
+          "correcte": false
+        },
+        {
+          "texte": "1,50 × 10⁸ m",
+          "correcte": false
+        },
+        {
+          "texte": "1,50 × 10¹¹ m",
+          "correcte": true
+        }
+      ],
+      "explication": "Il faut multiplier 1,50 × 10⁸ km par 1 000 : on obtient 1,50 × 10¹¹ m.",
+      "schema": "annee_lumiere"
+    },
+    {
+      "id": "la gravitation — qcm 1-10",
+      "question": "Que mesure une année-lumière ?",
+      "reponses": [
+        {
+          "texte": "Une vitesse",
+          "correcte": false
+        },
+        {
+          "texte": "Une durée",
+          "correcte": false
+        },
+        {
+          "texte": "Une distance",
+          "correcte": true
+        }
+      ],
+      "explication": "Une année-lumière est la distance parcourue par la lumière dans le vide pendant une année.",
+      "schema": "annee_lumiere"
+    },
+    {
+      "id": "la gravitation — qcm 1-11",
+      "question": "Quelle vitesse de la lumière dans le vide est utilisée dans le cours ?",
+      "reponses": [
+        {
+          "texte": "9,5 × 10¹² km/s",
+          "correcte": false
+        },
+        {
+          "texte": "300 000 km/s",
+          "correcte": true
+        },
+        {
+          "texte": "150 000 km/s",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours utilise la valeur 300 000 km/s."
+    },
+    {
+      "id": "la gravitation — qcm 1-12",
+      "question": "Quelle expression permet de calculer une distance à partir de la vitesse et de la durée ?",
+      "reponses": [
+        {
+          "texte": "d = v × Δt",
+          "correcte": true
+        },
+        {
+          "texte": "d = Δt / v",
+          "correcte": false
+        },
+        {
+          "texte": "d = v / Δt",
+          "correcte": false
+        }
+      ],
+      "explication": "À partir de v = d / Δt, on obtient d = v × Δt.",
+      "schema": "annee_lumiere"
+    },
+    {
+      "id": "la gravitation — qcm 1-13",
+      "question": "Combien de secondes comporte une année de 365,25 jours ?",
+      "reponses": [
+        {
+          "texte": "365,25 × 3 600 s",
+          "correcte": false
+        },
+        {
+          "texte": "365,25 × 24 s",
+          "correcte": false
+        },
+        {
+          "texte": "365,25 × 24 × 3 600 s",
+          "correcte": true
+        }
+      ],
+      "explication": "On convertit les jours en heures, puis les heures en secondes."
+    },
+    {
+      "id": "la gravitation — qcm 1-14",
+      "question": "Quelle valeur du cours donne 1 année-lumière en kilomètres ?",
+      "reponses": [
+        {
+          "texte": "1,50 × 10⁸ km",
+          "correcte": false
+        },
+        {
+          "texte": "9,5 × 10¹² km",
+          "correcte": true
+        },
+        {
+          "texte": "9,5 × 10¹⁵ km",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours indique 1 a.l. = 9,5 × 10¹² km."
+    },
+    {
+      "id": "la gravitation — qcm 1-15",
+      "question": "Quelle valeur du cours donne 1 année-lumière en mètres ?",
+      "reponses": [
+        {
+          "texte": "9,5 × 10¹⁵ m",
+          "correcte": true
+        },
+        {
+          "texte": "9,5 × 10¹² m",
+          "correcte": false
+        },
+        {
+          "texte": "1,50 × 10¹¹ m",
+          "correcte": false
+        }
+      ],
+      "explication": "En mètres, le cours donne 9,5 × 10¹⁵ m."
+    },
+    {
+      "id": "la gravitation — qcm 1-16",
+      "question": "Pour une distance entre étoiles proches, quelle unité le cours indique-t-il comme utilisée ?",
+      "reponses": [
+        {
+          "texte": "Le kilogramme",
+          "correcte": false
+        },
+        {
+          "texte": "L’année-lumière",
+          "correcte": true
+        },
+        {
+          "texte": "Le newton",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours précise que l’année-lumière quantifie notamment les distances entre le Soleil et les étoiles proches."
+    },
+    {
+      "id": "la gravitation — qcm 1-17",
+      "question": "Quelle unité est principalement utilisée dans le système solaire pour les grandes distances ?",
+      "reponses": [
+        {
+          "texte": "L’unité astronomique",
+          "correcte": true
+        },
+        {
+          "texte": "Le parsec exclusivement",
+          "correcte": false
+        },
+        {
+          "texte": "L’année-lumière exclusivement",
+          "correcte": false
+        }
+      ],
+      "explication": "L’UA est principalement utilisée dans le système solaire."
+    },
+    {
+      "id": "la gravitation — qcm 1-18",
+      "question": "Quelle unité est indiquée pour les corps très lointains ?",
+      "reponses": [
+        {
+          "texte": "Le parsec",
+          "correcte": true
+        },
+        {
+          "texte": "Le kilogramme",
+          "correcte": false
+        },
+        {
+          "texte": "Le mètre uniquement",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours associe le parsec aux distances des corps très lointains."
+    },
+    {
+      "id": "la gravitation — qcm 1-19",
+      "question": "Un degré d’angle représente quelle fraction de cercle ?",
+      "reponses": [
+        {
+          "texte": "1/60 de la circonférence",
+          "correcte": false
+        },
+        {
+          "texte": "1/3 de la circonférence",
+          "correcte": false
+        },
+        {
+          "texte": "1/360 de la circonférence",
+          "correcte": true
+        }
+      ],
+      "explication": "Un degré correspond à la 360e partie de la circonférence."
+    },
+    {
+      "id": "la gravitation — qcm 1-20",
+      "question": "Une minute d’arc vaut…",
+      "reponses": [
+        {
+          "texte": "1/60 de degré",
+          "correcte": true
+        },
+        {
+          "texte": "60 degrés",
+          "correcte": false
+        },
+        {
+          "texte": "1/60 de seconde d’arc",
+          "correcte": false
+        }
+      ],
+      "explication": "Une minute d’arc est la 60e partie d’un degré."
+    },
+    {
+      "id": "la gravitation — qcm 1-21",
+      "question": "Une seconde d’arc vaut…",
+      "reponses": [
+        {
+          "texte": "1/60 de minute d’arc",
+          "correcte": true
+        },
+        {
+          "texte": "1/360 de degré directement",
+          "correcte": false
+        },
+        {
+          "texte": "60 minutes d’arc",
+          "correcte": false
+        }
+      ],
+      "explication": "Une seconde d’arc est la 60e partie d’une minute d’arc."
+    },
+    {
+      "id": "la gravitation — qcm 1-22",
+      "question": "Le diamètre apparent de la Lune est approximativement…",
+      "reponses": [
+        {
+          "texte": "Un demi-degré, soit 30 minutes d’arc",
+          "correcte": true
+        },
+        {
+          "texte": "30 degrés",
+          "correcte": false
+        },
+        {
+          "texte": "30 secondes d’arc",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours donne environ 0,5° ou 30 minutes d’arc."
+    },
+    {
+      "id": "la gravitation — qcm 1-23",
+      "question": "La gravitation est une interaction entre…",
+      "reponses": [
+        {
+          "texte": "Deux corps en contact uniquement",
+          "correcte": false
+        },
+        {
+          "texte": "Deux corps nécessairement chargés électriquement",
+          "correcte": false
+        },
+        {
+          "texte": "Deux corps possédant une masse",
+          "correcte": true
+        }
+      ],
+      "explication": "La gravitation est une interaction attractive entre deux corps massifs."
+    },
+    {
+      "id": "la gravitation — qcm 1-24",
+      "question": "La gravitation est-elle attractive ou parfois répulsive ?",
+      "reponses": [
+        {
+          "texte": "Attractive ou répulsive selon les pôles",
+          "correcte": false
+        },
+        {
+          "texte": "Toujours attractive",
+          "correcte": true
+        },
+        {
+          "texte": "Toujours répulsive",
+          "correcte": false
+        }
+      ],
+      "explication": "Contrairement aux aimants, la gravitation est toujours attractive.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-25",
+      "question": "Quand la masse des corps augmente, l’attraction gravitationnelle…",
+      "reponses": [
+        {
+          "texte": "Ne change jamais",
+          "correcte": false
+        },
+        {
+          "texte": "Augmente",
+          "correcte": true
+        },
+        {
+          "texte": "Diminue",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours précise que l’attraction est plus forte lorsque les masses augmentent."
+    },
+    {
+      "id": "la gravitation — qcm 1-26",
+      "question": "Quand la distance entre les centres augmente, l’attraction gravitationnelle…",
+      "reponses": [
+        {
+          "texte": "Augmente",
+          "correcte": false
+        },
+        {
+          "texte": "Devient nécessairement nulle immédiatement",
+          "correcte": false
+        },
+        {
+          "texte": "Diminue",
+          "correcte": true
+        }
+      ],
+      "explication": "L’attraction diminue lorsque la distance entre les centres augmente."
+    },
+    {
+      "id": "la gravitation — qcm 1-27",
+      "question": "La distance d dans la formule de gravitation se mesure entre…",
+      "reponses": [
+        {
+          "texte": "Les surfaces les plus proches",
+          "correcte": false
+        },
+        {
+          "texte": "Les centres des deux corps",
+          "correcte": true
+        },
+        {
+          "texte": "Le bord du premier corps et le centre du second",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours définit d comme la distance séparant les centres."
+    },
+    {
+      "id": "la gravitation — qcm 1-28",
+      "question": "Dans l’interaction gravitationnelle, les deux corps…",
+      "reponses": [
+        {
+          "texte": "S’attirent mutuellement",
+          "correcte": true
+        },
+        {
+          "texte": "Un seul corps exerce une attraction",
+          "correcte": false
+        },
+        {
+          "texte": "Se repoussent mutuellement",
+          "correcte": false
+        }
+      ],
+      "explication": "L’interaction signifie que chacun attire l’autre.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-29",
+      "question": "Pourquoi l’attraction du Soleil modifie-t-elle fortement le mouvement de la Terre ?",
+      "reponses": [
+        {
+          "texte": "La masse du Soleil est très grande",
+          "correcte": true
+        },
+        {
+          "texte": "La Terre n’a pas de masse",
+          "correcte": false
+        },
+        {
+          "texte": "Le Soleil est plus proche que la Lune",
+          "correcte": false
+        }
+      ],
+      "explication": "Le Soleil, très massif, attire la Terre et contribue à son mouvement orbital.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-30",
+      "question": "La gravitation est comparée aux aimants, mais quelle différence essentielle est mentionnée ?",
+      "reponses": [
+        {
+          "texte": "La gravitation agit seulement au contact",
+          "correcte": false
+        },
+        {
+          "texte": "La gravitation peut repousser",
+          "correcte": false
+        },
+        {
+          "texte": "La gravitation est toujours attractive",
+          "correcte": true
+        }
+      ],
+      "explication": "Des aimants peuvent se repousser ; la gravitation, elle, est toujours attractive."
+    },
+    {
+      "id": "la gravitation — qcm 1-31",
+      "question": "Pourquoi la gravitation n’est-elle pas comparable exactement au lancer de marteau ?",
+      "reponses": [
+        {
+          "texte": "Elle est uniquement une action de contact",
+          "correcte": false
+        },
+        {
+          "texte": "Elle agit à distance, sans contact",
+          "correcte": true
+        },
+        {
+          "texte": "Elle nécessite une corde",
+          "correcte": false
+        }
+      ],
+      "explication": "Le sportif exerce une action de contact, tandis que la gravitation agit à distance."
+    },
+    {
+      "id": "la gravitation — qcm 1-32",
+      "question": "Dans le vocabulaire du cours, le corps qui exerce l’attraction est…",
+      "reponses": [
+        {
+          "texte": "L’acteur",
+          "correcte": true
+        },
+        {
+          "texte": "Le receveur",
+          "correcte": false
+        },
+        {
+          "texte": "Le vecteur",
+          "correcte": false
+        }
+      ],
+      "explication": "Le corps qui attire est appelé acteur."
+    },
+    {
+      "id": "la gravitation — qcm 1-33",
+      "question": "Le corps attiré est appelé…",
+      "reponses": [
+        {
+          "texte": "La constante",
+          "correcte": false
+        },
+        {
+          "texte": "Le receveur",
+          "correcte": true
+        },
+        {
+          "texte": "L’acteur",
+          "correcte": false
+        }
+      ],
+      "explication": "Le corps attiré est appelé receveur."
+    },
+    {
+      "id": "la gravitation — qcm 1-34",
+      "question": "Quelle est la formule de l’intensité gravitationnelle ?",
+      "reponses": [
+        {
+          "texte": "F = (m₁ + m₂) × d",
+          "correcte": false
+        },
+        {
+          "texte": "F = G × (m₁ × m₂) / d²",
+          "correcte": true
+        },
+        {
+          "texte": "F = G × d² / (m₁ × m₂)",
+          "correcte": false
+        }
+      ],
+      "explication": "La force est proportionnelle au produit des masses et inversement proportionnelle au carré de la distance."
+    },
+    {
+      "id": "la gravitation — qcm 1-35",
+      "question": "Dans cette formule, les masses doivent être exprimées en…",
+      "reponses": [
+        {
+          "texte": "Grammes obligatoirement",
+          "correcte": false
+        },
+        {
+          "texte": "Tonnes",
+          "correcte": false
+        },
+        {
+          "texte": "Kilogrammes",
+          "correcte": true
+        }
+      ],
+      "explication": "Les masses sont en kilogrammes dans la formule du cours."
+    },
+    {
+      "id": "la gravitation — qcm 1-36",
+      "question": "Dans la formule de gravitation, la distance d doit être en…",
+      "reponses": [
+        {
+          "texte": "Mètres",
+          "correcte": true
+        },
+        {
+          "texte": "Kilomètres",
+          "correcte": false
+        },
+        {
+          "texte": "Centimètres",
+          "correcte": false
+        }
+      ],
+      "explication": "La distance entre les centres doit être exprimée en mètres."
+    },
+    {
+      "id": "la gravitation — qcm 1-37",
+      "question": "L’intensité d’une force gravitationnelle s’exprime en…",
+      "reponses": [
+        {
+          "texte": "Mètre (m)",
+          "correcte": false
+        },
+        {
+          "texte": "Kilogramme (kg)",
+          "correcte": false
+        },
+        {
+          "texte": "Newton (N)",
+          "correcte": true
+        }
+      ],
+      "explication": "L’unité de force est le newton."
+    },
+    {
+      "id": "la gravitation — qcm 1-38",
+      "question": "Quelle est la valeur de G donnée dans le cours ?",
+      "reponses": [
+        {
+          "texte": "3,00 × 10⁸ m/s",
+          "correcte": false
+        },
+        {
+          "texte": "6,67 × 10⁻¹¹ N·m²·kg⁻²",
+          "correcte": true
+        },
+        {
+          "texte": "9,8 N/kg",
+          "correcte": false
+        }
+      ],
+      "explication": "La constante universelle de gravitation vaut 6,67 × 10⁻¹¹ N·m²·kg⁻²."
+    },
+    {
+      "id": "la gravitation — qcm 1-39",
+      "question": "Quelle est l’unité de G dans le cours ?",
+      "reponses": [
+        {
+          "texte": "N/kg",
+          "correcte": false
+        },
+        {
+          "texte": "kg·m/s",
+          "correcte": false
+        },
+        {
+          "texte": "N·m²·kg⁻²",
+          "correcte": true
+        }
+      ],
+      "explication": "Le cours donne N.m².kg⁻² pour la constante G."
+    },
+    {
+      "id": "la gravitation — qcm 1-40",
+      "question": "Si une masse est donnée en tonnes dans un calcul gravitationnel, que faut-il faire ?",
+      "reponses": [
+        {
+          "texte": "La convertir en mètres",
+          "correcte": false
+        },
+        {
+          "texte": "La convertir en kilogrammes",
+          "correcte": true
+        },
+        {
+          "texte": "La garder sans conversion",
+          "correcte": false
+        }
+      ],
+      "explication": "La formule exige des masses en kilogrammes."
+    },
+    {
+      "id": "la gravitation — qcm 1-41",
+      "question": "Si la distance est donnée en kilomètres dans un calcul gravitationnel, que faut-il faire ?",
+      "reponses": [
+        {
+          "texte": "La diviser par la masse",
+          "correcte": false
+        },
+        {
+          "texte": "La convertir en mètres",
+          "correcte": true
+        },
+        {
+          "texte": "La convertir en kilogrammes",
+          "correcte": false
+        }
+      ],
+      "explication": "La distance d doit être en mètres."
+    },
+    {
+      "id": "la gravitation — qcm 1-42",
+      "question": "Quel est le premier réflexe pour rédiger un calcul de gravitation ?",
+      "reponses": [
+        {
+          "texte": "Omettre les unités",
+          "correcte": false
+        },
+        {
+          "texte": "Donner directement le résultat",
+          "correcte": false
+        },
+        {
+          "texte": "Écrire la formule avec les noms des corps",
+          "correcte": true
+        }
+      ],
+      "explication": "Le cours recommande d’écrire la formule en remplaçant acteur et receveur par les corps concernés."
+    },
+    {
+      "id": "la gravitation — qcm 1-43",
+      "question": "Quelle étape vient après l’écriture de la formule avec les données ?",
+      "reponses": [
+        {
+          "texte": "Arrondir immédiatement le résultat",
+          "correcte": false
+        },
+        {
+          "texte": "Tracer obligatoirement un graphique",
+          "correcte": false
+        },
+        {
+          "texte": "Préciser les unités nécessaires",
+          "correcte": true
+        }
+      ],
+      "explication": "Le cours demande ensuite d’indiquer les unités à utiliser."
+    },
+    {
+      "id": "la gravitation — qcm 1-44",
+      "question": "Pourquoi faut-il convertir les données avant le calcul ?",
+      "reponses": [
+        {
+          "texte": "Pour utiliser les unités imposées par la formule",
+          "correcte": true
+        },
+        {
+          "texte": "Pour supprimer la constante G",
+          "correcte": false
+        },
+        {
+          "texte": "Pour rendre les nombres plus grands",
+          "correcte": false
+        }
+      ],
+      "explication": "Les conversions sont nécessaires si les unités données ne correspondent pas à celles de la formule.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-45",
+      "question": "Une action mécanique peut être représentée par…",
+      "reponses": [
+        {
+          "texte": "Une année-lumière",
+          "correcte": false
+        },
+        {
+          "texte": "Une force",
+          "correcte": true
+        },
+        {
+          "texte": "Une masse seule",
+          "correcte": false
+        }
+      ],
+      "explication": "Une force représente une action mécanique.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-46",
+      "question": "Sur un schéma, une force est représentée par…",
+      "reponses": [
+        {
+          "texte": "Un cercle sans direction",
+          "correcte": false
+        },
+        {
+          "texte": "Un vecteur, dessiné sous forme de flèche",
+          "correcte": true
+        },
+        {
+          "texte": "Un nombre sans unité",
+          "correcte": false
+        }
+      ],
+      "explication": "Le vecteur est une flèche qui représente la force.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-47",
+      "question": "Pour la gravitation, le point d’application du vecteur est…",
+      "reponses": [
+        {
+          "texte": "Le centre du corps qui attire uniquement",
+          "correcte": false
+        },
+        {
+          "texte": "Le centre du corps attiré",
+          "correcte": true
+        },
+        {
+          "texte": "Le point situé à mi-distance",
+          "correcte": false
+        }
+      ],
+      "explication": "Le vecteur gravitationnel commence au centre du corps receveur.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-48",
+      "question": "La droite d’action de la force gravitationnelle est…",
+      "reponses": [
+        {
+          "texte": "Une droite perpendiculaire à cette droite",
+          "correcte": false
+        },
+        {
+          "texte": "La droite reliant les centres des deux corps",
+          "correcte": true
+        },
+        {
+          "texte": "Toujours une verticale",
+          "correcte": false
+        }
+      ],
+      "explication": "La droite d’action est définie par les centres des deux corps.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-49",
+      "question": "Le sens du vecteur gravitationnel sur le corps receveur est…",
+      "reponses": [
+        {
+          "texte": "Toujours vers le haut de la page",
+          "correcte": false
+        },
+        {
+          "texte": "À l’opposé du corps qui l’attire",
+          "correcte": false
+        },
+        {
+          "texte": "Vers le corps qui l’attire",
+          "correcte": true
+        }
+      ],
+      "explication": "La force est attractive : le vecteur pointe vers l’acteur.",
+      "schema": "gravitation_vecteurs"
+    },
+    {
+      "id": "la gravitation — qcm 1-50",
+      "question": "Dans une représentation vectorielle, que traduit la longueur de la flèche ?",
+      "reponses": [
+        {
+          "texte": "La masse du papier",
+          "correcte": false
+        },
+        {
+          "texte": "La durée de l’interaction",
+          "correcte": false
+        },
+        {
+          "texte": "L’intensité de la force selon l’échelle choisie",
+          "correcte": true
+        }
+      ],
+      "explication": "La longueur du vecteur traduit l’intensité de la force ; il faut choisir une échelle.",
+      "schema": "gravitation_vecteurs"
+    }
+  ]
+}
