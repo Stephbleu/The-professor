@@ -1,0 +1,964 @@
+{
+ "id": "physique-chimie-gravitation-calculs",
+ "matiere": "Physique-Chimie",
+ "cours": "La gravitation : calculs",
+ "schemas": {
+  "etapes": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 208\" width=\"320\" height=\"208\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#263b80\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#b42318\"/></marker></defs><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d2433\">Rédiger un calcul en 4 étapes</text><rect x=\"12\" y=\"30\" width=\"296\" height=\"36\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"53\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">1. Écrire la formule avec les données</text><rect x=\"12\" y=\"74\" width=\"296\" height=\"36\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">2. Écrire les unités à utiliser</text><rect x=\"12\" y=\"118\" width=\"296\" height=\"36\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"141\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">3. Écrire le calcul (après conversions)</text><rect x=\"12\" y=\"162\" width=\"296\" height=\"36\" rx=\"8\" fill=\"#eef1fb\" stroke=\"#263b80\"/><text x=\"160\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1d2433\">4. Écrire le résultat avec l'unité</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "c01",
+   "question": "Conversion : la distance Terre-Lune est de 3,84×10⁵ km. Combien vaut-elle en mètres ?",
+   "reponses": [
+    {
+     "texte": "3,84×10⁵ m",
+     "correcte": false
+    },
+    {
+     "texte": "3,84×10⁸ m",
+     "correcte": true
+    },
+    {
+     "texte": "3,84×10¹¹ m",
+     "correcte": false
+    }
+   ],
+   "explication": "1 km = 10³ m : 3,84×10⁵ × 10³ = 3,84×10⁸ m."
+  },
+  {
+   "id": "c02",
+   "question": "Conversion : la vitesse de la lumière est de 3,0×10⁵ km/s. Combien vaut-elle en m/s ?",
+   "reponses": [
+    {
+     "texte": "3,0×10⁶ m/s",
+     "correcte": false
+    },
+    {
+     "texte": "3,0×10² m/s",
+     "correcte": false
+    },
+    {
+     "texte": "3,0×10⁸ m/s",
+     "correcte": true
+    }
+   ],
+   "explication": "1 km = 10³ m : 3,0×10⁵ × 10³ = 3,0×10⁸ m/s."
+  },
+  {
+   "id": "c03",
+   "question": "Une sonde est à 2 UA du Soleil (1 UA = 1,50×10⁸ km). À combien de kilomètres du Soleil se trouve-t-elle ?",
+   "reponses": [
+    {
+     "texte": "1,5×10⁸ km",
+     "correcte": false
+    },
+    {
+     "texte": "7,5×10⁷ km",
+     "correcte": false
+    },
+    {
+     "texte": "3,0×10⁸ km",
+     "correcte": true
+    }
+   ],
+   "explication": "2 × 1,50×10⁸ = 3,0×10⁸ km."
+  },
+  {
+   "id": "c04",
+   "question": "Jupiter est à 5,2 UA du Soleil (1 UA = 1,50×10⁸ km). À combien de kilomètres du Soleil se trouve-t-elle ?",
+   "reponses": [
+    {
+     "texte": "7,8×10⁷ km",
+     "correcte": false
+    },
+    {
+     "texte": "7,8×10⁹ km",
+     "correcte": false
+    },
+    {
+     "texte": "7,8×10⁸ km",
+     "correcte": true
+    }
+   ],
+   "explication": "5,2 × 1,50×10⁸ = 7,8×10⁸ km."
+  },
+  {
+   "id": "c05",
+   "question": "Neptune est à 4,5×10⁹ km du Soleil (1 UA = 1,50×10⁸ km). Quelle est cette distance en UA ?",
+   "reponses": [
+    {
+     "texte": "3 UA",
+     "correcte": false
+    },
+    {
+     "texte": "30 UA",
+     "correcte": true
+    },
+    {
+     "texte": "300 UA",
+     "correcte": false
+    }
+   ],
+   "explication": "On divise par 1,50×10⁸ : 4,5×10⁹ / 1,50×10⁸ = 30 UA."
+  },
+  {
+   "id": "c06",
+   "question": "Une étoile est à 4,2 années-lumière (1 a.l. = 9,5×10¹² km). Quelle est cette distance en kilomètres ?",
+   "reponses": [
+    {
+     "texte": "4,0×10¹³ km",
+     "correcte": true
+    },
+    {
+     "texte": "4,0×10¹² km",
+     "correcte": false
+    },
+    {
+     "texte": "4,0×10¹⁴ km",
+     "correcte": false
+    }
+   ],
+   "explication": "4,2 × 9,5×10¹² ≈ 4,0×10¹³ km."
+  },
+  {
+   "id": "c07",
+   "question": "Une étoile est à 1,9×10¹⁴ km (1 a.l. = 9,5×10¹² km). Quelle est cette distance en années-lumière ?",
+   "reponses": [
+    {
+     "texte": "2 a.l.",
+     "correcte": false
+    },
+    {
+     "texte": "200 a.l.",
+     "correcte": false
+    },
+    {
+     "texte": "20 a.l.",
+     "correcte": true
+    }
+   ],
+   "explication": "On divise par 9,5×10¹² : 1,9×10¹⁴ / 9,5×10¹² = 20 a.l."
+  },
+  {
+   "id": "c08",
+   "question": "Sirius est à 8,6 années-lumière (1 a.l. = 9,5×10¹² km). Quelle est cette distance en kilomètres ?",
+   "reponses": [
+    {
+     "texte": "8,2×10¹³ km",
+     "correcte": true
+    },
+    {
+     "texte": "8,2×10¹² km",
+     "correcte": false
+    },
+    {
+     "texte": "8,2×10¹⁴ km",
+     "correcte": false
+    }
+   ],
+   "explication": "8,6 × 9,5×10¹² ≈ 8,2×10¹³ km."
+  },
+  {
+   "id": "c09",
+   "question": "La lumière parcourt 1,50×10⁸ km du Soleil à la Terre à 3,0×10⁵ km/s. Combien de temps met-elle ?",
+   "reponses": [
+    {
+     "texte": "50 s",
+     "correcte": false
+    },
+    {
+     "texte": "5 000 s",
+     "correcte": false
+    },
+    {
+     "texte": "500 s (environ 8 minutes)",
+     "correcte": true
+    }
+   ],
+   "explication": "Δt = d / v = 1,50×10⁸ / 3,0×10⁵ = 500 s, soit environ 8 minutes 20 secondes."
+  },
+  {
+   "id": "c10",
+   "question": "La lumière parcourt 3,8×10⁵ km de la Lune à la Terre à 3,0×10⁵ km/s. Combien de temps met-elle environ ?",
+   "reponses": [
+    {
+     "texte": "13 s",
+     "correcte": false
+    },
+    {
+     "texte": "1,3 s",
+     "correcte": true
+    },
+    {
+     "texte": "0,13 s",
+     "correcte": false
+    }
+   ],
+   "explication": "Δt = d / v = 3,8×10⁵ / 3,0×10⁵ ≈ 1,3 s."
+  },
+  {
+   "id": "c11",
+   "question": "Quelle distance la lumière parcourt-elle en 1 minute à 3,0×10⁵ km/s ?",
+   "reponses": [
+    {
+     "texte": "1,8×10⁶ km",
+     "correcte": false
+    },
+    {
+     "texte": "1,8×10⁸ km",
+     "correcte": false
+    },
+    {
+     "texte": "1,8×10⁷ km",
+     "correcte": true
+    }
+   ],
+   "explication": "1 minute = 60 s : d = v × Δt = 3,0×10⁵ × 60 = 1,8×10⁷ km."
+  },
+  {
+   "id": "c12",
+   "question": "En arrondissant à 2 chiffres, quel est le résultat de 300 000 × 365,25 × 24 × 3600, la distance parcourue par la lumière en un an ?",
+   "reponses": [
+    {
+     "texte": "9,5×10⁹ km",
+     "correcte": false
+    },
+    {
+     "texte": "9,5×10¹⁵ km",
+     "correcte": false
+    },
+    {
+     "texte": "9,5×10¹² km",
+     "correcte": true
+    }
+   ],
+   "explication": "Le résultat est environ 9,5×10¹² km : c'est la valeur d'une année-lumière."
+  },
+  {
+   "id": "c13",
+   "question": "Combien de secondes y a-t-il environ dans une année de 365,25 jours ?",
+   "reponses": [
+    {
+     "texte": "3,2×10⁵ s",
+     "correcte": false
+    },
+    {
+     "texte": "3,2×10⁷ s",
+     "correcte": true
+    },
+    {
+     "texte": "3,2×10⁹ s",
+     "correcte": false
+    }
+   ],
+   "explication": "365,25 × 24 × 3600 = 31 557 600 s, soit environ 3,2×10⁷ s."
+  },
+  {
+   "id": "c14",
+   "question": "La lumière parcourt les 7,8×10⁸ km qui séparent Jupiter du Soleil à 3,0×10⁵ km/s. Combien de temps met-elle environ ?",
+   "reponses": [
+    {
+     "texte": "2,3×10¹⁴ s",
+     "correcte": false
+    },
+    {
+     "texte": "3,8×10⁻⁴ s",
+     "correcte": false
+    },
+    {
+     "texte": "2,6×10³ s",
+     "correcte": true
+    }
+   ],
+   "explication": "Δt = d / v = 7,8×10⁸ / 3,0×10⁵ = 2 600 s, soit environ 2,6×10³ s (43 minutes)."
+  },
+  {
+   "id": "c15",
+   "question": "Une voiture parcourt 90 km en 1,5 h. Quelle est sa vitesse ?",
+   "reponses": [
+    {
+     "texte": "135 km/h",
+     "correcte": false
+    },
+    {
+     "texte": "6 km/h",
+     "correcte": false
+    },
+    {
+     "texte": "60 km/h",
+     "correcte": true
+    }
+   ],
+   "explication": "v = d / Δt = 90 / 1,5 = 60 km/h."
+  },
+  {
+   "id": "c16",
+   "question": "Un train roule à 50 km/h sur 150 km. Quelle est la durée du trajet ?",
+   "reponses": [
+    {
+     "texte": "7 500 h",
+     "correcte": false
+    },
+    {
+     "texte": "0,33 h",
+     "correcte": false
+    },
+    {
+     "texte": "3 h",
+     "correcte": true
+    }
+   ],
+   "explication": "Δt = d / v = 150 / 50 = 3 h."
+  },
+  {
+   "id": "c17",
+   "question": "Un cycliste roule à 12 m/s pendant 30 s. Quelle distance parcourt-il ?",
+   "reponses": [
+    {
+     "texte": "360 m",
+     "correcte": true
+    },
+    {
+     "texte": "2,5 m",
+     "correcte": false
+    },
+    {
+     "texte": "42 m",
+     "correcte": false
+    }
+   ],
+   "explication": "d = v × Δt = 12 × 30 = 360 m."
+  },
+  {
+   "id": "c18",
+   "question": "Quelle formule permet de calculer la durée Δt à partir de la distance d et de la vitesse v ?",
+   "reponses": [
+    {
+     "texte": "Δt = d / v",
+     "correcte": true
+    },
+    {
+     "texte": "Δt = d × v",
+     "correcte": false
+    },
+    {
+     "texte": "Δt = v / d",
+     "correcte": false
+    }
+   ],
+   "explication": "Comme v = d / Δt, on obtient Δt = d / v."
+  },
+  {
+   "id": "c19",
+   "question": "Quelle distance la lumière parcourt-elle en 10 s à 3,0×10⁵ km/s ?",
+   "reponses": [
+    {
+     "texte": "3,0×10⁴ km",
+     "correcte": false
+    },
+    {
+     "texte": "3,0×10⁵ km",
+     "correcte": false
+    },
+    {
+     "texte": "3,0×10⁶ km",
+     "correcte": true
+    }
+   ],
+   "explication": "d = v × Δt = 3,0×10⁵ × 10 = 3,0×10⁶ km."
+  },
+  {
+   "id": "c20",
+   "question": "La lumière parcourt 6,0×10⁵ km à 3,0×10⁵ km/s. Combien de temps met-elle ?",
+   "reponses": [
+    {
+     "texte": "0,5 s",
+     "correcte": false
+    },
+    {
+     "texte": "2,0 s",
+     "correcte": true
+    },
+    {
+     "texte": "1,8×10¹¹ s",
+     "correcte": false
+    }
+   ],
+   "explication": "Δt = d / v = 6,0×10⁵ / 3,0×10⁵ = 2,0 s."
+  },
+  {
+   "id": "c21",
+   "question": "Quelle expression donne l'intensité de l'attraction gravitationnelle entre deux corps A et B distants de d ?",
+   "reponses": [
+    {
+     "texte": "F = G × mA × mB / d²",
+     "correcte": true
+    },
+    {
+     "texte": "F = G × mA × mB / d",
+     "correcte": false
+    },
+    {
+     "texte": "F = G × (mA + mB) / d²",
+     "correcte": false
+    }
+   ],
+   "explication": "On multiplie les deux masses et on divise par la distance au carré."
+  },
+  {
+   "id": "c22",
+   "question": "Dans quelle unité s'exprime la constante universelle de gravitation G ?",
+   "reponses": [
+    {
+     "texte": "N·kg",
+     "correcte": false
+    },
+    {
+     "texte": "N·m²·kg⁻²",
+     "correcte": true
+    },
+    {
+     "texte": "m·s⁻¹",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec F en N, les masses en kg et d en m, G s'exprime en N·m²·kg⁻²."
+  },
+  {
+   "id": "c23",
+   "question": "Quelle est la valeur de la constante universelle de gravitation G ?",
+   "reponses": [
+    {
+     "texte": "6,67×10¹¹ N·m²·kg⁻²",
+     "correcte": false
+    },
+    {
+     "texte": "6,67×10⁻¹¹ N·m²·kg⁻²",
+     "correcte": true
+    },
+    {
+     "texte": "9,8 N·m²·kg⁻²",
+     "correcte": false
+    }
+   ],
+   "explication": "G = 6,67×10⁻¹¹ N·m²·kg⁻² : c'est une valeur très petite."
+  },
+  {
+   "id": "c24",
+   "question": "Pour calculer l'attraction gravitationnelle, en quelle unité faut-il exprimer la distance entre les centres ?",
+   "reponses": [
+    {
+     "texte": "Le kilomètre",
+     "correcte": false
+    },
+    {
+     "texte": "L'unité astronomique",
+     "correcte": false
+    },
+    {
+     "texte": "Le mètre",
+     "correcte": true
+    }
+   ],
+   "explication": "Dans la formule, la distance s'exprime en mètres : il faut convertir si besoin."
+  },
+  {
+   "id": "c25",
+   "question": "Le rayon de la Terre est de 6 370 km. Combien vaut-il en mètres, pour l'utiliser dans le calcul de l'attraction ?",
+   "reponses": [
+    {
+     "texte": "6,37×10⁶ m",
+     "correcte": true
+    },
+    {
+     "texte": "6,37×10³ m",
+     "correcte": false
+    },
+    {
+     "texte": "6,37×10⁹ m",
+     "correcte": false
+    }
+   ],
+   "explication": "6 370 km × 10³ = 6,37×10⁶ m."
+  },
+  {
+   "id": "c26",
+   "question": "La distance entre deux corps est multipliée par 2. Que devient l'intensité de l'attraction entre eux ?",
+   "reponses": [
+    {
+     "texte": "Elle est divisée par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est divisée par 4",
+     "correcte": true
+    },
+    {
+     "texte": "Elle est multipliée par 4",
+     "correcte": false
+    }
+   ],
+   "explication": "La distance est au carré : 2² = 4, donc l'attraction est divisée par 4."
+  },
+  {
+   "id": "c27",
+   "question": "La masse d'un des deux corps est multipliée par 2. Que devient l'intensité de l'attraction entre eux ?",
+   "reponses": [
+    {
+     "texte": "Elle est multipliée par 4",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est multipliée par 2",
+     "correcte": true
+    },
+    {
+     "texte": "Elle reste la même",
+     "correcte": false
+    }
+   ],
+   "explication": "L'intensité est proportionnelle à chaque masse."
+  },
+  {
+   "id": "c28",
+   "question": "Les masses des deux corps sont toutes les deux multipliées par 2. Que devient l'intensité de l'attraction ?",
+   "reponses": [
+    {
+     "texte": "Elle est multipliée par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est multipliée par 4",
+     "correcte": true
+    },
+    {
+     "texte": "Elle est multipliée par 8",
+     "correcte": false
+    }
+   ],
+   "explication": "2 × 2 = 4 : l'intensité est multipliée par 4."
+  },
+  {
+   "id": "c29",
+   "question": "La distance entre deux corps est divisée par 2. Que devient l'intensité de l'attraction entre eux ?",
+   "reponses": [
+    {
+     "texte": "Elle est multipliée par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est divisée par 4",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est multipliée par 4",
+     "correcte": true
+    }
+   ],
+   "explication": "La distance est au carré : (1/2)² = 1/4, donc l'attraction est multipliée par 4."
+  },
+  {
+   "id": "c30",
+   "question": "La distance entre deux corps est multipliée par 3. Que devient l'intensité de l'attraction entre eux ?",
+   "reponses": [
+    {
+     "texte": "Elle est divisée par 9",
+     "correcte": true
+    },
+    {
+     "texte": "Elle est divisée par 3",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est multipliée par 9",
+     "correcte": false
+    }
+   ],
+   "explication": "La distance est au carré : 3² = 9, donc l'attraction est divisée par 9."
+  },
+  {
+   "id": "c31",
+   "question": "Les masses des deux corps sont multipliées par 2 et leur distance aussi. Que devient l'intensité de l'attraction ?",
+   "reponses": [
+    {
+     "texte": "Elle ne change pas",
+     "correcte": true
+    },
+    {
+     "texte": "Elle est multipliée par 2",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est divisée par 2",
+     "correcte": false
+    }
+   ],
+   "explication": "Les masses multiplient l'attraction par 2 × 2 = 4 et la distance la divise par 2² = 4 : 4 / 4 = 1."
+  },
+  {
+   "id": "c32",
+   "question": "La masse d'un corps est multipliée par 3 et la distance entre les deux corps est multipliée par 3. Que devient l'intensité de l'attraction ?",
+   "reponses": [
+    {
+     "texte": "Elle ne change pas",
+     "correcte": false
+    },
+    {
+     "texte": "Elle est divisée par 3",
+     "correcte": true
+    },
+    {
+     "texte": "Elle est multipliée par 3",
+     "correcte": false
+    }
+   ],
+   "explication": "L'attraction est multipliée par 3 par la masse et divisée par 3² = 9 par la distance : 3 / 9 = 1/3."
+  },
+  {
+   "id": "c33",
+   "question": "Deux corps de 1,0×10³ kg sont à 1,0 m l'un de l'autre. Calculer l'intensité de leur attraction (G = 6,67×10⁻¹¹ N·m²·kg⁻²).",
+   "reponses": [
+    {
+     "texte": "6,7×10⁻² N",
+     "correcte": false
+    },
+    {
+     "texte": "6,7×10⁻⁵ N",
+     "correcte": true
+    },
+    {
+     "texte": "6,7×10⁻¹¹ N",
+     "correcte": false
+    }
+   ],
+   "explication": "F = 6,67×10⁻¹¹ × 1,0×10³ × 1,0×10³ / 1,0² = 6,67×10⁻⁵ N → 6,7×10⁻⁵ N."
+  },
+  {
+   "id": "c34",
+   "question": "Deux personnes de 80 kg et de 60 kg sont à 2,0 m l'une de l'autre. Calculer l'intensité de leur attraction (G = 6,67×10⁻¹¹ N·m²·kg⁻²).",
+   "reponses": [
+    {
+     "texte": "8,0×10⁻⁸ N",
+     "correcte": true
+    },
+    {
+     "texte": "3,2×10⁻⁷ N",
+     "correcte": false
+    },
+    {
+     "texte": "1,6×10⁻⁷ N",
+     "correcte": false
+    }
+   ],
+   "explication": "F = 6,67×10⁻¹¹ × 80 × 60 / 2,0² ≈ 8,0×10⁻⁸ N : une force très faible."
+  },
+  {
+   "id": "c35",
+   "question": "Un satellite de 1,0×10³ kg est à 6,4×10⁶ m du centre de la Terre. Calculer l'attraction exercée par la Terre sur lui (G = 6,67×10⁻¹¹ N·m²·kg⁻², masse de la Terre = 5,95×10²⁴ kg).",
+   "reponses": [
+    {
+     "texte": "9,7×10⁹ N",
+     "correcte": false
+    },
+    {
+     "texte": "9,7×10³ N",
+     "correcte": true
+    },
+    {
+     "texte": "6,2×10¹⁰ N",
+     "correcte": false
+    }
+   ],
+   "explication": "F = 6,67×10⁻¹¹ × 5,95×10²⁴ × 1,0×10³ / (6,4×10⁶)² ≈ 9,7×10³ N."
+  },
+  {
+   "id": "c36",
+   "question": "L'attraction exercée par la Terre sur la Lune vaut 2,0×10²⁰ N. On choisit l'échelle 1 cm pour 10²⁰ N. Quelle est la longueur du vecteur ?",
+   "reponses": [
+    {
+     "texte": "20 cm",
+     "correcte": false
+    },
+    {
+     "texte": "0,2 cm",
+     "correcte": false
+    },
+    {
+     "texte": "2,0 cm",
+     "correcte": true
+    }
+   ],
+   "explication": "2,0×10²⁰ N = 2,0 × 10²⁰ N, donc 2,0 cm avec 1 cm pour 10²⁰ N."
+  },
+  {
+   "id": "c37",
+   "question": "Quel est le poids d'une personne de 60 kg sur la Terre (g = 9,8 N/kg) ?",
+   "reponses": [
+    {
+     "texte": "588 N",
+     "correcte": true
+    },
+    {
+     "texte": "6,1 N",
+     "correcte": false
+    },
+    {
+     "texte": "5 880 N",
+     "correcte": false
+    }
+   ],
+   "explication": "P = m × g = 60 × 9,8 = 588 N."
+  },
+  {
+   "id": "c38",
+   "question": "Un objet pèse 490 N sur la Terre (g = 9,8 N/kg). Quelle est sa masse ?",
+   "reponses": [
+    {
+     "texte": "4 802 kg",
+     "correcte": false
+    },
+    {
+     "texte": "50 kg",
+     "correcte": true
+    },
+    {
+     "texte": "0,02 kg",
+     "correcte": false
+    }
+   ],
+   "explication": "m = P / g = 490 / 9,8 = 50 kg."
+  },
+  {
+   "id": "c39",
+   "question": "Quel est le poids d'un objet de 2,5 kg sur la Terre (g = 10 N/kg) ?",
+   "reponses": [
+    {
+     "texte": "25 N",
+     "correcte": true
+    },
+    {
+     "texte": "4 N",
+     "correcte": false
+    },
+    {
+     "texte": "2,5 N",
+     "correcte": false
+    }
+   ],
+   "explication": "P = m × g = 2,5 × 10 = 25 N."
+  },
+  {
+   "id": "c40",
+   "question": "Quel est le poids d'un astronaute de 75 kg sur la Lune (g = 1,6 N/kg) ?",
+   "reponses": [
+    {
+     "texte": "120 N",
+     "correcte": true
+    },
+    {
+     "texte": "47 N",
+     "correcte": false
+    },
+    {
+     "texte": "735 N",
+     "correcte": false
+    }
+   ],
+   "explication": "P = m × g = 75 × 1,6 = 120 N."
+  },
+  {
+   "id": "c41",
+   "question": "Calculer g à la surface de la Terre avec G = 6,67×10⁻¹¹ N·m²·kg⁻², une masse de la Terre de 5,95×10²⁴ kg et un rayon de 6 370 km.",
+   "reponses": [
+    {
+     "texte": "9,8 N/kg",
+     "correcte": true
+    },
+    {
+     "texte": "9,8×10⁶ N/kg",
+     "correcte": false
+    },
+    {
+     "texte": "6,2×10⁷ N/kg",
+     "correcte": false
+    }
+   ],
+   "explication": "g = G × mT / RT² = 6,67×10⁻¹¹ × 5,95×10²⁴ / (6,37×10⁶)² ≈ 9,8 N/kg (rayon converti en mètres)."
+  },
+  {
+   "id": "c42",
+   "question": "Quel est le poids d'un objet de 0,50 kg sur la Terre (g = 9,8 N/kg) ?",
+   "reponses": [
+    {
+     "texte": "4,9 N",
+     "correcte": true
+    },
+    {
+     "texte": "4,9 kg",
+     "correcte": false
+    },
+    {
+     "texte": "0,051 N",
+     "correcte": false
+    }
+   ],
+   "explication": "P = m × g = 0,50 × 9,8 = 4,9 N. Le poids s'exprime en newton."
+  },
+  {
+   "id": "c43",
+   "question": "Un objet pèse 20 N sur la Terre (g = 10 N/kg). Quelle est sa masse ?",
+   "reponses": [
+    {
+     "texte": "2 kg",
+     "correcte": true
+    },
+    {
+     "texte": "200 kg",
+     "correcte": false
+    },
+    {
+     "texte": "0,5 kg",
+     "correcte": false
+    }
+   ],
+   "explication": "m = P / g = 20 / 10 = 2 kg."
+  },
+  {
+   "id": "c44",
+   "question": "Un objet de 10 kg pèse 98 N sur la Terre (g = 9,8 N/kg). Quel est son poids sur la Lune (g = 1,6 N/kg) ?",
+   "reponses": [
+    {
+     "texte": "98 N",
+     "correcte": false
+    },
+    {
+     "texte": "16 N",
+     "correcte": true
+    },
+    {
+     "texte": "61 N",
+     "correcte": false
+    }
+   ],
+   "explication": "P = m × g = 10 × 1,6 = 16 N sur la Lune."
+  },
+  {
+   "id": "c45",
+   "question": "Quel est le poids d'un astronaute de 70 kg sur la Terre (g = 9,8 N/kg) ?",
+   "reponses": [
+    {
+     "texte": "686 N",
+     "correcte": true
+    },
+    {
+     "texte": "7,1 N",
+     "correcte": false
+    },
+    {
+     "texte": "6 860 N",
+     "correcte": false
+    }
+   ],
+   "explication": "P = m × g = 70 × 9,8 = 686 N."
+  },
+  {
+   "id": "c46",
+   "question": "Un objet pèse 48 N sur la Lune (g = 1,6 N/kg). Quelle est sa masse ?",
+   "reponses": [
+    {
+     "texte": "77 kg",
+     "correcte": false
+    },
+    {
+     "texte": "30 kg",
+     "correcte": true
+    },
+    {
+     "texte": "0,03 kg",
+     "correcte": false
+    }
+   ],
+   "explication": "m = P / g = 48 / 1,6 = 30 kg."
+  },
+  {
+   "id": "c47",
+   "question": "Pour rédiger un calcul d'intensité de gravitation, quelle est la première étape ?",
+   "reponses": [
+    {
+     "texte": "Écrire le résultat avec son unité",
+     "correcte": false
+    },
+    {
+     "texte": "Faire le calcul numérique",
+     "correcte": false
+    },
+    {
+     "texte": "Écrire la formule avec les données de l'énoncé",
+     "correcte": true
+    }
+   ],
+   "explication": "On commence par écrire la formule avec les données de l'énoncé.",
+   "schema": "etapes"
+  },
+  {
+   "id": "c48",
+   "question": "Pour rédiger un calcul d'intensité de gravitation, quelle est la dernière étape ?",
+   "reponses": [
+    {
+     "texte": "Écrire la formule",
+     "correcte": false
+    },
+    {
+     "texte": "Écrire les unités à utiliser",
+     "correcte": false
+    },
+    {
+     "texte": "Écrire le résultat avec son unité",
+     "correcte": true
+    }
+   ],
+   "explication": "On termine par le résultat, accompagné de son unité.",
+   "schema": "etapes"
+  },
+  {
+   "id": "c49",
+   "question": "Dans quel cas faut-il faire une conversion avant le calcul de la gravitation ?",
+   "reponses": [
+    {
+     "texte": "Quand l'unité de la masse ou de la distance n'est pas celle de la formule",
+     "correcte": true
+    },
+    {
+     "texte": "Toujours, même si les unités sont déjà correctes",
+     "correcte": false
+    },
+    {
+     "texte": "Jamais, si le résultat est écrit en newtons",
+     "correcte": false
+    }
+   ],
+   "explication": "Il faut convertir seulement si les unités ne correspondent pas à celles de la formule.",
+   "schema": "etapes"
+  },
+  {
+   "id": "c50",
+   "question": "Dans la rédaction d'un calcul, par quoi remplace-t-on les mots « acteur » et « receveur » dans la formule ?",
+   "reponses": [
+    {
+     "texte": "Par les lettres G et d",
+     "correcte": false
+    },
+    {
+     "texte": "Par le nom des corps de l'exercice",
+     "correcte": true
+    },
+    {
+     "texte": "Par les unités à utiliser",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans le calcul, on écrit le nom des corps, par exemple Terre et Lune.",
+   "schema": "etapes"
+  }
+ ]
+}
