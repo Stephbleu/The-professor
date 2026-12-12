@@ -1,0 +1,965 @@
+{
+ "id": "histoire-urss-de-staline",
+ "matiere": "Histoire",
+ "cours": "L'URSS de Staline (démocraties fragilisées et totalitarismes)",
+ "schemas": {
+  "frise": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1d2433\">\n<line x1=\"14\" y1=\"95\" x2=\"306\" y2=\"95\" stroke=\"#263b80\" stroke-width=\"3\"/>\n<g stroke=\"#263b80\" stroke-width=\"1\"><line x1=\"34\" y1=\"95\" x2=\"34\" y2=\"78\"/><line x1=\"83\" y1=\"95\" x2=\"83\" y2=\"112\"/><line x1=\"97\" y1=\"95\" x2=\"97\" y2=\"78\"/><line x1=\"125\" y1=\"95\" x2=\"125\" y2=\"150\"/><line x1=\"132\" y1=\"95\" x2=\"132\" y2=\"38\"/><line x1=\"188\" y1=\"95\" x2=\"188\" y2=\"78\"/><line x1=\"286\" y1=\"95\" x2=\"286\" y2=\"78\"/></g>\n<g fill=\"#263b80\"><circle cx=\"34\" cy=\"95\" r=\"4\"/><circle cx=\"83\" cy=\"95\" r=\"4\"/><circle cx=\"97\" cy=\"95\" r=\"4\"/><circle cx=\"125\" cy=\"95\" r=\"4\"/><circle cx=\"132\" cy=\"95\" r=\"4\"/><circle cx=\"188\" cy=\"95\" r=\"4\"/><circle cx=\"286\" cy=\"95\" r=\"4\"/></g>\n<g text-anchor=\"middle\">\n<text x=\"34\" y=\"54\" font-weight=\"bold\">1917</text><text x=\"34\" y=\"65\">Révolution</text><text x=\"34\" y=\"76\">bolchevique</text>\n<text x=\"97\" y=\"54\" font-weight=\"bold\">1924</text><text x=\"97\" y=\"65\">Mort de</text><text x=\"97\" y=\"76\">Lénine</text>\n<text x=\"132\" y=\"12\" font-weight=\"bold\">1929</text><text x=\"132\" y=\"24\">Collectivisation</text>\n<text x=\"188\" y=\"54\" font-weight=\"bold\">1936-1938</text><text x=\"188\" y=\"65\">Grands procès</text><text x=\"188\" y=\"76\">de Moscou</text>\n<text x=\"286\" y=\"54\" font-weight=\"bold\">1953</text><text x=\"286\" y=\"65\">Mort de</text><text x=\"286\" y=\"76\">Staline</text>\n<text x=\"83\" y=\"124\" font-weight=\"bold\">1922</text><text x=\"83\" y=\"136\">Naissance</text><text x=\"83\" y=\"148\">de l'URSS</text>\n<text x=\"125\" y=\"164\" font-weight=\"bold\">1928</text><text x=\"125\" y=\"176\">Staline seul</text><text x=\"125\" y=\"188\">au pouvoir</text>\n</g></svg>",
+  "pouvoirs": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">\n<rect x=\"110\" y=\"8\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#fff\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"160\" y=\"29\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b42318\">Staline</text>\n<line x1=\"140\" y1=\"42\" x2=\"80\" y2=\"82\" stroke=\"#263b80\" stroke-width=\"2\"/><line x1=\"180\" y1=\"42\" x2=\"240\" y2=\"82\" stroke=\"#263b80\" stroke-width=\"2\"/>\n<rect x=\"10\" y=\"82\" width=\"140\" height=\"44\" rx=\"6\" fill=\"#fff\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"80\" y=\"101\" text-anchor=\"middle\" font-weight=\"bold\">Chef du PCUS</text><text x=\"80\" y=\"117\" text-anchor=\"middle\">(le parti)</text>\n<rect x=\"170\" y=\"82\" width=\"140\" height=\"44\" rx=\"6\" fill=\"#fff\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"240\" y=\"101\" text-anchor=\"middle\" font-weight=\"bold\">Chef de l'URSS</text><text x=\"240\" y=\"117\" text-anchor=\"middle\">(l'État)</text>\n<text x=\"160\" y=\"144\" text-anchor=\"middle\" font-size=\"11\">Deux pouvoirs cumulés</text></svg>",
+  "regimes": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"320\" height=\"250\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">\n<rect x=\"70\" y=\"6\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"160\" y=\"23\" text-anchor=\"middle\" font-weight=\"bold\">Régimes en Europe</text>\n<g stroke=\"#263b80\" stroke-width=\"2\"><line x1=\"130\" y1=\"32\" x2=\"75\" y2=\"60\"/><line x1=\"190\" y1=\"32\" x2=\"245\" y2=\"60\"/><line x1=\"245\" y1=\"108\" x2=\"245\" y2=\"130\"/><line x1=\"245\" y1=\"170\" x2=\"245\" y2=\"178\"/></g>\n<rect x=\"10\" y=\"60\" width=\"130\" height=\"48\" rx=\"6\" fill=\"#fff\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"75\" y=\"80\" text-anchor=\"middle\" font-weight=\"bold\">Démocratie</text><text x=\"75\" y=\"96\" text-anchor=\"middle\" font-size=\"10\">ex : France IIIe Rép.</text>\n<rect x=\"180\" y=\"60\" width=\"130\" height=\"48\" rx=\"6\" fill=\"#fff\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"245\" y=\"80\" text-anchor=\"middle\" font-weight=\"bold\">Dictature</text><text x=\"245\" y=\"96\" text-anchor=\"middle\" font-size=\"10\">ex : Espagne de Franco</text>\n<rect x=\"180\" y=\"130\" width=\"130\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"245\" y=\"154\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b42318\">Totalitaire</text>\n<line x1=\"215\" y1=\"178\" x2=\"215\" y2=\"178\" stroke=\"#263b80\"/>\n<line x1=\"245\" y1=\"178\" x2=\"75\" y2=\"196\" stroke=\"#263b80\" stroke-width=\"2\"/><line x1=\"245\" y1=\"178\" x2=\"245\" y2=\"196\" stroke=\"#263b80\" stroke-width=\"2\"/>\n<rect x=\"10\" y=\"196\" width=\"130\" height=\"46\" rx=\"6\" fill=\"#fff\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"75\" y=\"224\" text-anchor=\"middle\" font-weight=\"bold\">Fasciste</text>\n<rect x=\"180\" y=\"196\" width=\"130\" height=\"46\" rx=\"6\" fill=\"#fff\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"245\" y=\"214\" text-anchor=\"middle\" font-weight=\"bold\">Communiste</text><text x=\"245\" y=\"231\" text-anchor=\"middle\" font-size=\"10\">ex : URSS de Staline</text>\n</svg>"
+ },
+ "questions": [
+  {
+   "id": "h01",
+   "question": "Qu'est-ce qu'une dictature ?",
+   "reponses": [
+    {
+     "texte": "Un régime où le peuple choisit ses dirigeants en votant",
+     "correcte": false
+    },
+    {
+     "texte": "Un régime où un homme ou un parti exerce le pouvoir sans contrôle",
+     "correcte": true
+    },
+    {
+     "texte": "Un régime où plusieurs partis se partagent et se contrôlent le pouvoir",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans une dictature, personne ne contrôle le chef ou le parti qui gouverne. Exemple : l'Espagne de Franco."
+  },
+  {
+   "id": "h02",
+   "question": "Qu'est-ce qu'une démocratie ?",
+   "reponses": [
+    {
+     "texte": "Un régime où le pouvoir appartient au peuple, qui vote",
+     "correcte": true
+    },
+    {
+     "texte": "Un régime où un seul parti décide de tout, sans élection libre",
+     "correcte": false
+    },
+    {
+     "texte": "Un régime où le pouvoir est donné à un chef pour toute sa vie",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans une démocratie, c'est le peuple qui détient le pouvoir en votant. Exemple : la France de la IIIe République."
+  },
+  {
+   "id": "h03",
+   "question": "Qu'est-ce qu'un régime totalitaire ?",
+   "reponses": [
+    {
+     "texte": "Une démocratie où l'État contrôle seulement les usines et les terres du pays",
+     "correcte": false
+    },
+    {
+     "texte": "Une dictature qui impose l'obéissance par la propagande et la terreur",
+     "correcte": true
+    },
+    {
+     "texte": "Une dictature où le chef est élu librement par le peuple chaque année",
+     "correcte": false
+    }
+   ],
+   "explication": "Un régime totalitaire est une dictature qui cherche à obtenir la soumission et l'obéissance de toute la société.",
+   "schema": "regimes"
+  },
+  {
+   "id": "h04",
+   "question": "Fascisme : quelles sont les caractéristiques d'un régime fasciste ?",
+   "reponses": [
+    {
+     "texte": "Parti unique, exaltation de la nation, culte du chef et esprit guerrier",
+     "correcte": true
+    },
+    {
+     "texte": "Mise en commun des usines et des terres pour établir l'égalité des revenus entre tous",
+     "correcte": false
+    },
+    {
+     "texte": "Pouvoir partagé entre plusieurs partis, avec des élections libres et la paix",
+     "correcte": false
+    }
+   ],
+   "explication": "Un régime fasciste repose sur le parti unique, l'exaltation de la nation, le culte du chef et l'esprit guerrier."
+  },
+  {
+   "id": "h05",
+   "question": "Qu'est-ce qu'un régime communiste ?",
+   "reponses": [
+    {
+     "texte": "Un régime qui exalte la nation et présente son chef comme un guerrier invincible",
+     "correcte": false
+    },
+    {
+     "texte": "Un régime où les usines, les terres et les transports restent à des propriétaires privés",
+     "correcte": false
+    },
+    {
+     "texte": "Un régime qui met en commun les usines et les terres pour égaliser les revenus",
+     "correcte": true
+    }
+   ],
+   "explication": "Le communisme prône la mise en commun des moyens de production (usines, terres, transports) pour établir l'égalité des revenus."
+  },
+  {
+   "id": "h06",
+   "question": "Dans l'Europe de l'entre-deux-guerres (années 1920-1930), quel type de régime est le plus fréquent ?",
+   "reponses": [
+    {
+     "texte": "La démocratie",
+     "correcte": false
+    },
+    {
+     "texte": "La dictature",
+     "correcte": true
+    },
+    {
+     "texte": "Le régime communiste",
+     "correcte": false
+    }
+   ],
+   "explication": "La majorité des régimes européens sont des dictatures. Les démocraties sont minoritaires."
+  },
+  {
+   "id": "h07",
+   "question": "L'Espagne de Franco est donnée comme exemple de quel type de régime ?",
+   "reponses": [
+    {
+     "texte": "Une démocratie",
+     "correcte": false
+    },
+    {
+     "texte": "Un régime communiste",
+     "correcte": false
+    },
+    {
+     "texte": "Une dictature",
+     "correcte": true
+    }
+   ],
+   "explication": "Franco dirige l'Espagne sans contrôle : c'est une dictature."
+  },
+  {
+   "id": "h08",
+   "question": "La France de la IIIe République est un exemple de quel type de régime ?",
+   "reponses": [
+    {
+     "texte": "Une démocratie",
+     "correcte": true
+    },
+    {
+     "texte": "Une dictature",
+     "correcte": false
+    },
+    {
+     "texte": "Un régime totalitaire",
+     "correcte": false
+    }
+   ],
+   "explication": "La IIIe République est un régime démocratique : le pouvoir appartient au peuple qui vote."
+  },
+  {
+   "id": "h09",
+   "question": "Quel pays est l'exemple de régime totalitaire communiste ?",
+   "reponses": [
+    {
+     "texte": "L'URSS de Staline",
+     "correcte": true
+    },
+    {
+     "texte": "L'Espagne de Franco",
+     "correcte": false
+    },
+    {
+     "texte": "La France de la IIIe République",
+     "correcte": false
+    }
+   ],
+   "explication": "L'URSS de Staline est un régime totalitaire communiste. L'Espagne de Franco est une dictature, la France une démocratie."
+  },
+  {
+   "id": "h10",
+   "question": "En 1917, qui s'empare du pouvoir en Russie ?",
+   "reponses": [
+    {
+     "texte": "Lénine et les bolcheviks",
+     "correcte": true
+    },
+    {
+     "texte": "Staline et la police politique",
+     "correcte": false
+    },
+    {
+     "texte": "Le tsar Nicolas II et ses ministres",
+     "correcte": false
+    }
+   ],
+   "explication": "En 1917, Lénine et les bolcheviks prennent le pouvoir : c'est la révolution bolchevique."
+  },
+  {
+   "id": "h11",
+   "question": "Qui sont les bolcheviks ?",
+   "reponses": [
+    {
+     "texte": "Un parti de paysans riches qui refusent toute révolution immédiate",
+     "correcte": false
+    },
+    {
+     "texte": "Une police secrète chargée de surveiller les opposants de Lénine",
+     "correcte": false
+    },
+    {
+     "texte": "Un parti marxiste fondé par Lénine, pour une révolution immédiate",
+     "correcte": true
+    }
+   ],
+   "explication": "Les bolcheviks forment le parti de Lénine : ils veulent une révolution immédiate pour installer le communisme."
+  },
+  {
+   "id": "h12",
+   "question": "En quelle année naît l'URSS ?",
+   "reponses": [
+    {
+     "texte": "1922",
+     "correcte": true
+    },
+    {
+     "texte": "1917",
+     "correcte": false
+    },
+    {
+     "texte": "1924",
+     "correcte": false
+    }
+   ],
+   "explication": "L'URSS naît en 1922 : c'est le nom donné à la Russie soviétique à partir de cette date."
+  },
+  {
+   "id": "h13",
+   "question": "Que signifie le sigle URSS ?",
+   "reponses": [
+    {
+     "texte": "Union des régions sociales et soviétiques",
+     "correcte": false
+    },
+    {
+     "texte": "Union des républiques socialistes soviétiques",
+     "correcte": true
+    },
+    {
+     "texte": "Union des républiques syndicalistes et socialistes",
+     "correcte": false
+    }
+   ],
+   "explication": "URSS signifie Union des républiques socialistes soviétiques."
+  },
+  {
+   "id": "h14",
+   "question": "Quelle est la capitale de l'URSS ?",
+   "reponses": [
+    {
+     "texte": "Saint-Pétersbourg",
+     "correcte": false
+    },
+    {
+     "texte": "Moscou",
+     "correcte": true
+    },
+    {
+     "texte": "Kiev",
+     "correcte": false
+    }
+   ],
+   "explication": "La capitale de l'URSS est Moscou."
+  },
+  {
+   "id": "h15",
+   "question": "Quelle idée fait partie de l'idéologie de Lénine ?",
+   "reponses": [
+    {
+     "texte": "La liberté de créer des entreprises privées",
+     "correcte": false
+    },
+    {
+     "texte": "Le vote libre entre plusieurs partis",
+     "correcte": false
+    },
+    {
+     "texte": "L'abolition de la propriété privée",
+     "correcte": true
+    }
+   ],
+   "explication": "Lénine veut supprimer la propriété privée : les biens de production appartiennent à tous."
+  },
+  {
+   "id": "h16",
+   "question": "Dans l'idéologie de Lénine, que signifie « dictature du prolétariat » ?",
+   "reponses": [
+    {
+     "texte": "Les paysans riches dirigent le pays",
+     "correcte": false
+    },
+    {
+     "texte": "Les ouvriers prennent le pouvoir",
+     "correcte": true
+    },
+    {
+     "texte": "Un chef militaire commande les ouvriers",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans cette idée, ce sont les ouvriers (les prolétaires) qui prennent le pouvoir."
+  },
+  {
+   "id": "h17",
+   "question": "Prolétaire : quelle personne ce mot désigne-t-il ?",
+   "reponses": [
+    {
+     "texte": "Un ouvrier",
+     "correcte": true
+    },
+    {
+     "texte": "Un soldat",
+     "correcte": false
+    },
+    {
+     "texte": "Un propriétaire de terres",
+     "correcte": false
+    }
+   ],
+   "explication": "Un prolétaire est un ouvrier."
+  },
+  {
+   "id": "h18",
+   "question": "« Tout le pouvoir aux soviets ! » : que sont les soviets ?",
+   "reponses": [
+    {
+     "texte": "Des assemblées de patrons et de grands propriétaires",
+     "correcte": false
+    },
+    {
+     "texte": "Des tribunaux chargés de juger les opposants",
+     "correcte": false
+    },
+    {
+     "texte": "Des conseils d'ouvriers, de soldats et de paysans",
+     "correcte": true
+    }
+   ],
+   "explication": "Les soviets sont des conseils d'ouvriers, de soldats et de paysans. Le mot a donné « soviétique »."
+  },
+  {
+   "id": "h19",
+   "question": "Que signifie le sigle PCUS ?",
+   "reponses": [
+    {
+     "texte": "Police centrale de l'Union soviétique",
+     "correcte": false
+    },
+    {
+     "texte": "Parti communiste de l'Union soviétique",
+     "correcte": true
+    },
+    {
+     "texte": "Parti des citoyens unis et soviétiques",
+     "correcte": false
+    }
+   ],
+   "explication": "PCUS signifie Parti communiste de l'Union soviétique. Staline en est le chef."
+  },
+  {
+   "id": "h20",
+   "question": "Dans son testament, que pense Lénine de Staline ?",
+   "reponses": [
+    {
+     "texte": "Il le juge trop brutal, grossier et autoritaire",
+     "correcte": true
+    },
+    {
+     "texte": "Il le juge juste, poli et digne de lui succéder",
+     "correcte": false
+    },
+    {
+     "texte": "Il le juge trop timide pour diriger",
+     "correcte": false
+    }
+   ],
+   "explication": "Lénine, malade, écrit que Staline est brutal, grossier, autoritaire, pas loyal, capricieux et intolérant."
+  },
+  {
+   "id": "h21",
+   "question": "Quand Lénine rédige son testament, quelle fonction Staline occupe-t-il ?",
+   "reponses": [
+    {
+     "texte": "Chef de l'armée rouge et ministre de la Défense",
+     "correcte": false
+    },
+    {
+     "texte": "Chef de la police politique et des camps de travail",
+     "correcte": false
+    },
+    {
+     "texte": "Secrétaire général du PCUS, chef du parti",
+     "correcte": true
+    }
+   ],
+   "explication": "Staline est secrétaire général du PCUS, c'est-à-dire chef du parti communiste."
+  },
+  {
+   "id": "h22",
+   "question": "Dans son testament, quel danger Lénine veut-il éviter ?",
+   "reponses": [
+    {
+     "texte": "Que Staline cumule le pouvoir sur le parti et sur l'URSS",
+     "correcte": true
+    },
+    {
+     "texte": "Que le parti communiste perde le pouvoir face aux paysans",
+     "correcte": false
+    },
+    {
+     "texte": "Que Staline refuse de devenir secrétaire général",
+     "correcte": false
+    }
+   ],
+   "explication": "Lénine ne veut pas que Staline soit à la fois chef du parti et chef de l'URSS : ce serait trop de pouvoir."
+  },
+  {
+   "id": "h23",
+   "question": "En quelle année meurt Lénine ?",
+   "reponses": [
+    {
+     "texte": "1924",
+     "correcte": true
+    },
+    {
+     "texte": "1922",
+     "correcte": false
+    },
+    {
+     "texte": "1928",
+     "correcte": false
+    }
+   ],
+   "explication": "Lénine meurt en 1924. Staline s'impose alors au pouvoir."
+  },
+  {
+   "id": "h24",
+   "question": "Après la mort de Lénine, comment Staline écarte-t-il ses rivaux ?",
+   "reponses": [
+    {
+     "texte": "Il les nomme chefs des républiques qui forment l'URSS",
+     "correcte": false
+    },
+    {
+     "texte": "Il les fait exécuter ou ils s'exilent, comme Trotski",
+     "correcte": true
+    },
+    {
+     "texte": "Il les bat lors d'élections libres dans le parti",
+     "correcte": false
+    }
+   ],
+   "explication": "Les successeurs possibles de Lénine sont éliminés : certains sont exécutés, d'autres s'exilent comme Trotski."
+  },
+  {
+   "id": "h25",
+   "question": "En quelle année Staline dirige-t-il l'URSS tout seul, après avoir écarté ses opposants ?",
+   "reponses": [
+    {
+     "texte": "1924",
+     "correcte": false
+    },
+    {
+     "texte": "1928",
+     "correcte": true
+    },
+    {
+     "texte": "1936",
+     "correcte": false
+    }
+   ],
+   "explication": "À partir de 1928, Staline est seul au pouvoir."
+  },
+  {
+   "id": "h26",
+   "question": "En quelle année meurt Staline ?",
+   "reponses": [
+    {
+     "texte": "1945",
+     "correcte": false
+    },
+    {
+     "texte": "1961",
+     "correcte": false
+    },
+    {
+     "texte": "1953",
+     "correcte": true
+    }
+   ],
+   "explication": "Staline reste au pouvoir de 1924 jusqu'à sa mort en 1953."
+  },
+  {
+   "id": "h27",
+   "question": "En 1929, quelle grande mesure Staline lance-t-il en URSS ?",
+   "reponses": [
+    {
+     "texte": "Le début des grands procès de Moscou",
+     "correcte": false
+    },
+    {
+     "texte": "La privatisation de toutes les terres",
+     "correcte": false
+    },
+    {
+     "texte": "La collectivisation des terres",
+     "correcte": true
+    }
+   ],
+   "explication": "En 1929, Staline lance la collectivisation des terres."
+  },
+  {
+   "id": "h28",
+   "question": "Quel événement a lieu en URSS de 1936 à 1938 ?",
+   "reponses": [
+    {
+     "texte": "La révolution bolchevique",
+     "correcte": false
+    },
+    {
+     "texte": "Les grands procès de Moscou",
+     "correcte": true
+    },
+    {
+     "texte": "La collectivisation des terres",
+     "correcte": false
+    }
+   ],
+   "explication": "Les grands procès de Moscou ont lieu de 1936 à 1938, sous Staline."
+  },
+  {
+   "id": "h29",
+   "question": "Quelle liste présente ces événements de l'URSS dans l'ordre chronologique ?",
+   "reponses": [
+    {
+     "texte": "Mort de Lénine, naissance de l'URSS, grands procès de Moscou, collectivisation",
+     "correcte": false
+    },
+    {
+     "texte": "Naissance de l'URSS, mort de Lénine, collectivisation, grands procès de Moscou",
+     "correcte": true
+    },
+    {
+     "texte": "Naissance de l'URSS, collectivisation, mort de Lénine, grands procès de Moscou",
+     "correcte": false
+    }
+   ],
+   "explication": "1922 : naissance de l'URSS ; 1924 : mort de Lénine ; 1929 : collectivisation ; 1936-1938 : grands procès de Moscou.",
+   "schema": "frise"
+  },
+  {
+   "id": "h30",
+   "question": "Pourquoi une affiche soviétique de 1934 montrant Staline à côté de Lénine est-elle un document de propagande ?",
+   "reponses": [
+    {
+     "texte": "Elle veut convaincre le peuple que Staline est l'héritier de Lénine",
+     "correcte": true
+    },
+    {
+     "texte": "Elle raconte de façon neutre tous les grands événements depuis 1917",
+     "correcte": false
+    },
+    {
+     "texte": "Elle a été dessinée par un historien plusieurs dizaines d'années après",
+     "correcte": false
+    }
+   ],
+   "explication": "La propagande cherche à faire admettre une idée : ici, que Staline est le successeur légitime de Lénine."
+  },
+  {
+   "id": "h31",
+   "question": "Sur une affiche de propagande de 1934, Lénine est associé à l'année 1917. Quel événement cela représente-t-il ?",
+   "reponses": [
+    {
+     "texte": "La naissance de l'URSS, nouveau nom de la Russie",
+     "correcte": false
+    },
+    {
+     "texte": "Le testament de Lénine, écrit quand il est malade",
+     "correcte": false
+    },
+    {
+     "texte": "La révolution bolchevique, la prise du pouvoir",
+     "correcte": true
+    }
+   ],
+   "explication": "1917 est la date de la révolution bolchevique d'octobre, la prise du pouvoir par Lénine."
+  },
+  {
+   "id": "h32",
+   "question": "Sur une affiche de 1934, Staline porte un uniforme et un képi. Que veut-on montrer ?",
+   "reponses": [
+    {
+     "texte": "Qu'il est un simple soldat",
+     "correcte": false
+    },
+    {
+     "texte": "Son autorité",
+     "correcte": true
+    },
+    {
+     "texte": "Qu'il est un ouvrier comme les autres",
+     "correcte": false
+    }
+   ],
+   "explication": "L'uniforme militaire sert à montrer l'autorité de Staline."
+  },
+  {
+   "id": "h33",
+   "question": "Sur une affiche de 1934, Staline est debout, la main en avant, la tête tournée vers l'avenir. Pourquoi le représente-t-on ainsi ?",
+   "reponses": [
+    {
+     "texte": "Pour montrer sa toute-puissance et sa confiance",
+     "correcte": true
+    },
+    {
+     "texte": "Pour montrer qu'il demande de l'aide au peuple",
+     "correcte": false
+    },
+    {
+     "texte": "Pour montrer qu'il est modeste et proche des gens",
+     "correcte": false
+    }
+   ],
+   "explication": "Son attitude droite, son regard ambitieux et confiant montrent sa toute-puissance."
+  },
+  {
+   "id": "h34",
+   "question": "Dans la propagande soviétique de 1934, quel titre est donné à Staline ?",
+   "reponses": [
+    {
+     "texte": "Le grand guide",
+     "correcte": true
+    },
+    {
+     "texte": "Le grand ouvrier",
+     "correcte": false
+    },
+    {
+     "texte": "Le grand général",
+     "correcte": false
+    }
+   ],
+   "explication": "Le slogan dit : « Vive le grand guide de la révolution mondiale des prolétaires, le camarade Staline ! »"
+  },
+  {
+   "id": "h35",
+   "question": "Comment appelle-t-on le fait de présenter un chef comme un être exceptionnel, que le peuple doit admirer presque comme une divinité ?",
+   "reponses": [
+    {
+     "texte": "Le culte de la personnalité",
+     "correcte": true
+    },
+    {
+     "texte": "L'étatisation de l'économie",
+     "correcte": false
+    },
+    {
+     "texte": "La dictature du prolétariat",
+     "correcte": false
+    }
+   ],
+   "explication": "C'est le culte de la personnalité (ou culte du chef). Staline le pratique."
+  },
+  {
+   "id": "h36",
+   "question": "Quel est le message politique d'une affiche de 1934 qui montre Staline seul au premier plan ?",
+   "reponses": [
+    {
+     "texte": "L'URSS est dirigée par plusieurs chefs qui se partagent le pouvoir",
+     "correcte": false
+    },
+    {
+     "texte": "L'URSS est représentée par un seul chef tout-puissant",
+     "correcte": true
+    },
+    {
+     "texte": "Le peuple doit se révolter contre son chef",
+     "correcte": false
+    }
+   ],
+   "explication": "L'affiche montre un seul chef tout-puissant, Staline, qui représente le passé, le présent et l'avenir de l'URSS."
+  },
+  {
+   "id": "h37",
+   "question": "Une affiche de 1934 présente Staline comme l'héritier de Lénine. Est-ce vrai ?",
+   "reponses": [
+    {
+     "texte": "Oui, Lénine l'a choisi comme successeur dans son testament",
+     "correcte": false
+    },
+    {
+     "texte": "Oui, Lénine lui a confié l'armée rouge avant sa mort",
+     "correcte": false
+    },
+    {
+     "texte": "Non, Lénine ne voulait pas de Staline à la tête du pays",
+     "correcte": true
+    }
+   ],
+   "explication": "C'est faux : dans son testament, Lénine critique Staline et ne veut pas qu'il cumule les pouvoirs."
+  },
+  {
+   "id": "h38",
+   "question": "En 1934, quelles fonctions Staline cumule-t-il ?",
+   "reponses": [
+    {
+     "texte": "Chef de l'URSS et chef du PCUS",
+     "correcte": true
+    },
+    {
+     "texte": "Chef de la police politique et chef de l'armée rouge",
+     "correcte": false
+    },
+    {
+     "texte": "Chef des kolkhozes et chef des soviets",
+     "correcte": false
+    }
+   ],
+   "explication": "Depuis 1924, Staline est chef de l'URSS et du PCUS. Il dirige seul depuis 1928.",
+   "schema": "pouvoirs"
+  },
+  {
+   "id": "h39",
+   "question": "Sur l'emblème communiste soviétique, que symbolise la couleur rouge ?",
+   "reponses": [
+    {
+     "texte": "La paix avec tous les pays voisins",
+     "correcte": false
+    },
+    {
+     "texte": "La richesse des grands propriétaires",
+     "correcte": false
+    },
+    {
+     "texte": "La révolution et le communisme",
+     "correcte": true
+    }
+   ],
+   "explication": "Le rouge symbolise la révolution et le communisme."
+  },
+  {
+   "id": "h40",
+   "question": "Sur l'emblème communiste soviétique, que représente l'étoile ?",
+   "reponses": [
+    {
+     "texte": "Les paysans de l'URSS",
+     "correcte": false
+    },
+    {
+     "texte": "La capitale Moscou",
+     "correcte": false
+    },
+    {
+     "texte": "L'armée rouge",
+     "correcte": true
+    }
+   ],
+   "explication": "L'étoile représente l'armée rouge, l'armée de l'URSS."
+  },
+  {
+   "id": "h41",
+   "question": "Sur l'emblème communiste soviétique, que symbolise le globe terrestre ?",
+   "reponses": [
+    {
+     "texte": "Le commerce avec les autres pays",
+     "correcte": false
+    },
+    {
+     "texte": "Une révolution mondiale",
+     "correcte": true
+    },
+    {
+     "texte": "La fin de la révolution en URSS",
+     "correcte": false
+    }
+   ],
+   "explication": "Le globe montre que les communistes veulent étendre la révolution au monde entier."
+  },
+  {
+   "id": "h42",
+   "question": "Sur l'emblème communiste soviétique, que signifient les rayons du soleil levant qui éclairent le globe ?",
+   "reponses": [
+    {
+     "texte": "Le pouvoir de l'armée rouge",
+     "correcte": false
+    },
+    {
+     "texte": "L'abondance des récoltes",
+     "correcte": false
+    },
+    {
+     "texte": "Une nouvelle vie",
+     "correcte": true
+    }
+   ],
+   "explication": "Le soleil levant annonce une nouvelle vie."
+  },
+  {
+   "id": "h43",
+   "question": "Quel est l'objectif d'une affiche de propagande ?",
+   "reponses": [
+    {
+     "texte": "Faire admettre une idée au public",
+     "correcte": true
+    },
+    {
+     "texte": "Informer le public de façon neutre",
+     "correcte": false
+    },
+    {
+     "texte": "Vendre un produit au meilleur prix",
+     "correcte": false
+    }
+   ],
+   "explication": "Une affiche de propagande veut faire admettre une idée. Elle comporte toujours un ou plusieurs messages."
+  },
+  {
+   "id": "h44",
+   "question": "Pour présenter un document en histoire avec la méthode DANSC, que désigne la lettre S ?",
+   "reponses": [
+    {
+     "texte": "Le sujet : ce que le document veut montrer",
+     "correcte": true
+    },
+    {
+     "texte": "La source : le journal ou le livre où il est publié",
+     "correcte": false
+    },
+    {
+     "texte": "Le style : la manière dont il a été dessiné ou écrit",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans DANSC : Date, Auteur, Nature, Sujet, Contexte. Le S est le sujet, l'idée principale du document."
+  },
+  {
+   "id": "h45",
+   "question": "Pour présenter un document en histoire avec la méthode DANSC, que désigne la lettre C ?",
+   "reponses": [
+    {
+     "texte": "Le commentaire : ce que l'élève pense du document étudié",
+     "correcte": false
+    },
+    {
+     "texte": "Le contenu : tout ce qui est écrit ou dessiné dessus",
+     "correcte": false
+    },
+    {
+     "texte": "Le contexte : la situation historique de l'époque",
+     "correcte": true
+    }
+   ],
+   "explication": "Le C est le contexte : ce qui se passe à l'époque, par exemple Staline qui dirige seul depuis 1928."
+  },
+  {
+   "id": "h46",
+   "question": "Collectivisation : en quoi consiste-t-elle ?",
+   "reponses": [
+    {
+     "texte": "Chaque paysan reçoit plus de terres à cultiver pour lui",
+     "correcte": false
+    },
+    {
+     "texte": "Les terres des paysans sont regroupées en fermes collectives",
+     "correcte": true
+    },
+    {
+     "texte": "Les usines et les terres sont vendues à des patrons privés",
+     "correcte": false
+    }
+   ],
+   "explication": "La collectivisation regroupe les terres et les biens des paysans dans des exploitations collectives contrôlées par l'État."
+  },
+  {
+   "id": "h47",
+   "question": "Kolkhoze : de quoi s'agit-il ?",
+   "reponses": [
+    {
+     "texte": "Une grande usine d'État où travaillent les ouvriers",
+     "correcte": false
+    },
+    {
+     "texte": "Un camp de travail où l'on envoie les opposants",
+     "correcte": false
+    },
+    {
+     "texte": "Une ferme collective où travaillent les paysans",
+     "correcte": true
+    }
+   ],
+   "explication": "Le kolkhoze est une exploitation agricole collective, créée par la collectivisation."
+  },
+  {
+   "id": "h48",
+   "question": "Goulag : de quoi s'agit-il ?",
+   "reponses": [
+    {
+     "texte": "Une grande ferme collective où travaillent les paysans",
+     "correcte": false
+    },
+    {
+     "texte": "Un camp de travail forcé pour opposants et condamnés",
+     "correcte": true
+    },
+    {
+     "texte": "Un conseil élu d'ouvriers, de soldats et de paysans",
+     "correcte": false
+    }
+   ],
+   "explication": "Le goulag désigne le système de camps de travail forcé en URSS."
+  },
+  {
+   "id": "h49",
+   "question": "NKVD : de quoi s'agit-il ?",
+   "reponses": [
+    {
+     "texte": "L'armée qui défend l'URSS contre ses ennemis",
+     "correcte": false
+    },
+    {
+     "texte": "Le parti unique qui dirige tout le pays",
+     "correcte": false
+    },
+    {
+     "texte": "La police politique qui arrête les opposants",
+     "correcte": true
+    }
+   ],
+   "explication": "Le NKVD est la police politique de l'URSS : elle surveille et arrête les opposants."
+  },
+  {
+   "id": "h50",
+   "question": "Étatisation de l'économie : que veut dire cette expression ?",
+   "reponses": [
+    {
+     "texte": "Les usines sont vendues à des entreprises privées",
+     "correcte": false
+    },
+    {
+     "texte": "L'État prend le contrôle des usines et des terres",
+     "correcte": true
+    },
+    {
+     "texte": "Chaque paysan décide seul de ce qu'il produit",
+     "correcte": false
+    }
+   ],
+   "explication": "Étatiser l'économie, c'est placer les usines, les terres et la production sous le contrôle de l'État."
+  }
+ ]
+}
