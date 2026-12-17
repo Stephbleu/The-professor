@@ -1,0 +1,519 @@
+{
+ "id": "mathematiques-les-bases-du-tableur",
+ "matiere": "Mathématiques",
+ "cours": "Les bases du tableur",
+ "schemas": {
+  "grille": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect x=\"10\" y=\"20\" width=\"280\" height=\"30\" fill=\"#eef1fb\"/><rect x=\"10\" y=\"20\" width=\"40\" height=\"150\" fill=\"#eef1fb\"/><rect x=\"110\" y=\"80\" width=\"60\" height=\"30\" fill=\"#fde68a\"/><path d=\"M10 20H290M10 50H290M10 80H290M10 110H290M10 140H290M10 170H290M10 20V170M50 20V170M110 20V170M170 20V170M230 20V170M290 20V170\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"80\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"3\"/><text x=\"80\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">A</text><text x=\"140\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">B</text><text x=\"200\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">C</text><text x=\"260\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">D</text><text x=\"30\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">1</text><text x=\"30\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">2</text><text x=\"30\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">3</text><text x=\"30\" y=\"160\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1d2433\">4</text><text x=\"140\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1d2433\">B2</text><text x=\"160\" y=\"192\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Colonne B, ligne 2 : cellule B2</text></svg>",
+  "plage": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><rect x=\"60\" y=\"30\" width=\"80\" height=\"200\" fill=\"#dbe4ff\"/><path d=\"M60 10H140M60 30H140M60 50H140M60 70H140M60 90H140M60 110H140M60 130H140M60 150H140M60 170H140M60 190H140M60 210H140M60 230H140M60 10V230M140 10V230\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"1.5\"/><path d=\"M150 30H158V230H150\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"100\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B1</text><text x=\"100\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B2</text><text x=\"100\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B3</text><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B4</text><text x=\"100\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B5</text><text x=\"100\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B6</text><text x=\"100\" y=\"144\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B7</text><text x=\"100\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B8</text><text x=\"100\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B9</text><text x=\"100\" y=\"204\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B10</text><text x=\"100\" y=\"224\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">B11</text><text x=\"170\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">B2:B11</text><text x=\"170\" y=\"146\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1d2433\">10 cellules</text></svg>",
+  "colonnes": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><path d=\"M40 100H300M40 20H300\" fill=\"none\" stroke=\"#dde1ee\" stroke-width=\"1\"/><path d=\"M40 20V180H300\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"2\"/><rect x=\"60\" y=\"116\" width=\"36\" height=\"64\" fill=\"#263b80\"/><rect x=\"110\" y=\"68\" width=\"36\" height=\"112\" fill=\"#263b80\"/><rect x=\"160\" y=\"20\" width=\"36\" height=\"160\" fill=\"#263b80\"/><rect x=\"210\" y=\"68\" width=\"36\" height=\"112\" fill=\"#263b80\"/><rect x=\"260\" y=\"148\" width=\"36\" height=\"32\" fill=\"#263b80\"/><text x=\"32\" y=\"184\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">0</text><text x=\"32\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">5</text><text x=\"32\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">10</text><text x=\"78\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1</text><text x=\"128\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2</text><text x=\"178\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3</text><text x=\"228\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">4</text><text x=\"278\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5</text><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Une colonne par valeur</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "p01",
+   "question": "Cellule : de quoi s'agit-il dans un tableur ?",
+   "reponses": [
+    {"texte": "Une case du tableur", "correcte": true},
+    {"texte": "Une ligne du tableur", "correcte": false},
+    {"texte": "Une colonne du tableur", "correcte": false}
+   ],
+   "explication": "Une cellule est une case du tableur."
+  },
+  {
+   "id": "p02",
+   "question": "Cellule : comment est-elle repérée ?",
+   "reponses": [
+    {"texte": "Par une lettre et un nombre", "correcte": true},
+    {"texte": "Par deux lettres de l'alphabet", "correcte": false},
+    {"texte": "Par deux nombres entiers", "correcte": false}
+   ],
+   "explication": "La lettre indique la colonne et le nombre indique la ligne. Exemple : B2."
+  },
+  {
+   "id": "p03",
+   "question": "Cellule B2 : que désigne la lettre B ?",
+   "reponses": [
+    {"texte": "La colonne", "correcte": true},
+    {"texte": "La ligne", "correcte": false},
+    {"texte": "La formule", "correcte": false}
+   ],
+   "explication": "La lettre désigne la colonne : B2 est dans la colonne B.",
+   "schema": "grille"
+  },
+  {
+   "id": "p04",
+   "question": "Cellule B2 : que désigne le nombre 2 ?",
+   "reponses": [
+    {"texte": "La ligne", "correcte": true},
+    {"texte": "La colonne", "correcte": false},
+    {"texte": "La valeur", "correcte": false}
+   ],
+   "explication": "Le nombre désigne la ligne : B2 est sur la ligne 2.",
+   "schema": "grille"
+  },
+  {
+   "id": "p05",
+   "question": "Cellule : quelle cellule se trouve dans la colonne C, sur la ligne 4 ?",
+   "reponses": [
+    {"texte": "C4", "correcte": true},
+    {"texte": "D4", "correcte": false},
+    {"texte": "C3", "correcte": false}
+   ],
+   "explication": "On écrit d'abord la lettre de la colonne, puis le nombre de la ligne : C4."
+  },
+  {
+   "id": "p06",
+   "question": "Plage de cellules : de quoi s'agit-il ?",
+   "reponses": [
+    {"texte": "Un ensemble de cellules", "correcte": true},
+    {"texte": "Une seule cellule", "correcte": false},
+    {"texte": "Une formule de calcul", "correcte": false}
+   ],
+   "explication": "Une plage de cellules regroupe plusieurs cellules, par exemple B2:B11."
+  },
+  {
+   "id": "p07",
+   "question": "Plage B2:B11 : quelles cellules désigne-t-elle ?",
+   "reponses": [
+    {"texte": "Toutes les cellules de B2 à B11", "correcte": true},
+    {"texte": "Seulement les cellules B2 et B11", "correcte": false},
+    {"texte": "Toutes les cellules de la colonne B", "correcte": false}
+   ],
+   "explication": "B2:B11 désigne les cellules de B2 jusqu'à B11, B2 et B11 comprises.",
+   "schema": "plage"
+  },
+  {
+   "id": "p08",
+   "question": "Plage B2:B11 : combien de cellules contient-elle ?",
+   "reponses": [
+    {"texte": "10", "correcte": true},
+    {"texte": "11", "correcte": false},
+    {"texte": "9", "correcte": false}
+   ],
+   "explication": "De la ligne 2 à la ligne 11, il y a 10 cellules.",
+   "schema": "plage"
+  },
+  {
+   "id": "p09",
+   "question": "Plage C3:C7 : combien de cellules contient-elle ?",
+   "reponses": [
+    {"texte": "5", "correcte": true},
+    {"texte": "4", "correcte": false},
+    {"texte": "6", "correcte": false}
+   ],
+   "explication": "Les lignes 3, 4, 5, 6 et 7 donnent 5 cellules."
+  },
+  {
+   "id": "p10",
+   "question": "Plage de cellules : quel signe écrit-on entre la première et la dernière cellule ?",
+   "reponses": [
+    {"texte": "Les deux-points ( : )", "correcte": true},
+    {"texte": "Le signe égal ( = )", "correcte": false},
+    {"texte": "Le signe plus ( + )", "correcte": false}
+   ],
+   "explication": "On écrit les deux-points entre les deux cellules, par exemple B2:B11."
+  },
+  {
+   "id": "p11",
+   "question": "Formule : par quel signe commence-t-elle toujours ?",
+   "reponses": [
+    {"texte": "Le signe égal ( = )", "correcte": true},
+    {"texte": "Le signe plus ( + )", "correcte": false},
+    {"texte": "Les deux-points ( : )", "correcte": false}
+   ],
+   "explication": "Une formule commence toujours par le signe =."
+  },
+  {
+   "id": "p12",
+   "question": "Formule : parmi ces écritures tapées dans une cellule, laquelle est une formule ?",
+   "reponses": [
+    {"texte": "=MOYENNE(B2:B11)", "correcte": true},
+    {"texte": "MOYENNE(B2:B11)", "correcte": false},
+    {"texte": "B2:B11", "correcte": false}
+   ],
+   "explication": "Seule l'écriture qui commence par le signe = est une formule."
+  },
+  {
+   "id": "p13",
+   "question": "Somme : à quoi sert-elle ?",
+   "reponses": [
+    {"texte": "À additionner toutes les valeurs", "correcte": true},
+    {"texte": "À trouver la valeur du milieu", "correcte": false},
+    {"texte": "À mesurer l'écart entre les extrêmes", "correcte": false}
+   ],
+   "explication": "La somme additionne toutes les valeurs d'une série."
+  },
+  {
+   "id": "p14",
+   "question": "Formule =SOMME(B2:B11) : que calcule-t-elle ?",
+   "reponses": [
+    {"texte": "La somme des valeurs de B2 à B11", "correcte": true},
+    {"texte": "La moyenne des valeurs de B2 à B11", "correcte": false},
+    {"texte": "La médiane des valeurs de B2 à B11", "correcte": false}
+   ],
+   "explication": "SOMME additionne toutes les valeurs de la plage B2:B11."
+  },
+  {
+   "id": "p15",
+   "question": "Formule =SOMME(B2:B4) : quelles cellules additionne-t-elle ?",
+   "reponses": [
+    {"texte": "B2, B3 et B4", "correcte": true},
+    {"texte": "Seulement B2 et B4", "correcte": false},
+    {"texte": "Seulement B2 et B3", "correcte": false}
+   ],
+   "explication": "B2:B4 désigne B2, B3 et B4 : les trois cellules sont additionnées."
+  },
+  {
+   "id": "p16",
+   "question": "Somme : dix valeurs sont 8, 12, 15, 10, 14, 12, 9, 16, 11 et 13. Quelle est leur somme ?",
+   "reponses": [
+    {"texte": "120", "correcte": true},
+    {"texte": "12", "correcte": false},
+    {"texte": "130", "correcte": false}
+   ],
+   "explication": "8 + 12 + 15 + 10 + 14 + 12 + 9 + 16 + 11 + 13 = 120."
+  },
+  {
+   "id": "p17",
+   "question": "Somme : une plage contient les valeurs 3, 5, 2 et 10. Quel résultat donne leur somme ?",
+   "reponses": [
+    {"texte": "20", "correcte": true},
+    {"texte": "18", "correcte": false},
+    {"texte": "22", "correcte": false}
+   ],
+   "explication": "3 + 5 + 2 + 10 = 20."
+  },
+  {
+   "id": "p18",
+   "question": "Moyenne : à quoi sert-elle ?",
+   "reponses": [
+    {"texte": "À donner la valeur moyenne d'une série", "correcte": true},
+    {"texte": "À donner le total de toutes les valeurs", "correcte": false},
+    {"texte": "À donner la plus grande valeur de la série", "correcte": false}
+   ],
+   "explication": "La moyenne donne la valeur moyenne d'une série de valeurs."
+  },
+  {
+   "id": "p19",
+   "question": "Formule =MOYENNE(B2:B11) : que calcule-t-elle ?",
+   "reponses": [
+    {"texte": "La moyenne des valeurs de B2 à B11", "correcte": true},
+    {"texte": "La somme des valeurs de B2 à B11", "correcte": false},
+    {"texte": "L'étendue des valeurs de B2 à B11", "correcte": false}
+   ],
+   "explication": "MOYENNE calcule la valeur moyenne des valeurs de la plage B2:B11."
+  },
+  {
+   "id": "p20",
+   "question": "Moyenne : dix valeurs sont 8, 12, 15, 10, 14, 12, 9, 16, 11 et 13. Quelle est leur moyenne ?",
+   "reponses": [
+    {"texte": "12", "correcte": true},
+    {"texte": "120", "correcte": false},
+    {"texte": "10", "correcte": false}
+   ],
+   "explication": "La somme vaut 120, puis 120 ÷ 10 = 12."
+  },
+  {
+   "id": "p21",
+   "question": "Moyenne : quelle est la moyenne des valeurs 6, 8 et 10 ?",
+   "reponses": [
+    {"texte": "8", "correcte": true},
+    {"texte": "24", "correcte": false},
+    {"texte": "9", "correcte": false}
+   ],
+   "explication": "6 + 8 + 10 = 24, puis 24 ÷ 3 = 8."
+  },
+  {
+   "id": "p22",
+   "question": "Moyenne : la somme de 5 valeurs est 60. Quelle est leur moyenne ?",
+   "reponses": [
+    {"texte": "12", "correcte": true},
+    {"texte": "300", "correcte": false},
+    {"texte": "55", "correcte": false}
+   ],
+   "explication": "On divise la somme par le nombre de valeurs : 60 ÷ 5 = 12."
+  },
+  {
+   "id": "p23",
+   "question": "Moyenne : on veut la moyenne des valeurs des cellules C2 à C9. Quelle formule saisir ?",
+   "reponses": [
+    {"texte": "=MOYENNE(C2:C9)", "correcte": true},
+    {"texte": "=SOMME(C2:C9)", "correcte": false},
+    {"texte": "=MEDIANE(C2:C9)", "correcte": false}
+   ],
+   "explication": "MOYENNE calcule la moyenne, et C2:C9 désigne les cellules de C2 à C9."
+  },
+  {
+   "id": "p24",
+   "question": "Moyenne : quatre valeurs sont toutes égales à 10. Quelle est leur moyenne ?",
+   "reponses": [
+    {"texte": "10", "correcte": true},
+    {"texte": "40", "correcte": false},
+    {"texte": "4", "correcte": false}
+   ],
+   "explication": "Quand toutes les valeurs sont égales à 10, la moyenne vaut 10."
+  },
+  {
+   "id": "p25",
+   "question": "Médiane : que fait-elle avec une série de valeurs ?",
+   "reponses": [
+    {"texte": "Elle partage la série en deux groupes de même taille", "correcte": true},
+    {"texte": "Elle donne le total de toutes les valeurs de la série", "correcte": false},
+    {"texte": "Elle mesure l'écart entre les valeurs extrêmes de la série", "correcte": false}
+   ],
+   "explication": "La médiane partage la série en deux groupes ayant le même nombre de valeurs."
+  },
+  {
+   "id": "p26",
+   "question": "Formule =MEDIANE(B2:B11) : que calcule-t-elle ?",
+   "reponses": [
+    {"texte": "La médiane des valeurs de B2 à B11", "correcte": true},
+    {"texte": "La moyenne des valeurs de B2 à B11", "correcte": false},
+    {"texte": "La somme des valeurs de B2 à B11", "correcte": false}
+   ],
+   "explication": "MEDIANE donne la valeur qui partage la série en deux groupes de même taille."
+  },
+  {
+   "id": "p27",
+   "question": "Médiane : quelle est la médiane des dix valeurs 8, 9, 10, 11, 12, 12, 13, 14, 15 et 16, rangées dans l'ordre ?",
+   "reponses": [
+    {"texte": "12", "correcte": true},
+    {"texte": "11", "correcte": false},
+    {"texte": "13", "correcte": false}
+   ],
+   "explication": "Les deux valeurs du milieu sont la 5e et la 6e : 12 et 12. La médiane vaut donc 12."
+  },
+  {
+   "id": "p28",
+   "question": "Médiane : quelle est la médiane des valeurs 2, 4, 7, 9 et 20, rangées dans l'ordre ?",
+   "reponses": [
+    {"texte": "7", "correcte": true},
+    {"texte": "8,4", "correcte": false},
+    {"texte": "9", "correcte": false}
+   ],
+   "explication": "7 est au milieu : il y a 2 valeurs avant lui et 2 valeurs après. La moyenne, elle, vaut 8,4."
+  },
+  {
+   "id": "p29",
+   "question": "Médiane : quelle est la médiane des valeurs 3, 3, 5, 5, 8 et 8, rangées dans l'ordre ?",
+   "reponses": [
+    {"texte": "5", "correcte": true},
+    {"texte": "4", "correcte": false},
+    {"texte": "8", "correcte": false}
+   ],
+   "explication": "Il y a 6 valeurs : les deux du milieu sont 5 et 5. La médiane vaut 5."
+  },
+  {
+   "id": "p30",
+   "question": "Médiane : une série contient 8 valeurs. Combien de valeurs y a-t-il dans chaque groupe formé par la médiane ?",
+   "reponses": [
+    {"texte": "4", "correcte": true},
+    {"texte": "3", "correcte": false},
+    {"texte": "5", "correcte": false}
+   ],
+   "explication": "La médiane partage la série en deux groupes de même taille : 8 ÷ 2 = 4 valeurs dans chaque groupe."
+  },
+  {
+   "id": "p31",
+   "question": "Médiane : on veut la médiane des valeurs des cellules D2 à D13. Quelle formule saisir ?",
+   "reponses": [
+    {"texte": "=MEDIANE(D2:D13)", "correcte": true},
+    {"texte": "=MOYENNE(D2:D13)", "correcte": false},
+    {"texte": "=SOMME(D2:D13)", "correcte": false}
+   ],
+   "explication": "MEDIANE calcule la médiane de la plage D2:D13."
+  },
+  {
+   "id": "p32",
+   "question": "Étendue : de quoi s'agit-il ?",
+   "reponses": [
+    {"texte": "La différence entre la plus grande et la plus petite valeur", "correcte": true},
+    {"texte": "La somme de la plus grande et de la plus petite valeur", "correcte": false},
+    {"texte": "La valeur qui se trouve au milieu de la série", "correcte": false}
+   ],
+   "explication": "L'étendue est la différence entre la plus grande et la plus petite valeur d'une série."
+  },
+  {
+   "id": "p33",
+   "question": "Formule =MAX(B2:B11)-MIN(B2:B11) : que calcule-t-elle ?",
+   "reponses": [
+    {"texte": "L'étendue des valeurs de B2 à B11", "correcte": true},
+    {"texte": "La moyenne des valeurs de B2 à B11", "correcte": false},
+    {"texte": "La somme des valeurs de B2 à B11", "correcte": false}
+   ],
+   "explication": "Elle retire la plus petite valeur à la plus grande : c'est l'étendue."
+  },
+  {
+   "id": "p34",
+   "question": "Formule : que donne MAX(B2:B11) ?",
+   "reponses": [
+    {"texte": "La plus grande valeur de B2 à B11", "correcte": true},
+    {"texte": "La plus petite valeur de B2 à B11", "correcte": false},
+    {"texte": "La somme des valeurs de B2 à B11", "correcte": false}
+   ],
+   "explication": "MAX donne la plus grande valeur de la plage."
+  },
+  {
+   "id": "p35",
+   "question": "Étendue : la plus grande valeur est 20 et la plus petite est 6. Quel calcul donne l'étendue ?",
+   "reponses": [
+    {"texte": "20 − 6", "correcte": true},
+    {"texte": "20 + 6", "correcte": false},
+    {"texte": "20 ÷ 6", "correcte": false}
+   ],
+   "explication": "L'étendue est une différence : 20 − 6 = 14."
+  },
+  {
+   "id": "p36",
+   "question": "Étendue : quelle est l'étendue des dix valeurs 8, 12, 15, 10, 14, 12, 9, 16, 11 et 13 ?",
+   "reponses": [
+    {"texte": "8", "correcte": true},
+    {"texte": "16", "correcte": false},
+    {"texte": "24", "correcte": false}
+   ],
+   "explication": "La plus grande valeur est 16 et la plus petite est 8 : 16 − 8 = 8."
+  },
+  {
+   "id": "p37",
+   "question": "Étendue : quelle est l'étendue des valeurs 5, 9 et 14 ?",
+   "reponses": [
+    {"texte": "9", "correcte": true},
+    {"texte": "19", "correcte": false},
+    {"texte": "14", "correcte": false}
+   ],
+   "explication": "14 − 5 = 9."
+  },
+  {
+   "id": "p38",
+   "question": "Étendue : on veut l'étendue des valeurs des cellules C2 à C9. Quelle formule saisir ?",
+   "reponses": [
+    {"texte": "=MAX(C2:C9)-MIN(C2:C9)", "correcte": true},
+    {"texte": "=MAX(C2:C9)+MIN(C2:C9)", "correcte": false},
+    {"texte": "=MIN(C2:C9)-MAX(C2:C9)", "correcte": false}
+   ],
+   "explication": "On retire la plus petite valeur (MIN) à la plus grande (MAX)."
+  },
+  {
+   "id": "p39",
+   "question": "Étendue : trois valeurs sont toutes égales à 7. Quelle est leur étendue ?",
+   "reponses": [
+    {"texte": "0", "correcte": true},
+    {"texte": "7", "correcte": false},
+    {"texte": "21", "correcte": false}
+   ],
+   "explication": "La plus grande et la plus petite valeur sont égales : 7 − 7 = 0."
+  },
+  {
+   "id": "p40",
+   "question": "Diagramme : à quoi sert-il ?",
+   "reponses": [
+    {"texte": "À représenter une série de données avec un graphique", "correcte": true},
+    {"texte": "À calculer la moyenne d'une série de données", "correcte": false},
+    {"texte": "À additionner les valeurs d'une colonne entière", "correcte": false}
+   ],
+   "explication": "Un diagramme représente graphiquement une série de données."
+  },
+  {
+   "id": "p41",
+   "question": "Diagramme : quelle est la première étape pour en créer un ?",
+   "reponses": [
+    {"texte": "Sélectionner les cellules contenant les données", "correcte": true},
+    {"texte": "Ajouter un titre au diagramme", "correcte": false},
+    {"texte": "Choisir le type de diagramme", "correcte": false}
+   ],
+   "explication": "On commence par sélectionner les cellules qui contiennent les données."
+  },
+  {
+   "id": "p42",
+   "question": "Diagramme : quelle est la dernière étape pour en créer un ?",
+   "reponses": [
+    {"texte": "Ajouter un titre et, si besoin, les titres des axes", "correcte": true},
+    {"texte": "Sélectionner les cellules contenant les données", "correcte": false},
+    {"texte": "Choisir le type de diagramme", "correcte": false}
+   ],
+   "explication": "On termine en ajoutant un titre et, si besoin, les titres des axes."
+  },
+  {
+   "id": "p43",
+   "question": "Diagramme en colonnes : comment chaque valeur est-elle représentée ?",
+   "reponses": [
+    {"texte": "Par une colonne plus ou moins haute", "correcte": true},
+    {"texte": "Par une part d'un disque partagé", "correcte": false},
+    {"texte": "Par un point relié aux autres points", "correcte": false}
+   ],
+   "explication": "Chaque valeur est une colonne : plus la valeur est grande, plus la colonne est haute.",
+   "schema": "colonnes"
+  },
+  {
+   "id": "p44",
+   "question": "Diagramme en colonnes : à quoi correspond la colonne la plus haute ?",
+   "reponses": [
+    {"texte": "À la plus grande valeur", "correcte": true},
+    {"texte": "À la plus petite valeur", "correcte": false},
+    {"texte": "À la valeur du milieu", "correcte": false}
+   ],
+   "explication": "La hauteur d'une colonne suit la valeur : la plus haute montre la plus grande valeur.",
+   "schema": "colonnes"
+  },
+  {
+   "id": "p45",
+   "question": "Diagramme en colonnes : deux colonnes ont la même hauteur. Que peut-on dire des deux valeurs ?",
+   "reponses": [
+    {"texte": "Les deux valeurs sont égales", "correcte": true},
+    {"texte": "La première valeur est plus grande", "correcte": false},
+    {"texte": "La seconde valeur est plus grande", "correcte": false}
+   ],
+   "explication": "Deux colonnes de même hauteur représentent deux valeurs égales.",
+   "schema": "colonnes"
+  },
+  {
+   "id": "p46",
+   "question": "Diagramme en colonnes : l'axe vertical commence à 0. Comparée à la colonne d'une valeur de 8, la colonne d'une valeur de 16 est…",
+   "reponses": [
+    {"texte": "Deux fois plus haute", "correcte": true},
+    {"texte": "Deux fois moins haute", "correcte": false},
+    {"texte": "De même hauteur", "correcte": false}
+   ],
+   "explication": "16 est le double de 8 : la colonne est deux fois plus haute."
+  },
+  {
+   "id": "p47",
+   "question": "Diagramme : à quoi sert le titre d'un diagramme ?",
+   "reponses": [
+    {"texte": "À dire ce que représente le diagramme", "correcte": true},
+    {"texte": "À changer les valeurs du tableur", "correcte": false},
+    {"texte": "À choisir la couleur des colonnes", "correcte": false}
+   ],
+   "explication": "Le titre indique de quoi parle le diagramme."
+  },
+  {
+   "id": "p48",
+   "question": "Diagramme : l'axe vertical porte le titre « Notes sur 20 ». Que signifie ce titre ?",
+   "reponses": [
+    {"texte": "Les valeurs lues sont des notes sur 20", "correcte": true},
+    {"texte": "Le diagramme contient 20 colonnes", "correcte": false},
+    {"texte": "Toutes les notes sont égales à 20", "correcte": false}
+   ],
+   "explication": "Le titre de l'axe indique ce que mesurent les valeurs : ici, des notes sur 20."
+  },
+  {
+   "id": "p49",
+   "question": "Diagramme : les titres des colonnes sont en A1 et B1, les noms en A2:A11 et les valeurs en B2:B11. Quelle plage sélectionner pour tout inclure ?",
+   "reponses": [
+    {"texte": "A1:B11", "correcte": true},
+    {"texte": "A2:B11", "correcte": false},
+    {"texte": "B2:B11", "correcte": false}
+   ],
+   "explication": "La plage A1:B11 va des titres (ligne 1) jusqu'à la dernière ligne, pour les deux colonnes."
+  },
+  {
+   "id": "p50",
+   "question": "Diagramme en colonnes : on représente 10 notes, avec une colonne par note. Combien de colonnes y a-t-il ?",
+   "reponses": [
+    {"texte": "10", "correcte": true},
+    {"texte": "20", "correcte": false},
+    {"texte": "9", "correcte": false}
+   ],
+   "explication": "Il y a une colonne par note : 10 notes donnent 10 colonnes."
+  }
+ ]
+}
