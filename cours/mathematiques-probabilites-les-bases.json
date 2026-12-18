@@ -1,0 +1,1046 @@
+{
+ "id": "mathematiques-probabilites-les-bases",
+ "matiere": "Mathématiques",
+ "cours": "Probabilités, les bases",
+ "schemas": {
+  "de_tous": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 139\" width=\"320\" height=\"139\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">toutes les faces conviennent</text><rect x=\"15\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"35\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"76\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"126\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"226\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"276\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">6 faces sur 6 : 6/6 = 1</text></svg>",
+  "de_issues": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 131\" width=\"320\" height=\"131\"><rect x=\"15\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"126\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Les 6 issues possibles :</text><text x=\"160\" y=\"113\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">1, 2, 3, 4, 5 et 6</text></svg>",
+  "de_pair": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" width=\"320\" height=\"156\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">nombres pairs</text><rect x=\"15\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"76\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"126\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"276\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 faces paires sur 6 faces</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">3/6 = 1/2</text></svg>",
+  "de_mult3": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" width=\"320\" height=\"156\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">multiples de 3</text><rect x=\"15\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"126\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"276\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 faces sur 6 faces : 3 et 6</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">2/6 = 1/3</text></svg>",
+  "de_un4": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" width=\"320\" height=\"156\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">la face 4</text><rect x=\"15\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"126\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1 face sur 6 faces</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">1/6</text></svg>",
+  "de_inf5": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" width=\"320\" height=\"156\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">nombres inférieurs ou égaux à 5</text><rect x=\"15\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"35\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"76\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"126\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"226\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5 faces sur 6 faces</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">5/6</text></svg>",
+  "de_sup2": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" width=\"320\" height=\"156\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">nombres strictement supérieurs à 2</text><rect x=\"15\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"126\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"226\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"37\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"276\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"48\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"57\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"66\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">4 faces sur 6 faces : 3, 4, 5 et 6</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">4/6 = 2/3</text></svg>",
+  "de_aucun": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 148\" width=\"320\" height=\"148\"><rect x=\"15\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"126\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"12\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"23\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"32\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"41\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Aucune face ne porte un nombre</text><text x=\"160\" y=\"113\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">supérieur à 6 : 0 face sur 6</text><text x=\"160\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Probabilité = 0</text></svg>",
+  "de_pair_impair": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 173\" width=\"320\" height=\"173\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">A : nombre pair</text><rect x=\"14\" y=\"29\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#cdeedb\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"40\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">contraire de A : nombre impair</text><rect x=\"15\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"76\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"126\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"276\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Si A ne se réalise pas,</text><text x=\"160\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">on obtient un nombre impair</text></svg>",
+  "de_non6": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 173\" width=\"320\" height=\"173\"><rect x=\"14\" y=\"12\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">A : obtenir un 6</text><rect x=\"14\" y=\"29\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#cdeedb\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"40\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">contraire de A : un nombre différent de 6</text><rect x=\"15\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"35\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><rect x=\"65\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"85\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><rect x=\"115\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"126\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"135\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><rect x=\"165\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"185\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><rect x=\"215\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#cdeedb\" stroke=\"#263b80\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"235\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><rect x=\"265\" y=\"54\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><circle cx=\"276\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"65\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"74\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"294\" cy=\"83\" r=\"3.4\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"285\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Si A ne se réalise pas,</text><text x=\"160\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">on obtient 1, 2, 3, 4 ou 5</text></svg>",
+  "piece": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 153\" width=\"320\" height=\"153\"><circle cx=\"90\" cy=\"52\" r=\"36\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"52\" r=\"28\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"90\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">Pile</text><circle cx=\"230\" cy=\"52\" r=\"36\" fill=\"#eef1fb\" stroke=\"#263b80\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"52\" r=\"28\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"230\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">Face</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 issues possibles :</text><text x=\"160\" y=\"135\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Pile ou Face</text></svg>",
+  "echelle": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 167\" width=\"320\" height=\"167\"><defs><linearGradient id=\"g\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#f3f4fa\"/><stop offset=\"1\" stop-color=\"#2f4fa8\"/></linearGradient></defs><rect x=\"30\" y=\"62\" width=\"260\" height=\"22\" rx=\"4\" fill=\"url(#g)\" stroke=\"#8a91a6\" stroke-width=\"1\"/><line x1=\"30\" y1=\"58\" x2=\"30\" y2=\"88\" stroke=\"#1d2433\" stroke-width=\"1.5\"/><text x=\"30\" y=\"53\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">0</text><text x=\"30\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0 %</text><line x1=\"95\" y1=\"58\" x2=\"95\" y2=\"88\" stroke=\"#1d2433\" stroke-width=\"1.5\"/><text x=\"95\" y=\"53\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">0,25</text><text x=\"95\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">25 %</text><line x1=\"160\" y1=\"58\" x2=\"160\" y2=\"88\" stroke=\"#1d2433\" stroke-width=\"1.5\"/><text x=\"160\" y=\"53\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">0,5</text><text x=\"160\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">50 %</text><line x1=\"225\" y1=\"58\" x2=\"225\" y2=\"88\" stroke=\"#1d2433\" stroke-width=\"1.5\"/><text x=\"225\" y=\"53\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">0,75</text><text x=\"225\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">75 %</text><line x1=\"290\" y1=\"58\" x2=\"290\" y2=\"88\" stroke=\"#1d2433\" stroke-width=\"1.5\"/><text x=\"290\" y=\"53\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><text x=\"290\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">100 %</text><text x=\"30\" y=\"22\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">impossible</text><text x=\"290\" y=\"22\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">certain</text><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8a91a6\">1 chance sur 2</text><text x=\"160\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Une probabilité est toujours</text><text x=\"160\" y=\"149\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">entre 0 et 1 (entre 0 % et 100 %)</text></svg>",
+  "urne_rouge": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 211\" width=\"320\" height=\"211\"><path d=\"M20 18V130Q20 148 38 148H152Q170 148 170 130V18\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><line x1=\"14\" y1=\"18\" x2=\"176\" y2=\"18\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"47.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"79.2\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"110.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"142.2\" cy=\"122\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"79.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"110.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"142.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"79.2\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"197\" cy=\"46\" r=\"7\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"50\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 rouges</text><circle cx=\"197\" cy=\"72\" r=\"7\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"76\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5 bleues</text><circle cx=\"197\" cy=\"98\" r=\"7\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"102\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 vertes</text><text x=\"190\" y=\"136\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Total : 10 boules</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 boules rouges sur 10 boules</text><text x=\"160\" y=\"193\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">3/10</text></svg>",
+  "urne_verte": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 211\" width=\"320\" height=\"211\"><path d=\"M20 18V130Q20 148 38 148H152Q170 148 170 130V18\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><line x1=\"14\" y1=\"18\" x2=\"176\" y2=\"18\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"47.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"79.2\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"110.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"142.2\" cy=\"122\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"79.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"110.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"142.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"79.2\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"197\" cy=\"46\" r=\"7\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"50\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 rouges</text><circle cx=\"197\" cy=\"72\" r=\"7\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"76\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5 bleues</text><circle cx=\"197\" cy=\"98\" r=\"7\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"102\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 vertes</text><text x=\"190\" y=\"136\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Total : 10 boules</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 boules vertes sur 10 boules</text><text x=\"160\" y=\"193\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">2/10 = 1/5</text></svg>",
+  "urne_rouge_verte": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 211\" width=\"320\" height=\"211\"><path d=\"M20 18V130Q20 148 38 148H152Q170 148 170 130V18\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><line x1=\"14\" y1=\"18\" x2=\"176\" y2=\"18\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"47.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"79.2\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"110.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"142.2\" cy=\"122\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"79.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"110.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"142.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"79.2\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"197\" cy=\"46\" r=\"7\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"50\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 rouges</text><circle cx=\"197\" cy=\"72\" r=\"7\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"76\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5 bleues</text><circle cx=\"197\" cy=\"98\" r=\"7\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"102\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 vertes</text><text x=\"190\" y=\"136\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Total : 10 boules</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 rouges + 2 vertes = 5 boules</text><text x=\"160\" y=\"193\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">5/10 = 1/2</text></svg>",
+  "urne_contraire": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 211\" width=\"320\" height=\"211\"><path d=\"M20 18V130Q20 148 38 148H152Q170 148 170 130V18\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><line x1=\"14\" y1=\"18\" x2=\"176\" y2=\"18\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"47.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"79.2\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"110.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"142.2\" cy=\"122\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"79.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"110.8\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"142.2\" cy=\"94\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">B</text><circle cx=\"47.8\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"79.2\" cy=\"66\" r=\"11\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"197\" cy=\"46\" r=\"7\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"50\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">A : 3 rouges</text><circle cx=\"197\" cy=\"72\" r=\"7\" fill=\"#8a91a6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"76\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">non A : 7 autres</text><text x=\"190\" y=\"110\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Total : 10 boules</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">p(rouge) = 3/10</text><text x=\"160\" y=\"193\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">p(pas rouge) = 1 − 3/10 = 7/10</text></svg>",
+  "urne_4_6": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 211\" width=\"320\" height=\"211\"><path d=\"M20 18V130Q20 148 38 148H152Q170 148 170 130V18\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><line x1=\"14\" y1=\"18\" x2=\"176\" y2=\"18\" stroke=\"#263b80\" stroke-width=\"3\"/><circle cx=\"47.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"79.2\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"110.8\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"142.2\" cy=\"122\" r=\"11\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"47.8\" cy=\"94\" r=\"11\" fill=\"#2b2b2b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">N</text><circle cx=\"79.2\" cy=\"94\" r=\"11\" fill=\"#2b2b2b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">N</text><circle cx=\"110.8\" cy=\"94\" r=\"11\" fill=\"#2b2b2b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"110.8\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">N</text><circle cx=\"142.2\" cy=\"94\" r=\"11\" fill=\"#2b2b2b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"142.2\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">N</text><circle cx=\"47.8\" cy=\"66\" r=\"11\" fill=\"#2b2b2b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"47.8\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">N</text><circle cx=\"79.2\" cy=\"66\" r=\"11\" fill=\"#2b2b2b\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"79.2\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">N</text><circle cx=\"197\" cy=\"46\" r=\"7\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"50\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">4 rouges</text><circle cx=\"197\" cy=\"72\" r=\"7\" fill=\"#2b2b2b\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"210\" y=\"76\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">6 noires</text><text x=\"190\" y=\"110\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Total : 10 boules</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">6 boules noires sur 10 boules</text><text x=\"160\" y=\"193\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">6/10 = 3/5</text></svg>",
+  "roue8": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 249\" width=\"320\" height=\"249\"><path d=\"M92 8L108 8L100 24Z\" fill=\"#263b80\"/><path d=\"M100 100L100 22A78 78 0 0 1 155.2 44.8Z\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L155.2 44.8A78 78 0 0 1 178 100Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L178 100A78 78 0 0 1 155.2 155.2Z\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L155.2 155.2A78 78 0 0 1 100 178Z\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L100 178A78 78 0 0 1 44.8 155.2Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L44.8 155.2A78 78 0 0 1 22 100Z\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L22 100A78 78 0 0 1 44.8 44.8Z\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L44.8 44.8A78 78 0 0 1 100 22Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><text x=\"144.7\" y=\"123.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">V</text><text x=\"55.3\" y=\"86.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">V</text><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"37\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"48\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 verts</text><rect x=\"190\" y=\"63\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 jaunes</text><rect x=\"190\" y=\"89\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"100\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 bleus</text><text x=\"190\" y=\"134\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">8 secteurs</text><text x=\"160\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 secteurs verts sur 8 secteurs</text><text x=\"160\" y=\"231\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">2/8 = 1/4</text></svg>",
+  "roue8_non_vert": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 249\" width=\"320\" height=\"249\"><path d=\"M92 8L108 8L100 24Z\" fill=\"#263b80\"/><path d=\"M100 100L100 22A78 78 0 0 1 155.2 44.8Z\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L155.2 44.8A78 78 0 0 1 178 100Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L178 100A78 78 0 0 1 155.2 155.2Z\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L155.2 155.2A78 78 0 0 1 100 178Z\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L100 178A78 78 0 0 1 44.8 155.2Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L44.8 155.2A78 78 0 0 1 22 100Z\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L22 100A78 78 0 0 1 44.8 44.8Z\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L44.8 44.8A78 78 0 0 1 100 22Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"118.5\" y=\"60.3\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">B</text><text x=\"144.7\" y=\"86.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1d2433\">J</text><text x=\"118.5\" y=\"149.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">B</text><text x=\"81.5\" y=\"149.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1d2433\">J</text><text x=\"55.3\" y=\"123.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">B</text><text x=\"81.5\" y=\"60.3\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1d2433\">J</text><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"37\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"48\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 verts</text><rect x=\"190\" y=\"63\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 jaunes</text><rect x=\"190\" y=\"89\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"100\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3 bleus</text><text x=\"190\" y=\"134\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">8 secteurs</text><text x=\"160\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">6 secteurs ne sont pas verts</text><text x=\"160\" y=\"231\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">6/8 = 3/4</text></svg>",
+  "roue6": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 249\" width=\"320\" height=\"249\"><path d=\"M92 8L108 8L100 24Z\" fill=\"#263b80\"/><path d=\"M100 100L100 22A78 78 0 0 1 167.5 61Z\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L167.5 61A78 78 0 0 1 167.5 139Z\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L167.5 139A78 78 0 0 1 100 178Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><path d=\"M100 100L100 178A78 78 0 0 1 32.5 139Z\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L32.5 139A78 78 0 0 1 32.5 61Z\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L32.5 61A78 78 0 0 1 100 22Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\" opacity=\"0.28\"/><text x=\"124.2\" y=\"63.1\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">R</text><text x=\"148.4\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">R</text><text x=\"75.8\" y=\"146.9\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">R</text><text x=\"51.6\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">R</text><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"37\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"48\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">4 rouges</text><rect x=\"190\" y=\"63\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 jaunes</text><text x=\"190\" y=\"108\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">6 secteurs</text><text x=\"160\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">4 secteurs rouges sur 6 secteurs</text><text x=\"160\" y=\"231\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">4/6 = 2/3</text></svg>",
+  "roue5": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 249\" width=\"320\" height=\"249\"><path d=\"M92 8L108 8L100 24Z\" fill=\"#263b80\"/><path d=\"M100 100L100 22A78 78 0 0 1 174.2 75.9Z\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L174.2 75.9A78 78 0 0 1 145.8 163.1Z\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L145.8 163.1A78 78 0 0 1 54.2 163.1Z\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L54.2 163.1A78 78 0 0 1 25.8 75.9Z\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M100 100L25.8 75.9A78 78 0 0 1 100 22Z\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"128.4\" y=\"65.9\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">R</text><text x=\"146\" y=\"119.9\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1d2433\">J</text><text x=\"100\" y=\"153.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">V</text><text x=\"54\" y=\"119.9\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">B</text><text x=\"71.6\" y=\"65.9\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\">O</text><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"37\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#d64545\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"48\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1 rouge</text><rect x=\"190\" y=\"63\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f2c230\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1 jaune</text><rect x=\"190\" y=\"89\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#2f9e5b\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"100\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1 vert</text><rect x=\"190\" y=\"115\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"126\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1 bleu</text><rect x=\"190\" y=\"141\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"212\" y=\"152\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1 orange</text><text x=\"190\" y=\"186\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">5 secteurs</text><text x=\"160\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Chaque secteur a la même chance</text><text x=\"160\" y=\"231\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">1/5</text></svg>",
+  "cartes": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 235\" width=\"320\" height=\"235\"><rect x=\"14\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">multiples de 5</text><rect x=\"24\" y=\"36\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"48\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">1</text><rect x=\"80\" y=\"36\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"104\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">2</text><rect x=\"136\" y=\"36\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"160\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">3</text><rect x=\"192\" y=\"36\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"216\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">4</text><rect x=\"248\" y=\"36\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"272\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">5</text><rect x=\"24\" y=\"110\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"48\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">6</text><rect x=\"80\" y=\"110\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"104\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">7</text><rect x=\"136\" y=\"110\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">8</text><rect x=\"192\" y=\"110\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"216\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">9</text><rect x=\"248\" y=\"110\" width=\"48\" height=\"62\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"272\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#263b80\">10</text><text x=\"160\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 cartes sur 10 : 5 et 10</text><text x=\"160\" y=\"217\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">2/10 = 1/5</text></svg>",
+  "lettres_voyelles": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 157\" width=\"320\" height=\"157\"><rect x=\"14\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">voyelles : O, A, I, I, E</text><rect x=\"14\" y=\"25\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#ffffff\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"36\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">consonnes</text><rect x=\"18\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"30\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">P</text><rect x=\"44\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"56\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">R</text><rect x=\"70\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"82\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">O</text><rect x=\"96\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"108\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">B</text><rect x=\"122\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"134\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">A</text><rect x=\"148\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"160\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">B</text><rect x=\"174\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"186\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">I</text><rect x=\"200\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"212\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">L</text><rect x=\"226\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"238\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">I</text><rect x=\"252\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"264\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">T</text><rect x=\"278\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"290\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">E</text><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5 voyelles sur 11 lettres</text><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">5/11</text></svg>",
+  "lettres_b": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 157\" width=\"320\" height=\"157\"><rect x=\"14\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fde0b8\" stroke=\"#8a91a6\" stroke-width=\"1\"/><text x=\"34\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">la lettre B</text><rect x=\"18\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"30\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">P</text><rect x=\"44\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"56\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">R</text><rect x=\"70\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"82\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">O</text><rect x=\"96\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"108\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">B</text><rect x=\"122\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"134\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">A</text><rect x=\"148\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"160\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">B</text><rect x=\"174\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"186\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">I</text><rect x=\"200\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"212\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">L</text><rect x=\"226\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"238\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">I</text><rect x=\"252\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"264\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">T</text><rect x=\"278\" y=\"54\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"290\" y=\"77\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#263b80\">E</text><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2 lettres B sur 11 lettres</text><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">2/11</text></svg>",
+  "classe": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 219\" width=\"320\" height=\"219\"><circle cx=\"36\" cy=\"28\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"36\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"66\" cy=\"28\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"66\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"96\" cy=\"28\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"96\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"126\" cy=\"28\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"126\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"156\" cy=\"28\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"156\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"36\" cy=\"58\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"36\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"66\" cy=\"58\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"66\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"96\" cy=\"58\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"96\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"126\" cy=\"58\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"126\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"156\" cy=\"58\" r=\"12\" fill=\"#e8862a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"156\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">F</text><circle cx=\"36\" cy=\"88\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"36\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"66\" cy=\"88\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"66\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"96\" cy=\"88\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"96\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"126\" cy=\"88\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"126\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"156\" cy=\"88\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"156\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"36\" cy=\"118\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"36\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"66\" cy=\"118\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"66\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"96\" cy=\"118\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"96\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"126\" cy=\"118\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"126\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"156\" cy=\"118\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"156\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"36\" cy=\"148\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"36\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"66\" cy=\"148\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"66\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"96\" cy=\"148\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"96\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"126\" cy=\"148\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"126\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"156\" cy=\"148\" r=\"12\" fill=\"#2f6fdb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/><text x=\"156\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">G</text><circle cx=\"197\" cy=\"40\" r=\"7\" fill=\"#e8862a\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"210\" y=\"44\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">10 filles</text><circle cx=\"197\" cy=\"66\" r=\"7\" fill=\"#2f6fdb\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"210\" y=\"70\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">15 garçons</text><text x=\"190\" y=\"100\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Total : 25 élèves</text><text x=\"160\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">10 filles sur 25 élèves</text><text x=\"160\" y=\"201\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">10/25 = 2/5</text></svg>",
+  "formule_proba": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 163\" width=\"320\" height=\"163\"><text x=\"14\" y=\"70\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#263b80\">p(A) =</text><line x1=\"112\" y1=\"66\" x2=\"308\" y2=\"66\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"210\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">nombre d'issues favorables</text><text x=\"210\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">nombre d'issues possibles</text><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Exemple : dé, A = « nombre pair »</text><text x=\"160\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">p(A) = 3/6 = 1/2</text></svg>",
+  "formule_freq": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 163\" width=\"320\" height=\"163\"><text x=\"14\" y=\"70\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#263b80\">fréquence =</text><line x1=\"112\" y1=\"66\" x2=\"308\" y2=\"66\" stroke=\"#263b80\" stroke-width=\"2\"/><text x=\"210\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">nombre de fois où il a lieu</text><text x=\"210\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">nombre total d'essais</text><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Exemple : 8 six en 40 lancers</text><text x=\"160\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">8 ÷ 40 = 0,2</text></svg>",
+  "somme_abc": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 176\" width=\"320\" height=\"176\"><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Somme des probabilités</text><rect x=\"30\" y=\"40\" width=\"52\" height=\"36\" rx=\"0\" fill=\"#9db7f0\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"56\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">A</text><text x=\"56\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,2</text><rect x=\"82\" y=\"40\" width=\"130\" height=\"36\" rx=\"0\" fill=\"#f7c588\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"147\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">B</text><text x=\"147\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,5</text><rect x=\"212\" y=\"40\" width=\"78\" height=\"36\" rx=\"0\" fill=\"#9ed8b3\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"251\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">C</text><text x=\"251\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,3</text><path d=\"M30 108V116H290V108\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"1.8\"/><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Total : 1</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,2 + 0,5 + 0,3 = 1</text></svg>",
+  "somme_de": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 193\" width=\"320\" height=\"193\"><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Dé truqué : somme des probabilités</text><rect x=\"30\" y=\"40\" width=\"39\" height=\"36\" rx=\"0\" fill=\"#9db7f0\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"49.5\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><text x=\"49.5\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,15</text><rect x=\"69\" y=\"40\" width=\"39\" height=\"36\" rx=\"0\" fill=\"#f7c588\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"88.5\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><text x=\"88.5\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,15</text><rect x=\"108\" y=\"40\" width=\"39\" height=\"36\" rx=\"0\" fill=\"#9ed8b3\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"127.5\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><text x=\"127.5\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,15</text><rect x=\"147\" y=\"40\" width=\"39\" height=\"36\" rx=\"0\" fill=\"#eeb0cb\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"166.5\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">4</text><text x=\"166.5\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,15</text><rect x=\"186\" y=\"40\" width=\"39\" height=\"36\" rx=\"0\" fill=\"#c3b8f0\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"205.5\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">5</text><text x=\"205.5\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,15</text><rect x=\"225\" y=\"40\" width=\"65\" height=\"36\" rx=\"0\" fill=\"#f0e08a\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"257.5\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">6</text><text x=\"257.5\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">0,25</text><path d=\"M30 108V116H290V108\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"1.8\"/><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Total : 1</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5 × 0,15 = 0,75</text><text x=\"160\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">p(6) = 1 − 0,75 = 0,25</text></svg>",
+  "somme_frac": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 193\" width=\"320\" height=\"193\"><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Somme des probabilités</text><rect x=\"30\" y=\"40\" width=\"130\" height=\"36\" rx=\"0\" fill=\"#9db7f0\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"95\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">1</text><text x=\"95\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1/2</text><rect x=\"160\" y=\"40\" width=\"86.7\" height=\"36\" rx=\"0\" fill=\"#f7c588\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"203.3\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">2</text><text x=\"203.3\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1/3</text><rect x=\"246.7\" y=\"40\" width=\"43.3\" height=\"36\" rx=\"0\" fill=\"#9ed8b3\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"268.3\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">3</text><text x=\"268.3\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1/6</text><path d=\"M30 108V116H290V108\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"1.8\"/><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Total : 1</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">1/2 + 1/3 = 5/6</text><text x=\"160\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">p(3) = 1 − 5/6 = 1/6</text></svg>",
+  "contraire": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 193\" width=\"320\" height=\"193\"><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Événement contraire</text><rect x=\"30\" y=\"40\" width=\"78\" height=\"36\" rx=\"0\" fill=\"#9db7f0\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"69\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">A</text><text x=\"69\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">p(A) = 0,3</text><rect x=\"108\" y=\"40\" width=\"182\" height=\"36\" rx=\"0\" fill=\"#f7c588\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"199\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">non A</text><text x=\"199\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">p(non A) = 0,7</text><path d=\"M30 108V116H290V108\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"1.8\"/><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Total : 1</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">p(non A) = 1 − p(A)</text><text x=\"160\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">1 − 0,3 = 0,7</text></svg>",
+  "contraire_def": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 193\" width=\"320\" height=\"193\"><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Événement contraire</text><rect x=\"30\" y=\"40\" width=\"104\" height=\"36\" rx=\"0\" fill=\"#9db7f0\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"82\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">A</text><text x=\"82\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">A se réalise</text><rect x=\"134\" y=\"40\" width=\"156\" height=\"36\" rx=\"0\" fill=\"#f7c588\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"212\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">non A</text><text x=\"212\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">A ne se réalise pas</text><path d=\"M30 108V116H290V108\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"1.8\"/><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Total : 1</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Le contraire de A se réalise</text><text x=\"160\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">exactement quand A ne se réalise pas</text></svg>",
+  "contraire_gagner": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 193\" width=\"320\" height=\"193\"><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Jeu sans match nul</text><rect x=\"30\" y=\"40\" width=\"104\" height=\"36\" rx=\"0\" fill=\"#9db7f0\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"82\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">gagner</text><text x=\"82\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">2/5</text><rect x=\"134\" y=\"40\" width=\"156\" height=\"36\" rx=\"0\" fill=\"#f7c588\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"212\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d2433\">perdre</text><text x=\"212\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">3/5</text><path d=\"M30 108V116H290V108\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"1.8\"/><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#263b80\">Total : 1</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">p(perdre) = 1 − p(gagner)</text><text x=\"160\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">1 − 2/5 = 3/5</text></svg>",
+  "freq_courbe": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 267\" width=\"320\" height=\"267\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">Fréquence de Pile (exemple de résultats)</text><line x1=\"50\" y1=\"170\" x2=\"306\" y2=\"170\" stroke=\"#dde1ee\" stroke-width=\"1\"/><text x=\"44\" y=\"174\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">0,3</text><line x1=\"50\" y1=\"115.6\" x2=\"306\" y2=\"115.6\" stroke=\"#dde1ee\" stroke-width=\"1\"/><text x=\"44\" y=\"119.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">0,5</text><line x1=\"50\" y1=\"61.2\" x2=\"306\" y2=\"61.2\" stroke=\"#dde1ee\" stroke-width=\"1\"/><text x=\"44\" y=\"65.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">0,7</text><path d=\"M50 30V170H306\" fill=\"none\" stroke=\"#8a91a6\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"115.6\" x2=\"306\" y2=\"115.6\" stroke=\"#e8862a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"306\" y=\"131.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#b45309\">probabilité = 0,5</text><polyline points=\"60,61.2 108,99.3 156,121 204,112.3 252,116.4 300,115.6\" fill=\"none\" stroke=\"#263b80\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"61.2\" r=\"4.5\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"60\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">10</text><circle cx=\"108\" cy=\"99.3\" r=\"4.5\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"108\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">50</text><circle cx=\"156\" cy=\"121\" r=\"4.5\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"156\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">100</text><circle cx=\"204\" cy=\"112.3\" r=\"4.5\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"204\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">500</text><circle cx=\"252\" cy=\"116.4\" r=\"4.5\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"252\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">1000</text><circle cx=\"300\" cy=\"115.6\" r=\"4.5\" fill=\"#263b80\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"300\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1d2433\">5000</text><text x=\"178\" y=\"204\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#8a91a6\">Nombre de lancers</text><text x=\"160\" y=\"232\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Avec beaucoup de lancers, la fréquence</text><text x=\"160\" y=\"249\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">se stabilise près de la probabilité</text></svg>",
+  "freq_20": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 133\" width=\"320\" height=\"133\"><circle cx=\"34\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"34\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"62\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"62\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"90\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"90\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"118\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"118\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"146\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"146\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"174\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"174\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"202\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"202\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"230\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"230\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"258\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"258\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"286\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"286\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"34\" cy=\"58\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"34\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"62\" cy=\"58\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"62\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"90\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"90\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"118\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"118\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"146\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"146\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"174\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"174\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"202\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"202\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"230\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"230\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"258\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"258\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"286\" cy=\"58\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"286\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><text x=\"160\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">12 Pile sur 20 lancers</text><text x=\"160\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">fréquence = 12 ÷ 20 = 0,6</text></svg>",
+  "freq_10": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 103\" width=\"320\" height=\"103\"><circle cx=\"34\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"34\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"62\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"62\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"90\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"90\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"118\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"118\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"146\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"146\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"174\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"174\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"202\" cy=\"28\" r=\"11\" fill=\"#2f6fdb\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"202\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\">P</text><circle cx=\"230\" cy=\"28\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"230\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"258\" cy=\"28\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"258\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><circle cx=\"286\" cy=\"28\" r=\"11\" fill=\"#ffffff\" stroke=\"#2f6fdb\" stroke-width=\"1.8\"/><text x=\"286\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f6fdb\">F</text><text x=\"160\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Sur 10 lancers : 7 Pile (fréquence 0,7)</text><text x=\"160\" y=\"85\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">La probabilité de Pile reste 0,5</text></svg>",
+  "sans_memoire": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 162\" width=\"320\" height=\"162\"><rect x=\"14\" y=\"22\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#263b80\">4</text><text x=\"34\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8a91a6\">1</text><rect x=\"64\" y=\"22\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"84\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#263b80\">1</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8a91a6\">2</text><rect x=\"114\" y=\"22\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"134\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#263b80\">3</text><text x=\"134\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8a91a6\">3</text><rect x=\"164\" y=\"22\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"184\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#263b80\">5</text><text x=\"184\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8a91a6\">4</text><rect x=\"214\" y=\"22\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#ffffff\" stroke=\"#263b80\" stroke-width=\"1.5\"/><text x=\"234\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#263b80\">2</text><text x=\"234\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8a91a6\">5</text><rect x=\"264\" y=\"22\" width=\"40\" height=\"40\" rx=\"7\" fill=\"#fde0b8\" stroke=\"#e8862a\" stroke-width=\"2.5\"/><text x=\"284\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#263b80\">?</text><text x=\"284\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8a91a6\">6e</text><text x=\"160\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">5 lancers sans obtenir de 6.</text><text x=\"160\" y=\"127\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1d2433\">Le dé n'a pas de mémoire :</text><text x=\"160\" y=\"144\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#263b80\">1 chance sur 6 au lancer suivant</text></svg>"
+ },
+ "questions": [
+  {
+   "id": "p01",
+   "question": "Expérience aléatoire : de quoi s'agit-il ?",
+   "reponses": [
+    {
+     "texte": "Une expérience dont le résultat dépend du hasard",
+     "correcte": true
+    },
+    {
+     "texte": "Une expérience dont le résultat est connu d'avance",
+     "correcte": false
+    },
+    {
+     "texte": "Une expérience qu'on ne peut faire qu'une seule fois",
+     "correcte": false
+    }
+   ],
+   "explication": "Dans une expérience aléatoire, on ne peut pas prévoir le résultat : il dépend du hasard.",
+   "schema": "de_issues"
+  },
+  {
+   "id": "p02",
+   "question": "Issue : qu'appelle-t-on une issue d'une expérience aléatoire ?",
+   "reponses": [
+    {
+     "texte": "Un résultat possible de l'expérience",
+     "correcte": true
+    },
+    {
+     "texte": "Le nombre de fois où on répète l'expérience",
+     "correcte": false
+    },
+    {
+     "texte": "La probabilité d'un événement",
+     "correcte": false
+    }
+   ],
+   "explication": "Obtenir 5 en lançant un dé est une issue de cette expérience.",
+   "schema": "de_issues"
+  },
+  {
+   "id": "p03",
+   "question": "Dé à 6 faces : combien y a-t-il d'issues possibles quand on le lance ?",
+   "reponses": [
+    {
+     "texte": "6",
+     "correcte": true
+    },
+    {
+     "texte": "3",
+     "correcte": false
+    },
+    {
+     "texte": "12",
+     "correcte": false
+    }
+   ],
+   "explication": "Les issues sont 1, 2, 3, 4, 5 et 6.",
+   "schema": "de_issues"
+  },
+  {
+   "id": "p04",
+   "question": "Pièce de monnaie : combien y a-t-il d'issues possibles quand on la lance ?",
+   "reponses": [
+    {
+     "texte": "2",
+     "correcte": true
+    },
+    {
+     "texte": "1",
+     "correcte": false
+    },
+    {
+     "texte": "4",
+     "correcte": false
+    }
+   ],
+   "explication": "Les deux issues sont Pile et Face.",
+   "schema": "piece"
+  },
+  {
+   "id": "p05",
+   "question": "Événement : on lance un dé à 6 faces. Quelles issues réalisent l'événement « obtenir un nombre pair » ?",
+   "reponses": [
+    {
+     "texte": "2, 4 et 6",
+     "correcte": true
+    },
+    {
+     "texte": "1, 3 et 5",
+     "correcte": false
+    },
+    {
+     "texte": "2, 3 et 5",
+     "correcte": false
+    }
+   ],
+   "explication": "Les nombres pairs d'un dé sont 2, 4 et 6.",
+   "schema": "de_pair"
+  },
+  {
+   "id": "p06",
+   "question": "Événement : on lance un dé à 6 faces. Quelles issues réalisent l'événement « obtenir un multiple de 3 » ?",
+   "reponses": [
+    {
+     "texte": "3 et 6",
+     "correcte": true
+    },
+    {
+     "texte": "3 seulement",
+     "correcte": false
+    },
+    {
+     "texte": "1, 3 et 6",
+     "correcte": false
+    }
+   ],
+   "explication": "Les multiples de 3 sur un dé sont 3 (3 × 1) et 6 (3 × 2).",
+   "schema": "de_mult3"
+  },
+  {
+   "id": "p07",
+   "question": "Événement certain : quelle est sa probabilité ?",
+   "reponses": [
+    {
+     "texte": "1",
+     "correcte": true
+    },
+    {
+     "texte": "0",
+     "correcte": false
+    },
+    {
+     "texte": "0,5",
+     "correcte": false
+    }
+   ],
+   "explication": "Un événement certain se réalise toujours : sa probabilité est 1.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p08",
+   "question": "Événement impossible : quelle est sa probabilité ?",
+   "reponses": [
+    {
+     "texte": "0",
+     "correcte": true
+    },
+    {
+     "texte": "1",
+     "correcte": false
+    },
+    {
+     "texte": "0,5",
+     "correcte": false
+    }
+   ],
+   "explication": "Un événement impossible ne se réalise jamais : sa probabilité est 0.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p09",
+   "question": "Événement impossible : on lance un dé à 6 faces. Lequel de ces événements est impossible ?",
+   "reponses": [
+    {
+     "texte": "Obtenir un nombre supérieur à 6",
+     "correcte": true
+    },
+    {
+     "texte": "Obtenir un nombre inférieur à 6",
+     "correcte": false
+    },
+    {
+     "texte": "Obtenir un nombre pair",
+     "correcte": false
+    }
+   ],
+   "explication": "Aucune face ne porte un nombre plus grand que 6 : cet événement ne peut pas se réaliser.",
+   "schema": "de_aucun"
+  },
+  {
+   "id": "p10",
+   "question": "Événement certain : on lance un dé à 6 faces. Lequel de ces événements est certain ?",
+   "reponses": [
+    {
+     "texte": "Obtenir un nombre inférieur à 7",
+     "correcte": true
+    },
+    {
+     "texte": "Obtenir un nombre pair",
+     "correcte": false
+    },
+    {
+     "texte": "Obtenir un nombre supérieur à 3",
+     "correcte": false
+    }
+   ],
+   "explication": "Toutes les faces portent un nombre inférieur à 7 : l'événement se réalise toujours.",
+   "schema": "de_tous"
+  },
+  {
+   "id": "p11",
+   "question": "Probabilité : entre quelles valeurs est-elle toujours comprise ?",
+   "reponses": [
+    {
+     "texte": "0 et 1",
+     "correcte": true
+    },
+    {
+     "texte": "−1 et 1",
+     "correcte": false
+    },
+    {
+     "texte": "0 et 100",
+     "correcte": false
+    }
+   ],
+   "explication": "Une probabilité est un nombre compris entre 0 et 1.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p12",
+   "question": "Probabilité : lequel de ces nombres ne peut pas être une probabilité ?",
+   "reponses": [
+    {
+     "texte": "1,3",
+     "correcte": true
+    },
+    {
+     "texte": "0,07",
+     "correcte": false
+    },
+    {
+     "texte": "4/5",
+     "correcte": false
+    }
+   ],
+   "explication": "Une probabilité ne dépasse jamais 1 : 1,3 est trop grand.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p13",
+   "question": "Probabilité : que signifie une probabilité égale à 0,5 ?",
+   "reponses": [
+    {
+     "texte": "Une chance sur deux",
+     "correcte": true
+    },
+    {
+     "texte": "Une chance sur cinq",
+     "correcte": false
+    },
+    {
+     "texte": "Une chance sur dix",
+     "correcte": false
+    }
+   ],
+   "explication": "0,5 est égal à 1/2 : une chance sur deux.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p14",
+   "question": "Probabilité : quel pourcentage correspond à une probabilité de 0,25 ?",
+   "reponses": [
+    {
+     "texte": "25 %",
+     "correcte": true
+    },
+    {
+     "texte": "2,5 %",
+     "correcte": false
+    },
+    {
+     "texte": "75 %",
+     "correcte": false
+    }
+   ],
+   "explication": "0,25 = 25/100, soit 25 %.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p15",
+   "question": "Probabilité : plus elle est proche de 1, plus l'événement est…",
+   "reponses": [
+    {
+     "texte": "probable",
+     "correcte": true
+    },
+    {
+     "texte": "rare",
+     "correcte": false
+    },
+    {
+     "texte": "impossible",
+     "correcte": false
+    }
+   ],
+   "explication": "Une probabilité proche de 1 signifie que l'événement se réalise presque toujours.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p16",
+   "question": "Probabilité : laquelle de ces valeurs correspond à un événement très peu probable ?",
+   "reponses": [
+    {
+     "texte": "0,02",
+     "correcte": true
+    },
+    {
+     "texte": "0,5",
+     "correcte": false
+    },
+    {
+     "texte": "0,98",
+     "correcte": false
+    }
+   ],
+   "explication": "0,02 est très proche de 0 : l'événement se réalise très rarement.",
+   "schema": "echelle"
+  },
+  {
+   "id": "p17",
+   "question": "Équiprobabilité : que signifie « les issues sont équiprobables » ?",
+   "reponses": [
+    {
+     "texte": "Toutes les issues ont la même probabilité",
+     "correcte": true
+    },
+    {
+     "texte": "Une seule issue est possible",
+     "correcte": false
+    },
+    {
+     "texte": "Il y a exactement deux issues",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec un dé équilibré, chaque face a autant de chances de sortir que les autres.",
+   "schema": "de_issues"
+  },
+  {
+   "id": "p18",
+   "question": "Équiprobabilité : quelle formule donne la probabilité d'un événement quand les issues sont équiprobables ?",
+   "reponses": [
+    {
+     "texte": "Nombre d'issues favorables ÷ nombre d'issues possibles",
+     "correcte": true
+    },
+    {
+     "texte": "Nombre d'issues possibles ÷ nombre d'issues favorables",
+     "correcte": false
+    },
+    {
+     "texte": "Nombre d'issues favorables × nombre d'issues possibles",
+     "correcte": false
+    }
+   ],
+   "explication": "On divise le nombre d'issues qui réalisent l'événement par le nombre total d'issues.",
+   "schema": "formule_proba"
+  },
+  {
+   "id": "p19",
+   "question": "Dé équilibré à 6 faces : quelle est la probabilité d'obtenir un 4 ?",
+   "reponses": [
+    {
+     "texte": "1/6",
+     "correcte": true
+    },
+    {
+     "texte": "1/4",
+     "correcte": false
+    },
+    {
+     "texte": "4/6",
+     "correcte": false
+    }
+   ],
+   "explication": "Une face sur six porte le 4 : probabilité 1/6.",
+   "schema": "de_un4"
+  },
+  {
+   "id": "p20",
+   "question": "Dé équilibré à 6 faces : quelle est la probabilité d'obtenir un nombre pair ?",
+   "reponses": [
+    {
+     "texte": "1/2",
+     "correcte": true
+    },
+    {
+     "texte": "1/3",
+     "correcte": false
+    },
+    {
+     "texte": "1/6",
+     "correcte": false
+    }
+   ],
+   "explication": "3 faces sur 6 sont paires : 3/6 = 1/2.",
+   "schema": "de_pair"
+  },
+  {
+   "id": "p21",
+   "question": "Dé équilibré à 6 faces : quelle est la probabilité d'obtenir un multiple de 3 ?",
+   "reponses": [
+    {
+     "texte": "1/3",
+     "correcte": true
+    },
+    {
+     "texte": "1/6",
+     "correcte": false
+    },
+    {
+     "texte": "1/2",
+     "correcte": false
+    }
+   ],
+   "explication": "Les multiples de 3 sont 3 et 6 : 2/6 = 1/3.",
+   "schema": "de_mult3"
+  },
+  {
+   "id": "p22",
+   "question": "Dé équilibré à 6 faces : quelle est la probabilité d'obtenir un nombre inférieur ou égal à 5 ?",
+   "reponses": [
+    {
+     "texte": "5/6",
+     "correcte": true
+    },
+    {
+     "texte": "1/6",
+     "correcte": false
+    },
+    {
+     "texte": "4/6",
+     "correcte": false
+    }
+   ],
+   "explication": "Les faces 1, 2, 3, 4 et 5 conviennent : 5 faces sur 6.",
+   "schema": "de_inf5"
+  },
+  {
+   "id": "p23",
+   "question": "Dé équilibré à 6 faces : quelle est la probabilité d'obtenir un nombre strictement supérieur à 2 ?",
+   "reponses": [
+    {
+     "texte": "2/3",
+     "correcte": true
+    },
+    {
+     "texte": "1/3",
+     "correcte": false
+    },
+    {
+     "texte": "1/2",
+     "correcte": false
+    }
+   ],
+   "explication": "Les faces 3, 4, 5 et 6 conviennent : 4/6 = 2/3.",
+   "schema": "de_sup2"
+  },
+  {
+   "id": "p24",
+   "question": "Urne : elle contient 10 boules identiques au toucher : 3 rouges, 5 bleues et 2 vertes. On tire une boule au hasard. Quelle est la probabilité qu'elle soit rouge ?",
+   "reponses": [
+    {
+     "texte": "3/10",
+     "correcte": true
+    },
+    {
+     "texte": "3/7",
+     "correcte": false
+    },
+    {
+     "texte": "1/3",
+     "correcte": false
+    }
+   ],
+   "explication": "3 boules rouges sur 10 boules : 3/10.",
+   "schema": "urne_rouge"
+  },
+  {
+   "id": "p25",
+   "question": "Urne : elle contient 10 boules identiques au toucher : 3 rouges, 5 bleues et 2 vertes. On tire une boule au hasard. Quelle est la probabilité qu'elle soit verte ?",
+   "reponses": [
+    {
+     "texte": "1/5",
+     "correcte": true
+    },
+    {
+     "texte": "1/3",
+     "correcte": false
+    },
+    {
+     "texte": "2/8",
+     "correcte": false
+    }
+   ],
+   "explication": "2 boules vertes sur 10 boules : 2/10 = 1/5.",
+   "schema": "urne_verte"
+  },
+  {
+   "id": "p26",
+   "question": "Urne : elle contient 10 boules identiques au toucher : 3 rouges, 5 bleues et 2 vertes. On tire une boule au hasard. Quelle est la probabilité qu'elle soit rouge ou verte ?",
+   "reponses": [
+    {
+     "texte": "1/2",
+     "correcte": true
+    },
+    {
+     "texte": "3/10",
+     "correcte": false
+    },
+    {
+     "texte": "1/5",
+     "correcte": false
+    }
+   ],
+   "explication": "3 rouges + 2 vertes = 5 boules favorables sur 10 : 5/10 = 1/2.",
+   "schema": "urne_rouge_verte"
+  },
+  {
+   "id": "p27",
+   "question": "Urne : elle contient 4 boules rouges et 6 boules noires, identiques au toucher. On tire une boule au hasard. Quelle est la probabilité qu'elle soit noire ?",
+   "reponses": [
+    {
+     "texte": "3/5",
+     "correcte": true
+    },
+    {
+     "texte": "2/5",
+     "correcte": false
+    },
+    {
+     "texte": "3/2",
+     "correcte": false
+    }
+   ],
+   "explication": "6 boules noires sur 10 boules : 6/10 = 3/5.",
+   "schema": "urne_4_6"
+  },
+  {
+   "id": "p28",
+   "question": "Roue : elle est partagée en 8 secteurs identiques, dont 2 sont verts. On la fait tourner. Quelle est la probabilité que la flèche s'arrête sur un secteur vert ?",
+   "reponses": [
+    {
+     "texte": "1/4",
+     "correcte": true
+    },
+    {
+     "texte": "1/2",
+     "correcte": false
+    },
+    {
+     "texte": "2/6",
+     "correcte": false
+    }
+   ],
+   "explication": "2 secteurs verts sur 8 secteurs : 2/8 = 1/4.",
+   "schema": "roue8"
+  },
+  {
+   "id": "p29",
+   "question": "Roue : elle est partagée en 6 secteurs identiques, dont 4 rouges et 2 jaunes. On la fait tourner. Quelle est la probabilité que la flèche s'arrête sur un secteur rouge ?",
+   "reponses": [
+    {
+     "texte": "2/3",
+     "correcte": true
+    },
+    {
+     "texte": "1/3",
+     "correcte": false
+    },
+    {
+     "texte": "1/2",
+     "correcte": false
+    }
+   ],
+   "explication": "4 secteurs rouges sur 6 secteurs : 4/6 = 2/3.",
+   "schema": "roue6"
+  },
+  {
+   "id": "p30",
+   "question": "Roue : elle est partagée en 5 secteurs identiques. On la fait tourner. Quelle est la probabilité que la flèche s'arrête sur un secteur précis ?",
+   "reponses": [
+    {
+     "texte": "1/5",
+     "correcte": true
+    },
+    {
+     "texte": "1/4",
+     "correcte": false
+    },
+    {
+     "texte": "5",
+     "correcte": false
+    }
+   ],
+   "explication": "Les 5 secteurs sont identiques : chacun a une chance sur 5.",
+   "schema": "roue5"
+  },
+  {
+   "id": "p31",
+   "question": "Cartes : on tire au hasard une carte parmi 10 cartes numérotées de 1 à 10. Quelle est la probabilité d'obtenir un multiple de 5 ?",
+   "reponses": [
+    {
+     "texte": "1/5",
+     "correcte": true
+    },
+    {
+     "texte": "1/2",
+     "correcte": false
+    },
+    {
+     "texte": "1/10",
+     "correcte": false
+    }
+   ],
+   "explication": "Les multiples de 5 sont 5 et 10 : 2/10 = 1/5.",
+   "schema": "cartes"
+  },
+  {
+   "id": "p32",
+   "question": "Lettres : on choisit au hasard une lettre du mot PROBABILITE. Quelle est la probabilité que ce soit une voyelle ?",
+   "reponses": [
+    {
+     "texte": "5/11",
+     "correcte": true
+    },
+    {
+     "texte": "6/11",
+     "correcte": false
+    },
+    {
+     "texte": "5/6",
+     "correcte": false
+    }
+   ],
+   "explication": "Le mot a 11 lettres dont 5 voyelles (O, A, I, I, E) : 5/11.",
+   "schema": "lettres_voyelles"
+  },
+  {
+   "id": "p33",
+   "question": "Lettres : on choisit au hasard une lettre du mot PROBABILITE. Quelle est la probabilité que ce soit la lettre B ?",
+   "reponses": [
+    {
+     "texte": "2/11",
+     "correcte": true
+    },
+    {
+     "texte": "1/11",
+     "correcte": false
+    },
+    {
+     "texte": "2/26",
+     "correcte": false
+    }
+   ],
+   "explication": "Le mot a 11 lettres dont 2 B : 2/11.",
+   "schema": "lettres_b"
+  },
+  {
+   "id": "p34",
+   "question": "Classe : dans une classe de 25 élèves, il y a 10 filles. On choisit un élève au hasard. Quelle est la probabilité que ce soit une fille ?",
+   "reponses": [
+    {
+     "texte": "2/5",
+     "correcte": true
+    },
+    {
+     "texte": "2/3",
+     "correcte": false
+    },
+    {
+     "texte": "1/10",
+     "correcte": false
+    }
+   ],
+   "explication": "10 filles sur 25 élèves : 10/25 = 2/5.",
+   "schema": "classe"
+  },
+  {
+   "id": "p35",
+   "question": "Probabilité : quelle est la somme des probabilités de toutes les issues d'une expérience aléatoire ?",
+   "reponses": [
+    {
+     "texte": "1",
+     "correcte": true
+    },
+    {
+     "texte": "0",
+     "correcte": false
+    },
+    {
+     "texte": "2",
+     "correcte": false
+    }
+   ],
+   "explication": "Une des issues se réalise forcément : la somme de toutes les probabilités est 1.",
+   "schema": "somme_abc"
+  },
+  {
+   "id": "p36",
+   "question": "Probabilité : une expérience a 3 issues A, B et C. On sait que p(A) = 0,2 et p(B) = 0,5. Quelle est la probabilité de C ?",
+   "reponses": [
+    {
+     "texte": "0,3",
+     "correcte": true
+    },
+    {
+     "texte": "0,7",
+     "correcte": false
+    },
+    {
+     "texte": "0,2",
+     "correcte": false
+    }
+   ],
+   "explication": "La somme vaut 1 : 1 − 0,2 − 0,5 = 0,3.",
+   "schema": "somme_abc"
+  },
+  {
+   "id": "p37",
+   "question": "Dé truqué : p(1) = p(2) = p(3) = p(4) = p(5) = 0,15. Quelle est la probabilité d'obtenir 6 ?",
+   "reponses": [
+    {
+     "texte": "0,25",
+     "correcte": true
+    },
+    {
+     "texte": "0,15",
+     "correcte": false
+    },
+    {
+     "texte": "0,75",
+     "correcte": false
+    }
+   ],
+   "explication": "5 × 0,15 = 0,75, puis 1 − 0,75 = 0,25.",
+   "schema": "somme_de"
+  },
+  {
+   "id": "p38",
+   "question": "Probabilité : une expérience a 3 issues. On sait que p(1) = 1/2 et p(2) = 1/3. Quelle est la probabilité de l'issue 3 ?",
+   "reponses": [
+    {
+     "texte": "1/6",
+     "correcte": true
+    },
+    {
+     "texte": "1/5",
+     "correcte": false
+    },
+    {
+     "texte": "5/6",
+     "correcte": false
+    }
+   ],
+   "explication": "1/2 + 1/3 = 5/6, puis 1 − 5/6 = 1/6.",
+   "schema": "somme_frac"
+  },
+  {
+   "id": "p39",
+   "question": "Événement contraire : quelle est la définition du contraire d'un événement A ?",
+   "reponses": [
+    {
+     "texte": "L'événement qui se réalise quand A ne se réalise pas",
+     "correcte": true
+    },
+    {
+     "texte": "L'événement qui se réalise en même temps que A",
+     "correcte": false
+    },
+    {
+     "texte": "L'événement qui a la même probabilité que A",
+     "correcte": false
+    }
+   ],
+   "explication": "Le contraire de A se réalise exactement quand A ne se réalise pas.",
+   "schema": "contraire_def"
+  },
+  {
+   "id": "p40",
+   "question": "Événement contraire : on lance un dé à 6 faces. Quel est le contraire de l'événement « obtenir un nombre pair » ?",
+   "reponses": [
+    {
+     "texte": "Obtenir un nombre impair",
+     "correcte": true
+    },
+    {
+     "texte": "Obtenir un nombre premier",
+     "correcte": false
+    },
+    {
+     "texte": "Obtenir un 1",
+     "correcte": false
+    }
+   ],
+   "explication": "Si on n'obtient pas un nombre pair, on obtient un nombre impair.",
+   "schema": "de_pair_impair"
+  },
+  {
+   "id": "p41",
+   "question": "Événement contraire : on lance un dé à 6 faces. Quel est le contraire de l'événement « obtenir un 6 » ?",
+   "reponses": [
+    {
+     "texte": "Obtenir un nombre différent de 6",
+     "correcte": true
+    },
+    {
+     "texte": "Obtenir un 1",
+     "correcte": false
+    },
+    {
+     "texte": "Obtenir un nombre impair",
+     "correcte": false
+    }
+   ],
+   "explication": "Si on n'obtient pas 6, on obtient 1, 2, 3, 4 ou 5.",
+   "schema": "de_non6"
+  },
+  {
+   "id": "p42",
+   "question": "Événement contraire : quelle formule donne la probabilité de « non A » ?",
+   "reponses": [
+    {
+     "texte": "p(non A) = 1 − p(A)",
+     "correcte": true
+    },
+    {
+     "texte": "p(non A) = p(A) − 1",
+     "correcte": false
+    },
+    {
+     "texte": "p(non A) = 1 + p(A)",
+     "correcte": false
+    }
+   ],
+   "explication": "A et non A forment toutes les possibilités : leurs probabilités ont pour somme 1.",
+   "schema": "contraire"
+  },
+  {
+   "id": "p43",
+   "question": "Événement contraire : la probabilité de gagner à un jeu est 2/5. Il n'y a pas de match nul. Quelle est la probabilité de perdre ?",
+   "reponses": [
+    {
+     "texte": "3/5",
+     "correcte": true
+    },
+    {
+     "texte": "2/3",
+     "correcte": false
+    },
+    {
+     "texte": "1/5",
+     "correcte": false
+    }
+   ],
+   "explication": "Perdre est le contraire de gagner : 1 − 2/5 = 3/5.",
+   "schema": "contraire_gagner"
+  },
+  {
+   "id": "p44",
+   "question": "Événement contraire : une urne contient 10 boules identiques au toucher : 3 rouges, 5 bleues et 2 vertes. Quelle est la probabilité de ne pas tirer une boule rouge ?",
+   "reponses": [
+    {
+     "texte": "7/10",
+     "correcte": true
+    },
+    {
+     "texte": "3/10",
+     "correcte": false
+    },
+    {
+     "texte": "3/7",
+     "correcte": false
+    }
+   ],
+   "explication": "p(pas rouge) = 1 − 3/10 = 7/10.",
+   "schema": "urne_contraire"
+  },
+  {
+   "id": "p45",
+   "question": "Événement contraire : une roue est partagée en 8 secteurs identiques, dont 2 sont verts. Quelle est la probabilité que la flèche ne s'arrête pas sur un secteur vert ?",
+   "reponses": [
+    {
+     "texte": "3/4",
+     "correcte": true
+    },
+    {
+     "texte": "1/4",
+     "correcte": false
+    },
+    {
+     "texte": "2/3",
+     "correcte": false
+    }
+   ],
+   "explication": "p(pas vert) = 1 − 2/8 = 6/8 = 3/4.",
+   "schema": "roue8_non_vert"
+  },
+  {
+   "id": "p46",
+   "question": "Fréquence : on lance 20 fois une pièce et on obtient 12 fois Pile. Quelle est la fréquence de Pile ?",
+   "reponses": [
+    {
+     "texte": "0,6",
+     "correcte": true
+    },
+    {
+     "texte": "0,4",
+     "correcte": false
+    },
+    {
+     "texte": "1,5",
+     "correcte": false
+    }
+   ],
+   "explication": "Fréquence = 12 ÷ 20 = 0,6.",
+   "schema": "freq_20"
+  },
+  {
+   "id": "p47",
+   "question": "Fréquence : on lance 40 fois un dé et on obtient 8 fois le 6. Quelle est la fréquence du 6 ?",
+   "reponses": [
+    {
+     "texte": "0,2",
+     "correcte": true
+    },
+    {
+     "texte": "0,25",
+     "correcte": false
+    },
+    {
+     "texte": "5",
+     "correcte": false
+    }
+   ],
+   "explication": "Fréquence = 8 ÷ 40 = 0,2.",
+   "schema": "formule_freq"
+  },
+  {
+   "id": "p48",
+   "question": "Fréquence : quand on répète une expérience un très grand nombre de fois, de quoi la fréquence d'un événement se rapproche-t-elle ?",
+   "reponses": [
+    {
+     "texte": "De la probabilité de cet événement",
+     "correcte": true
+    },
+    {
+     "texte": "Du nombre 1",
+     "correcte": false
+    },
+    {
+     "texte": "Du nombre 0",
+     "correcte": false
+    }
+   ],
+   "explication": "Avec beaucoup de répétitions, la fréquence se stabilise près de la probabilité.",
+   "schema": "freq_courbe"
+  },
+  {
+   "id": "p49",
+   "question": "Fréquence : une pièce équilibrée lancée 10 fois donne 7 Pile. Que peut-on en conclure ?",
+   "reponses": [
+    {
+     "texte": "La fréquence de Pile est 0,7 mais la probabilité reste 0,5",
+     "correcte": true
+    },
+    {
+     "texte": "La probabilité de Pile est maintenant 0,7",
+     "correcte": false
+    },
+    {
+     "texte": "La pièce n'est plus équilibrée",
+     "correcte": false
+    }
+   ],
+   "explication": "Sur peu de lancers, la fréquence peut s'éloigner de la probabilité, qui ne change pas.",
+   "schema": "freq_10"
+  },
+  {
+   "id": "p50",
+   "question": "Probabilité : on lance un dé équilibré 5 fois sans obtenir de 6. Quelle est la probabilité d'obtenir 6 au lancer suivant ?",
+   "reponses": [
+    {
+     "texte": "1/6",
+     "correcte": true
+    },
+    {
+     "texte": "1/5",
+     "correcte": false
+    },
+    {
+     "texte": "5/6",
+     "correcte": false
+    }
+   ],
+   "explication": "Le dé n'a pas de mémoire : à chaque lancer, la probabilité du 6 reste 1/6.",
+   "schema": "sans_memoire"
+  }
+ ]
+}
